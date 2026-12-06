@@ -83,7 +83,7 @@ def save_model(path: Path, model: BaseModel) -> None:
     atomic_bytes(path, model.model_dump_json(indent=2, round_trip=True).encode("utf-8"))
 
 
-def load_model(path: Path, model: type[ModelType]) -> ModelType:
+def load_model[ModelType: BaseModel](path: Path, model: type[ModelType]) -> ModelType:
     payload = json.loads(path.read_text(encoding="utf-8"))
     return model.model_validate(payload["data"] if "cache_schema_version" in payload else payload)
 
@@ -262,6 +262,8 @@ class AssetStore:
             return None
 
     def image(self, asset: AssetRef | None, *, required: bool = False) -> Image.Image | None:
+        if asset is None and not required:
+            return None
         image = None
         if asset is not None:
             image = self.cache.get(self.key(asset))

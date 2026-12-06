@@ -39,7 +39,7 @@ async with Prydwen.StarRail() as source:
     build = await source.character_build("acheron", detailed=False)
 
 assets = AssetStore(root=".")
-await assets.prepare(build)  # URL downloads stay in process memory
+await assets.prepare(build)
 image = BuildCardRenderer(assets).render(build, height=1200)
 image.save("guide.png")
 ```
@@ -103,7 +103,7 @@ are retained in metadata; the image footer uses the source editorial update date
 ## Structure and assets
 
 The Endfield-style package contains `client.py` (pipeline), `data.py` (asset store and
-offline data), `render.py` (typed renderers), `surface.py` (approved guide drawing),
+cached source data), `render.py` (typed renderers), `surface.py` (approved guide drawing),
 `tier_surface.py` (copied tier drawing), and standalone consumer models under `model/`.
 
 Fonts and element/stat icons are copied from `hsr_cards`; panel icons and slot icons
@@ -124,3 +124,12 @@ raw and GitHub blob links. Without a repository, URL fields remain null. Metadat
 live under `hsr_guide.model` and preserve the reserved four-card contract without
 claiming unfinished cards exist.
 
+
+## Template behavior
+
+The supplied layout controls content limits: up to four light cones, three editorial
+teams, and nine synergies. Its drawing geometry is unchanged. Long stat-target or
+trace-priority text can still clip in fixed-width cells (visible in The Herta/Cyrene
+source examples); source values are retained rather than shortened or reinterpreted.
+Optional recommendations without artwork, such as Flex relic slots, use the existing
+glyph tile. Unpublished scores remain blank instead of printing a Python null value.

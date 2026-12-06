@@ -13,7 +13,14 @@ from prydwen.games.star_rail.models.builds import (
     RelicWeightGroup,
 )
 from prydwen.games.star_rail.models.common import AssetRef, CharacterIdentity, CharacterStats
-from prydwen.games.star_rail.models.tiers import ModeTierList, RoleHeader, Tier, TierCharacter, TierGroup, TierRole
+from prydwen.games.star_rail.models.tiers import (
+    ModeTierList,
+    RoleHeader,
+    Tier,
+    TierCharacter,
+    TierGroup,
+    TierRole,
+)
 
 from hsr_guide import AssetStore, ImageCache
 from hsr_guide.data import render_assets

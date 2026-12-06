@@ -6,7 +6,7 @@ import pytest
 from PIL import Image
 from prydwen.games.star_rail.models.common import CharacterStats
 
-from hsr_guide import AssetStore, BuildCardRenderer, ImageCache, TierListCardRenderer
+from hsr_guide import AssetStore, BuildCardRenderer, ImageCache, TierListCardRenderer, surface
 from hsr_guide.tier_surface import BG, GROUP_H, HEADER_H, ROLE_W, TIER_W, TITLE_H
 
 
@@ -18,12 +18,22 @@ def test_guide_draws_models_without_dictionary_serialization(build, assets):
     assert image.getbbox() == (0, 0, 1920, 1080)
 
 
-def test_missing_optional_sections_and_unknown_stats_render(build, assets):
+def test_missing_optional_sections_and_unknown_stats_render(build, assets, monkeypatch):
+    labels = []
+    original = surface.T
+
+    def text(label, *args, **kwargs):
+        labels.append(label)
+        return original(label, *args, **kwargs)
+
+    monkeypatch.setattr(surface, "T", text)
     minimal = build.model_copy(update={
-        "stats": CharacterStats(), "light_cones": [], "relic_sets": [],
+        "stats": CharacterStats(), "relic_sets": [],
+        "light_cones": [build.light_cones[0].model_copy(update={"score_text": None})],
     })
     image = BuildCardRenderer(assets).render(minimal)
     assert image.size == (1920, 1200)
+    assert not any("None" in label for label in labels)
 
 
 @pytest.mark.parametrize("height", [800, 1080.5, True])

@@ -17,6 +17,7 @@ import aiohttp
 from PIL import Image
 from prydwen import Prydwen
 from prydwen.games.star_rail.models.builds import CharacterBuild
+from prydwen.games.star_rail.models.common import Identifier
 from prydwen.games.star_rail.models.tiers import ModeTierList
 
 from .data import AssetStore, ReferenceData, atomic_bytes, load_model, normalize_mode, safe_slug, save_model
@@ -74,7 +75,7 @@ class HSR_Guide:
         request_interval: float = 0.5,
         assets: AssetStore | None = None,
     ) -> None:
-        if isinstance(concurrency, bool) or concurrency < 1:
+        if isinstance(concurrency, bool) or not isinstance(concurrency, int) or concurrency < 1:
             raise ValueError("concurrency must be positive")
         if request_interval < 0:
             raise ValueError("request_interval must be nonnegative")
@@ -97,7 +98,7 @@ class HSR_Guide:
             cache_dir=self.root / ".prywen_cache", timeout=60, request_interval=self.request_interval,
         )
 
-    async def list_characters(self, *, refresh: bool = False) -> list[Any]:
+    async def list_characters(self, *, refresh: bool = False) -> list[Identifier]:
         async with self._source() as client:
             return await client.list_characters(force_new=refresh)
 
@@ -112,7 +113,7 @@ class HSR_Guide:
 
     async def render_build_card(
         self,
-        character: str | int | CharacterBuild | Any,
+        character: str | int | Identifier | CharacterBuild,
         *,
         card: CardKind = "guide",
         height: int = 1200,
@@ -148,7 +149,7 @@ class HSR_Guide:
             characters = await source.list_characters(force_new=refresh)
             semaphore = asyncio.Semaphore(self.concurrency)
 
-            async def render_one(entry: Any) -> tuple[CharacterBuild, Path] | None:
+            async def render_one(entry: Identifier) -> tuple[CharacterBuild, Path] | None:
                 try:
                     async with semaphore:
                         build = await source.character_build(entry.identifier, detailed=False, force_new=refresh)

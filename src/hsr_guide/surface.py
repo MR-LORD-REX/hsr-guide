@@ -17,7 +17,7 @@ from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 from prydwen.games.star_rail.models.builds import BuildRating, CharacterBuild
 from prydwen.games.star_rail.models.common import AssetRef
 
@@ -52,19 +52,19 @@ def put(d, s, x, y):
         return
     x, y = (int(x), int(y))
     if x < 0 or y < 0 or x + s.width > d.width or (y + s.height > d.height):
-        l, t = (max(0, -x), max(0, -y))
+        left, t = (max(0, -x), max(0, -y))
         r, b = (min(s.width, d.width - x), min(s.height, d.height - y))
-        if r <= l or b <= t:
+        if r <= left or b <= t:
             return
-        s = s.crop((l, t, r, b))
-        x += l
+        s = s.crop((left, t, r, b))
+        x += left
         y += t
     d.alpha_composite(s, (x, y))
 
 def V(ims, gap=0, al='left', w=None):
     ims = [i for i in ims if i is not None]
     W = w or max([i.width for i in ims] + [1])
-    H = sum((i.height for i in ims)) + int(gap) * max(0, len(ims) - 1)
+    H = sum(i.height for i in ims) + int(gap) * max(0, len(ims) - 1)
     o = Image.new('RGBA', (W, max(H, 1)), (0, 0, 0, 0))
     y = 0
     for i in ims:
@@ -75,7 +75,7 @@ def V(ims, gap=0, al='left', w=None):
 def Hs(ims, gap=0, va='center', h=None):
     ims = [i for i in ims if i is not None]
     H = h or max([i.height for i in ims] + [1])
-    W = sum((i.width for i in ims)) + int(gap) * max(0, len(ims) - 1)
+    W = sum(i.width for i in ims) + int(gap) * max(0, len(ims) - 1)
     o = Image.new('RGBA', (max(W, 1), H), (0, 0, 0, 0))
     x = 0
     for i in ims:
@@ -112,7 +112,7 @@ def wrapt(s, sz, col, w, ml=2, al='left'):
         while f.getlength(L[-1] + '…') > w and len(L[-1]) > 1:
             L[-1] = L[-1][:-1]
         L[-1] += '…'
-    return V([T(l, sz, col) for l in L], 1, al)
+    return V([T(line, sz, col) for line in L], 1, al)
 
 def ico(name, sz, tint=None, trim=False):
     im = _ASSET_STORE.get().icon(name)
@@ -134,14 +134,14 @@ def ico(name, sz, tint=None, trim=False):
 def gly(n, sz, col):
     f = ImageFont.truetype(FI, int(sz))
     c = GL.get(n, GL['character'])
-    l, t, r, b = f.getbbox(c)
-    im = Image.new('RGBA', (r - l + 2, b - t + 2), (0, 0, 0, 0))
-    ImageDraw.Draw(im).text((-l, -t), c, font=f, fill=tuple(col) + (255,))
+    left, t, r, b = f.getbbox(c)
+    im = Image.new('RGBA', (r - left + 2, b - t + 2), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((-left, -t), c, font=f, fill=tuple(col) + (255,))
     return im
 
 def stat_ico(label, sz, tint):
-    l = label.lower()
-    k = 'crit-rate' if 'crit' in l and 'rate' in l else 'crit-dmg' if 'crit' in l else 'spd' if 'spd' in l or 'speed' in l else 'break-effect' if 'break' in l else 'effect-hit-rate' if 'hit' in l else 'effect-res' if 'res' in l else 'energy-regeneration-rate' if 'energy' in l else 'outgoing-healing-boost' if 'heal' in l else next((e.lower() + '-dmg-boost' for e in ELEM if e.lower() in l), None) or ('atk' if 'atk' in l else 'def' if 'def' in l else 'hp' if 'hp' in l else None)
+    lower_label = label.lower()
+    k = 'crit-rate' if 'crit' in lower_label and 'rate' in lower_label else 'crit-dmg' if 'crit' in lower_label else 'spd' if 'spd' in lower_label or 'speed' in lower_label else 'break-effect' if 'break' in lower_label else 'effect-hit-rate' if 'hit' in lower_label else 'effect-res' if 'res' in lower_label else 'energy-regeneration-rate' if 'energy' in lower_label else 'outgoing-healing-boost' if 'heal' in lower_label else next((e.lower() + '-dmg-boost' for e in ELEM if e.lower() in lower_label), None) or ('atk' if 'atk' in lower_label else 'def' if 'def' in lower_label else 'hp' if 'hp' in lower_label else None)
     return ico(k + '.png', sz, None, trim=True) if k else None
 
 def cham(w, h, c, ss=3, outline=0):
@@ -189,7 +189,7 @@ def pill(s, sz, fg, a=70, px=10, py=2):
 def short(n):
     if '•' in n:
         a, b = [x.strip() for x in n.split('•', 1)]
-        return a + ' ' + ''.join((w[0] for w in b.split()))
+        return a + ' ' + ''.join(w[0] for w in b.split())
     return n
 
 def chip(name, asset, sz, lab=True):
@@ -222,8 +222,8 @@ def tiercol(t):
 
 def chain(labels, ops, sz, tint, icons=True):
     out = []
-    for i, l in enumerate(labels):
-        out.append(Hs([stat_ico(l, sz * 1.25, tint) if icons else None, T(l, sz, TXT)], 5))
+    for i, label in enumerate(labels):
+        out.append(Hs([stat_ico(label, sz * 1.25, tint) if icons else None, T(label, sz, TXT)], 5))
         if i < len(ops):
             out.append(op(ops[i], sz * 1.2))
     return out
@@ -243,7 +243,7 @@ def s_lc(D: CharacterBuild, w, s, acc, lim=3):
         rc = {5: (255, 205, 100), 4: (190, 140, 255)}.get(c.rarity, (120, 180, 255))
         stars = Hs([gly('star', 15 * s, rc) for _ in range(c.rarity or 0)], 2)
         tag = pill('Best' if c.weight == 'best' else 'Alt', 16 * s, GOLD if c.weight == 'best' else MUT)
-        sc = f'S{c.superimposition}  {c.score_text}' if c.superimposition else c.score_text or ''
+        sc = f'S{c.superimposition}  {c.score_text or ""}' if c.superimposition else c.score_text or ''
         items.append(V([art, stars, wrapt(c.name, max(15, 19 * s), TXT, cw, 3, 'center'), T(sc, max(15, 19 * s), GOLD), tag], 4, 'center', cw))
     return flow(items, w, gx, int(8 * s))
 
@@ -291,7 +291,7 @@ def s_relics(D: CharacterBuild, w, s, acc, lim=3):
         subs.append(V([Hs([T(lab.upper(), 19 * s, GOLD), pill(f'{pc}P', 15 * s, GOLD)], 8), flow(cells, sw, gx, int(8 * s), 'center')], 8, 'center', sw))
     if len(subs) < 2:
         return subs[0] if subs else None
-    return Hs([subs[0], vline(max((x.height for x in subs)), dw), subs[1]], 0, 'top')
+    return Hs([subs[0], vline(max(x.height for x in subs), dw), subs[1]], 0, 'top')
 
 def s_goals(D: CharacterBuild, w, s, acc, lim=3):
     G = D.stat_targets
@@ -309,7 +309,7 @@ def s_eid(D: CharacterBuild, w, s, acc, lim=3):
     bh = int(78 * s)
     gx = int(10 * s)
     bw = (w - gx * (len(E) - 1)) // len(E)
-    mx = max((e.usage.value for e in E)) or 1
+    mx = max(e.usage.value for e in E) or 1
     cols = []
     for e in E:
         v = e.usage.value
@@ -318,7 +318,7 @@ def s_eid(D: CharacterBuild, w, s, acc, lim=3):
         d = ImageDraw.Draw(bar)
         d.rectangle([0, 0, bw - 1, bh - 1], fill=(255, 255, 255, 14))
         for y in range(h):
-            d.line([(0, bh - 1 - y), (bw, bh - 1 - y)], fill=tuple((int(c * (0.55 + 0.45 * y / max(h, 1))) for c in acc)) + (255,))
+            d.line([(0, bh - 1 - y), (bw, bh - 1 - y)], fill=tuple(int(c * (0.55 + 0.45 * y / max(h, 1))) for c in acc) + (255,))
         cols.append(V([T(f'{v:g}%', 16 * s, TXT), bar, T(f'E{e.level}', 17 * s, GOLD)], 3, 'center', bw))
     return Hs(cols, gx, 'bottom')
 
@@ -326,7 +326,8 @@ def s_info(D: CharacterBuild, w, s, acc, lim=3):
     c = D.character
     el = c.element
     ec = ELEM.get(el, acc)
-    sp = lambda h: Image.new('RGBA', (1, int(h * s)))
+    def sp(height):
+        return Image.new('RGBA', (1, int(height * s)))
     name = T(c.name, 92 * s, TXT)
     stars = Hs([gly('star', 28 * s, GOLD) for _ in range(c.rarity or 0)], 4)
     badges = Hs([gly(el.lower(), 30 * s, ec), T(el, 24 * s, ec), Image.new('RGBA', (int(18 * s), 1)), gly(c.path.lower(), 28 * s, GOLD), T(c.path, 24 * s, GOLD)], 7)
@@ -403,7 +404,7 @@ def _cs(D: CharacterBuild, spec, w, acc, k, s, lim):
 
 def _tot(cs, k, gap):
     pad, th = (int(18 * k), int(46 * k))
-    return sum((c[2].height + th + pad // 2 + pad for c in cs)) + gap * (len(cs) - 1)
+    return sum(c[2].height + th + pad // 2 + pad for c in cs) + gap * (len(cs) - 1)
 
 def build_col(D: CharacterBuild, spec, w, h, acc, k, gap, s, lim):
     pad, th = (int(18 * k), int(46 * k))
@@ -481,8 +482,8 @@ def frame(D: CharacterBuild, W, H, k, art_cx):
     put(cv, t2, W - m - t2.width, int(14 * k))
     fy = H - int(46 * k)
     d.line([(m, fy), (W - m, fy)], fill=GOLD + (110,), width=2)
-    l = T(f'prydwen.gg   |   Updated {(D.source_meta.last_updated if D.source_meta and D.source_meta.last_updated else str(D.source.updated_on or 'Not stated'))}', 21 * k, MUT)
-    put(cv, l, m, fy + int(8 * k))
+    footer_left = T(f'prydwen.gg   |   Updated {(D.source_meta.last_updated if D.source_meta and D.source_meta.last_updated else str(D.source.updated_on or 'Not stated'))}', 21 * k, MUT)
+    put(cv, footer_left, m, fy + int(8 * k))
     r = T('© @March7thxbot', 21 * k, GOLD)
     put(cv, r, W - m - r.width, fy + int(8 * k))
     return (cv, acc, m, int(52 * k), fy - int(14 * k))
@@ -536,8 +537,8 @@ def spread(gs, w, s, lh):
     out = []
     sh = int(64 * s)
     for r in rows:
-        gap = (w - sum((g.width for g in r))) / (len(r) + 1)
-        im = Image.new('RGBA', (w, max((g.height for g in r))), (0, 0, 0, 0))
+        gap = (w - sum(g.width for g in r)) / (len(r) + 1)
+        im = Image.new('RGBA', (w, max(g.height for g in r)), (0, 0, 0, 0))
         x = gap
         for i, g in enumerate(r):
             put(im, g, int(x), 0)
@@ -620,10 +621,10 @@ def s_mats(D: CharacterBuild, w, s, acc, lim=3):
 
 def fit_cols(D: CharacterBuild, specs, ws, h, acc, k, gap, thr=0.55):
     for lim in (3, 2, 1):
-        ss = [next((x for x in LADDER if _tot(_cs(D, sp, w, acc, k, x, lim), k, gap) <= h), LADDER[-1]) for sp, w in zip(specs, ws)]
+        ss = [next((x for x in LADDER if _tot(_cs(D, sp, w, acc, k, x, lim), k, gap) <= h), LADDER[-1]) for sp, w in zip(specs, ws, strict=False)]
         if min(ss) >= thr:
             break
-    return [build_col(D, sp, w, h, acc, k, gap, min(ss), lim) for sp, w in zip(specs, ws)]
+    return [build_col(D, sp, w, h, acc, k, gap, min(ss), lim) for sp, w in zip(specs, ws, strict=False)]
 SPEC_L = [('Light Cones', 'lightcone', s_lc), ('Teams', TITLE_ICONS['teams'], s_teams), ('Synergies', 'character', s_syn)]
 SPEC_R = [('Relics & Planar', TITLE_ICONS['relics'], s_relics), ('Relic Stats', TITLE_ICONS['relics'], s_stats), ('Stat Goals & Trace Bonus', 'embers', s_goalsbonus), ('Ascension & Trace Materials', TITLE_ICONS['key'], s_mats)]
 

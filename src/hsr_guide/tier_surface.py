@@ -143,7 +143,7 @@ class TierSurface:
         top, bottom = ((83, 61, 72), (198, 164, 100)) if character.rarity == 5 else ((53, 45, 80), (133, 88, 193))
         for dy in range(CARD_W):
             t = dy / (CARD_W - 1)
-            color = tuple(round(a + (b - a) * t) for a, b in zip(top, bottom))
+            color = tuple(round(a + (b - a) * t) for a, b in zip(top, bottom, strict=False))
             draw.line((x, y + dy, x + CARD_W - 1, y + dy), fill=color)
         if portrait is not None:
             avatar = ImageOps.fit(portrait, (CARD_W, CARD_W), method=Image.Resampling.LANCZOS)
