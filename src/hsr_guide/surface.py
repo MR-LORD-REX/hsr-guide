@@ -21,7 +21,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 from prydwen.games.star_rail.models.builds import BuildRating, CharacterBuild
 from prydwen.games.star_rail.models.common import AssetRef
 
-from .data import PACKAGE_ASSETS, AssetStore, top_teams
+from .data import PACKAGE_ASSETS, AssetStore, combined_materials, top_teams
 
 FD = str(PACKAGE_ASSETS / 'fonts' / 'DIN-Bold.ttf')
 FI = str(PACKAGE_ASSETS / 'fonts' / 'hsr-icon.ttf')
@@ -637,21 +637,53 @@ def s_goalsbonus(D: CharacterBuild, w, s, acc, lim=3):
     right = V([subhead('Trace Bonus', rw, s), V(rows, 6 * s, 'left')], 8, 'center', rw)
     return Hs([left, vline(max(left.height, right.height), dw), right], 0, 'top')
 
+def material_icon(reference: AssetRef | None, size, acc):
+    gradient = np.linspace(0, 1, size)[:, None, None]
+    colors = np.array((32, 43, 63)) * (1 - gradient) + np.array((67, 92, 119)) * gradient
+    image = Image.fromarray(np.broadcast_to(colors, (size, size, 3)).astype('uint8')).convert('RGBA')
+    cut = max(5, size // 11)
+    draw = ImageDraw.Draw(image)
+    draw.polygon([(0, 0), (size - 1, 0), (0, size - 1)], fill=(57, 75, 98, 255))
+    icon = asset(reference)
+    if icon is not None:
+        bounds = icon.getbbox()
+        if bounds:
+            icon = icon.crop(bounds)
+        icon.thumbnail((int(size * .9), int(size * .9)), LZ)
+    else:
+        icon = gly('cogs', size * .58, TXT)
+    put(image, icon, (size - icon.width) // 2, (size - icon.height) // 2)
+    image.putalpha(cham(size, size, cut))
+    border = Image.new('RGBA', image.size, (137, 168, 194, 230))
+    border.putalpha(cham(size, size, cut, outline=max(1, size // 48)))
+    put(image, border, 0, 0)
+    ImageDraw.Draw(image).line([(cut, size - 3), (size - cut - 2, size - 3)], fill=tuple(acc) + (220,), width=max(2, size // 30))
+    return image
+
+def material_quantity(quantity, text):
+    if quantity is None:
+        return f'x{text}'
+    for divisor, suffix in ((1_000_000, 'M'), (1_000, 'K')):
+        if quantity >= divisor:
+            return f'x{quantity / divisor:.1f}'.rstrip('0').rstrip('.') + suffix
+    return f'x{quantity:,}'
+
 def s_mats(D: CharacterBuild, w, s, acc, lim=3):
-    G = D.profile.materials
-    if not G:
+    materials = combined_materials(D)
+    if not materials:
         return None
-    cols = 5
-    gx = int(6 * s)
+    cols = min(5, len(materials))
+    gx = int(10 * s)
     cw = (w - gx * (cols - 1)) // cols
-    parts = []
-    for g in G:
-        cells = []
-        for m in g.materials:
-            ic = asset(m.icon, 42 * s) or tile(int(42 * s), int(42 * s), GOLD, 'cogs')
-            cells.append(V([ic, wrapt(m.name, max(13, 14 * s), MUT, cw, 2, 'center'), T(m.quantity_text, max(16, 18 * s), GOLD)], 3, 'center', cw))
-        parts += [subhead(g.title, w, s), flow(cells, w, gx, int(8 * s))]
-    return V(parts, 7 * s, 'left', w)
+    size = max(12, min(int(102 * s), cw - int(6 * s)))
+    cells = []
+    for material in materials:
+        icon = material_icon(material.icon, size, acc)
+        quantity = material_quantity(material.quantity, material.quantity_text)
+        label = wrapt(quantity, max(18, 22 * s), TXT, cw, 2, 'center')
+        label.thumbnail((cw, label.height), LZ)
+        cells.append(V([icon, label], max(3, int(4 * s)), 'center', cw))
+    return flow(cells, w, gx, int(10 * s), 'center')
 
 def fit_cols(D: CharacterBuild, specs, ws, h, acc, k, gap, thr=0.55):
     for lim in (3, 2, 1):

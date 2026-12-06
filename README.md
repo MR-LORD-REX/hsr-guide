@@ -52,6 +52,11 @@ image.save("guide.png")
 takes a `ModeTierList`. Neither renderer converts models to dictionaries or reads JSON.
 JSON is used only for the SDK cache, optional source snapshots, and publication metadata.
 
+The concise guide combines ascension and trace materials into one icon grid. Shared items
+appear once with their quantities added together. Large framed icons and counts take
+priority over item names; large counts use compact labels such as `x3.3M` while source
+models retain the exact totals.
+
 ## Output layout
 
 ```text

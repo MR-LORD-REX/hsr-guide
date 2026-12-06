@@ -7,7 +7,31 @@ import pytest
 from PIL import Image
 
 from hsr_guide import AssetStore, ImageCache, ReferenceData
-from hsr_guide.data import load_model, render_assets, save_model, top_teams
+from hsr_guide.data import combined_materials, load_model, render_assets, save_model, top_teams
+
+
+def test_combined_materials_adds_shared_totals_without_changing_source(materials_build):
+    before = materials_build.model_copy(deep=True)
+    materials = combined_materials(materials_build)
+    assert [(material.name, material.quantity) for material in materials] == [
+        ("Credit", 3308000), ("Component", 56), ("Valve", 71), ("Ascension", 65), ("Engine", 73),
+        ("Tracks", 8), ("Spirit", 18), ("Essence", 69), ("Incinerator", 139), ("Boss", 12),
+    ]
+    assert materials[0].quantity_text == "3,308,000"
+    assert materials_build == before
+    assert materials[0] is not materials_build.profile.materials[0].materials[0]
+
+
+def test_combined_materials_preserves_unknown_amounts_and_recovers_icons(materials_build):
+    first = materials_build.profile.materials[0].materials[0]
+    materials_build.profile.materials[0].materials[0] = first.model_copy(update={
+        "name": " CREDIT ", "quantity": None, "quantity_text": "variable", "icon": None,
+    })
+    combined = combined_materials(materials_build)
+    assert len(combined) == 10
+    assert combined[0].quantity is None
+    assert combined[0].quantity_text == "variable + 3,000,000"
+    assert combined[0].icon == materials_build.profile.materials[1].materials[0].icon
 
 
 class ImageResponse:

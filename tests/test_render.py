@@ -21,6 +21,64 @@ from hsr_guide.data import render_assets, top_teams
 from hsr_guide.tier_surface import BG, GROUP_H, HEADER_H, ROLE_W, TIER_W, TITLE_H
 
 
+@pytest.mark.parametrize("width,scale", [(648, .58), (648, 1), (648, 1.6), (320, 1)])
+def test_material_grid_uses_large_tiles_and_combined_quantities(materials_build, assets, monkeypatch, width, scale):
+    labels, sizes = [], []
+    original_text, original_icon, original_put = surface.T, surface.material_icon, surface.put
+
+    def text(label, *args, **kwargs):
+        labels.append(label)
+        return original_text(label, *args, **kwargs)
+
+    def icon(reference, size, accent):
+        sizes.append(size)
+        return original_icon(reference, size, accent)
+
+    def put(destination, image, left, top):
+        if image is not None:
+            assert 0 <= int(left) <= destination.width - image.width
+            assert 0 <= int(top) <= destination.height - image.height
+        return original_put(destination, image, left, top)
+
+    monkeypatch.setattr(surface, "T", text)
+    monkeypatch.setattr(surface, "material_icon", icon)
+    monkeypatch.setattr(surface, "put", put)
+    token = surface._ASSET_STORE.set(assets)
+    before = assets.image(materials_build.character.drawcard)
+    try:
+        panel = surface.s_mats(materials_build, width, scale, surface.GOLD)
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert panel.width == width
+    assert panel.height <= 320
+    assert len(sizes) == 10
+    assert min(sizes) > 42 * scale
+    assert labels == ["x3.3M", "x56", "x71", "x65", "x73", "x8", "x18", "x69", "x139", "x12"]
+    assert assets.image(materials_build.character.drawcard).tobytes() == before.tobytes()
+
+
+def test_material_tiles_have_highlighted_backgrounds_and_missing_icon_fallback(assets):
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        icon = surface.material_icon(None, 102, surface.GOLD)
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert icon.size == (102, 102)
+    assert icon.getpixel((0, 0))[3] == 0
+    assert icon.getpixel((12, 12))[3] == 255
+    assert icon.getpixel((12, 12)) != icon.getpixel((82, 82))
+    assert icon.getpixel((40, 99))[:3] == surface.GOLD
+
+
+@pytest.mark.parametrize("quantity,text,expected", [
+    (3308000, "3,308,000", "x3.3M"), (3000000, "3,000,000", "x3M"),
+    (12000, "12,000", "x12K"), (139, "139", "x139"), (0, "0", "x0"),
+    (None, "variable", "xvariable"),
+])
+def test_material_quantity_formats_counts_without_changing_totals(quantity, text, expected):
+    assert surface.material_quantity(quantity, text) == expected
+
+
 def test_guide_draws_models_without_dictionary_serialization(build, assets):
     with patch.object(type(build), "model_dump", side_effect=AssertionError("Renderer must use the model")):
         image = BuildCardRenderer(assets).render(build, height=1080)

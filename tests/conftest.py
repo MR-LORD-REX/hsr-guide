@@ -15,6 +15,7 @@ from prydwen.games.star_rail.models.builds import (
     TeamVariant,
 )
 from prydwen.games.star_rail.models.common import AssetRef, CharacterIdentity, CharacterStats
+from prydwen.games.star_rail.models.sections import MaterialGroup, MaterialRequirement
 from prydwen.games.star_rail.models.tiers import (
     ModeTierList,
     RoleHeader,
@@ -34,6 +35,19 @@ def asset(url_path: str) -> AssetRef:
         provider="prydwen", relative_path="prydwen/cdn.prydwen.gg/" + url_path,
         local_name=PurePosixPath(url_path).name, source_url="https://cdn.prydwen.gg/" + url_path,
     )
+
+
+@pytest.fixture
+def materials_build(build) -> CharacterBuild:
+    groups = [
+        ("Ascension Materials", [("Credit", 308000), ("Component", 15), ("Valve", 15), ("Ascension", 65), ("Engine", 15)]),
+        ("Trace Materials", [("Credit", 3000000), ("Tracks", 8), ("Spirit", 18), ("Essence", 69), ("Incinerator", 139), ("Boss", 12), ("Component", 41), ("Valve", 56), ("Engine", 58)]),
+    ]
+    materials = [MaterialGroup(title=title, materials=[
+        MaterialRequirement(name=name, quantity=quantity, quantity_text=f"{quantity:,}", icon=build.character.drawcard)
+        for name, quantity in entries
+    ]) for title, entries in groups]
+    return build.model_copy(update={"profile": build.profile.model_copy(update={"materials": materials})})
 
 
 @pytest.fixture

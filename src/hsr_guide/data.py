@@ -20,6 +20,7 @@ import aiohttp
 from PIL import Image
 from prydwen.games.star_rail.models.builds import CharacterBuild, TeamVariant
 from prydwen.games.star_rail.models.common import AssetRef
+from prydwen.games.star_rail.models.sections import MaterialRequirement
 from prydwen.games.star_rail.models.tiers import ModeTierList, TierLists
 from pydantic import BaseModel
 
@@ -100,6 +101,32 @@ def iter_assets(value: Any) -> Iterator[AssetRef]:
     elif isinstance(value, (list, tuple)):
         for item in value:
             yield from iter_assets(item)
+
+
+def combined_materials(build: CharacterBuild) -> list[MaterialRequirement]:
+    """Combine source groups into item totals without changing the source models."""
+    materials: dict[str, MaterialRequirement] = {}
+    for group in build.profile.materials:
+        for material in group.materials:
+            key = material.name.strip().casefold()
+            previous = materials.get(key)
+            if previous is None:
+                materials[key] = material.model_copy()
+                continue
+            quantity = (
+                previous.quantity + material.quantity
+                if previous.quantity is not None and material.quantity is not None else None
+            )
+            materials[key] = previous.model_copy(update={
+                "quantity": quantity,
+                "quantity_text": (
+                    f"{quantity:,}" if quantity is not None
+                    else f"{previous.quantity_text} + {material.quantity_text}"
+                ),
+                "icon": previous.icon or material.icon,
+                "obtained_from": previous.obtained_from or material.obtained_from,
+            })
+    return list(materials.values())
 
 
 def top_teams(build: CharacterBuild) -> list[tuple[str, TeamVariant]]:
