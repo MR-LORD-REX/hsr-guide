@@ -57,6 +57,10 @@ appear once with their quantities added together. Large framed icons and counts 
 priority over item names; large counts use compact labels such as `x3.3M` while source
 models retain the exact totals.
 
+Character names shrink to a readable minimum before wrapping onto additional lines.
+Ratings use separate labeled rows for multiple roles or Eidolon conditions, preserving
+each role's MoC, PF, and AS ratings. Single-role ratings keep the compact badge row.
+
 ## Output layout
 
 ```text

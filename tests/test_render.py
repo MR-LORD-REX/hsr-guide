@@ -5,6 +5,7 @@ from unittest.mock import patch
 import pytest
 from PIL import Image, ImageDraw
 from prydwen.games.star_rail.models.builds import (
+    BuildRating,
     EditorTeam,
     EditorTeamMember,
     EditorTeamSlot,
@@ -77,6 +78,94 @@ def test_material_tiles_have_highlighted_backgrounds_and_missing_icon_fallback(a
 ])
 def test_material_quantity_formats_counts_without_changing_totals(quantity, text, expected):
     assert surface.material_quantity(quantity, text) == expected
+
+
+@pytest.mark.parametrize("name,expected_lines", [
+    ("Acheron", ["Acheron"]),
+    ("March 7th • Evernight", ["March 7th • Evernight"]),
+    ("Dan Heng • Permansor Terrae", ["Dan Heng •", "Permansor Terrae"]),
+    ("Dan Heng • Imbibitor Lunae", ["Dan Heng •", "Imbibitor Lunae"]),
+    ("Trailblazer • Remembrance", ["Trailblazer •", "Remembrance"]),
+])
+def test_character_name_shrinks_then_wraps_at_a_readable_minimum(name, expected_lines, monkeypatch):
+    labels = []
+    original = surface.T
+
+    def text(label, size, color=surface.TXT):
+        labels.append((label, size))
+        return original(label, size, color)
+
+    monkeypatch.setattr(surface, "T", text)
+    image = surface.character_name(name, 482, .92)
+    assert image.width <= 482
+    assert [label for label, _ in labels] == expected_lines
+    assert all(48 <= size <= 84 for _, size in labels)
+    if len(expected_lines) > 1:
+        assert all(size == 48 for _, size in labels)
+    if name == "Acheron":
+        assert image.tobytes() == original(name, 92 * .92, surface.TXT).tobytes()
+
+
+def test_character_name_wraps_unspaced_names_without_losing_letters(monkeypatch):
+    name = "UnusuallyLongUnspacedCharacterName" * 3
+    labels = []
+    original = surface.T
+
+    def text(label, size, color=surface.TXT):
+        labels.append(label)
+        image = original(label, size, color)
+        assert image.width <= 482
+        assert size >= 48
+        return image
+
+    monkeypatch.setattr(surface, "T", text)
+    image = surface.character_name(name, 482, .92)
+    assert image.width == 482
+    assert "".join(labels) == name
+
+
+@pytest.mark.parametrize("groups", [
+    [("Damage dealer", None), ("Support DPS", None)],
+    [("Damage dealer", "Eidolon 0"), ("Damage dealer", "Eidolon 6")],
+])
+def test_rating_rows_preserve_each_role_condition_and_mode(groups, monkeypatch):
+    ratings = [BuildRating(role=role, condition=condition, mode=mode, tier=tier)
+               for role, condition in groups for mode, tier in [("AS", "T0.5"), ("MoC", "T1.5"), ("PF", "T1")]]
+    seen, labels = [], []
+    original_chip, original_text, original_put = surface.chip_rating, surface.T, surface.put
+
+    def chip(rating, scale):
+        seen.append((rating.role, rating.condition, rating.mode, rating.tier))
+        return original_chip(rating, scale)
+
+    def text(label, *args, **kwargs):
+        labels.append(label)
+        return original_text(label, *args, **kwargs)
+
+    def put(destination, image, left, top):
+        if image is not None:
+            assert 0 <= int(left) <= destination.width - image.width
+            assert 0 <= int(top) <= destination.height - image.height
+        return original_put(destination, image, left, top)
+
+    monkeypatch.setattr(surface, "chip_rating", chip)
+    monkeypatch.setattr(surface, "T", text)
+    monkeypatch.setattr(surface, "put", put)
+    image = surface.rating_rows(ratings, 482, .92)
+    assert image.width == 482
+    assert image.height < 130
+    assert seen == [(role, condition, mode, tier) for role, condition in groups
+                    for mode, tier in [("MoC", "T1.5"), ("PF", "T1"), ("AS", "T0.5")]]
+    assert all(role in labels and (condition is None or condition in labels) for role, condition in groups)
+
+
+def test_single_role_ratings_keep_the_original_badge_appearance():
+    ratings = [BuildRating(role="Sustain", mode=mode, tier="T0.5") for mode in ("MoC", "PF", "AS")]
+    original = surface.Hs([surface.chip_rating(rating, .92) for rating in ratings], 9)
+    actual = surface.rating_rows(ratings, 482, .92)
+    left = (482 - original.width) // 2
+    assert actual.crop((left, 0, left + original.width, original.height)).tobytes() == original.tobytes()
+    assert surface.rating_rows([], 482, .92) is None
 
 
 def test_guide_draws_models_without_dictionary_serialization(build, assets):

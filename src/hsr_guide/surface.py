@@ -370,16 +370,74 @@ def s_tracepriority(D: CharacterBuild, w, s, acc):
     return result
 
 
+def character_name(name, width, scale):
+    maximum, minimum = int(92 * scale), round(52 * scale)
+    size = max(maximum, minimum)
+    while size > minimum and F(size).getlength(name) + 4 > width:
+        size -= 1
+    if F(size).getlength(name) + 4 <= width:
+        return T(name, size, TXT)
+    base, separator, variant = name.partition(' • ')
+    if separator and all(F(size).getlength(line) + 4 <= width for line in (base + ' •', variant)):
+        lines = [base + ' •', variant]
+    else:
+        lines, current = [], ''
+        for word in name.split():
+            candidate = f'{current} {word}'.strip()
+            if F(size).getlength(candidate) + 4 <= width:
+                current = candidate
+                continue
+            if current:
+                lines.append(current)
+                current = ''
+            for letter in word:
+                candidate = current + letter
+                if current and F(size).getlength(candidate) + 4 > width:
+                    lines.append(current)
+                    current = ''
+                current += letter
+        if current:
+            lines.append(current)
+    return V([T(line, size, TXT) for line in lines], max(2, int(3 * scale)), 'center', width)
+
+def rating_rows(ratings: list[BuildRating], width, scale):
+    if not ratings:
+        return None
+    groups: dict[tuple[str, str | None], list[BuildRating]] = {}
+    for rating in ratings:
+        groups.setdefault((rating.role, rating.condition), []).append(rating)
+    gap = int(10 * scale)
+    if len(groups) == 1 and ratings[0].condition is None:
+        return flow([chip_rating(rating, scale) for rating in ratings], width, gap, gap, 'center')
+    label_size, condition_size = max(14, 17 * scale), max(12, 15 * scale)
+    label_width = min(int(width * .28), max(
+        max(T(role or 'Rating', label_size, GOLD).width, T(condition or '', condition_size, MUT).width)
+        for role, condition in groups
+    ))
+    badge_width = width - label_width - gap
+    modes = {'moc': 0, 'pf': 1, 'as': 2, 'anomaly': 3}
+    rows = []
+    for (role, condition), group in groups.items():
+        label = V([
+            wrapt(role or 'Rating', label_size, GOLD, label_width, max(1, len(role.split()))),
+            wrapt(condition, condition_size, MUT, label_width, max(1, len(condition.split()))) if condition else None,
+        ], max(1, int(2 * scale)), 'left', label_width)
+        badges = flow([
+            chip_rating(rating, scale) for rating in sorted(group, key=lambda item: modes.get(item.mode.casefold(), 4))
+        ], badge_width, gap, gap, 'center')
+        rows.append(Hs([label, badges], gap))
+    return V(rows, max(4, int(8 * scale)), 'center', width)
+
 def s_info(D: CharacterBuild, w, s, acc, lim=3):
     c = D.character
     el = c.element
     ec = ELEM.get(el, acc)
     def sp(height):
         return Image.new('RGBA', (1, int(height * s)))
-    name = T(c.name, 92 * s, TXT)
+    name = character_name(c.name, w - int(20 * s), s)
     stars = Hs([gly('star', 28 * s, GOLD) for _ in range(c.rarity or 0)], 4)
     badges = Hs([gly(el.lower(), 30 * s, ec), T(el, 24 * s, ec), Image.new('RGBA', (int(18 * s), 1)), gly(c.path.lower(), 28 * s, GOLD), T(c.path, 24 * s, GOLD)], 7)
-    rat = Hs([chip_rating(r, s) for r in D.review_ratings], int(10 * s))
+    rat = rating_rows(D.review_ratings, w - int(20 * s), s)
     cw = int(205 * s)
     cells = [V([Hs([ico(k + '.png', 32 * s, None, True), T(lab, 17 * s, MUT), T(f'{getattr(D.stats, key):,}' if getattr(D.stats, key) is not None else '—', 32 * s, TXT)], 8)], 0, 'left', cw) for k, lab, key in (('hp', 'HP', 'hp'), ('atk', 'ATK', 'atk'), ('def', 'DEF', 'defence'), ('spd', 'SPD', 'speed'))]
     grid = V([Hs(cells[:2], int(10 * s)), Hs(cells[2:], int(10 * s))], 8 * s, 'center')
