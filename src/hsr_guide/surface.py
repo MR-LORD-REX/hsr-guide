@@ -322,6 +322,43 @@ def s_eid(D: CharacterBuild, w, s, acc, lim=3):
         cols.append(V([T(f'{v:g}%', 16 * s, TXT), bar, T(f'E{e.level}', 17 * s, GOLD)], 3, 'center', bw))
     return Hs(cols, gx, 'bottom')
 
+def s_tracepriority(D: CharacterBuild, w, s, acc):
+    tr = D.trace_priority
+
+    def parts(wrapped):
+        row = []
+        for i, step in enumerate(tr.skill_steps):
+            ring = Image.new('RGBA', (int(56 * s), int(56 * s)), (0, 0, 0, 0))
+            draw = ImageDraw.Draw(ring)
+            draw.ellipse([1, 1, ring.width - 2, ring.height - 2], fill=tuple(acc) + (40,), outline=tuple(acc) + (200,), width=2)
+            icon = asset(step.asset, 42 * s)
+            if icon:
+                put(ring, icon, (ring.width - icon.width) // 2, (ring.height - icon.height) // 2)
+            label = T(step.label, 17 * s, TXT)
+            if wrapped:
+                words = step.label.split()
+                width = max([ring.width] + [T(word, 17 * s, TXT).width for word in words])
+                label = wrapt(step.label, 17 * s, TXT, width, max(1, len(words)), 'center')
+            row.append(V([ring, label], 2, 'center'))
+            if i < len(tr.skill_operators):
+                operator = op(tr.skill_operators[i], 30 * s)
+                column = Image.new('RGBA', (operator.width, ring.height + 2 + 20), (0, 0, 0, 0))
+                put(column, operator, 0, (ring.height - operator.height) // 2)
+                row.append(column)
+        return row
+
+    gap = int(12 * s)
+    result = Hs(parts(False), gap, 'top')
+    if result.width <= w:
+        return result
+    row = parts(True)
+    gap = min(gap, max(int(4 * s), (w - sum(part.width for part in row)) // max(1, len(row) - 1)))
+    result = Hs(row, gap, 'top')
+    if result.width > w:
+        result = result.resize((w, max(1, round(result.height * w / result.width))), LZ)
+    return result
+
+
 def s_info(D: CharacterBuild, w, s, acc, lim=3):
     c = D.character
     el = c.element
@@ -335,22 +372,8 @@ def s_info(D: CharacterBuild, w, s, acc, lim=3):
     cw = int(205 * s)
     cells = [V([Hs([ico(k + '.png', 32 * s, None, True), T(lab, 17 * s, MUT), T(f'{getattr(D.stats, key):,}' if getattr(D.stats, key) is not None else '—', 32 * s, TXT)], 8)], 0, 'left', cw) for k, lab, key in (('hp', 'HP', 'hp'), ('atk', 'ATK', 'atk'), ('def', 'DEF', 'defence'), ('spd', 'SPD', 'speed'))]
     grid = V([Hs(cells[:2], int(10 * s)), Hs(cells[2:], int(10 * s))], 8 * s, 'center')
-    tr = D.trace_priority
-    row = []
-    for i, x in enumerate(tr.skill_steps):
-        ring = Image.new('RGBA', (int(56 * s), int(56 * s)), (0, 0, 0, 0))
-        d = ImageDraw.Draw(ring)
-        d.ellipse([1, 1, ring.width - 2, ring.height - 2], fill=tuple(acc) + (40,), outline=tuple(acc) + (200,), width=2)
-        a = asset(x.asset, 42 * s)
-        if a:
-            put(ring, a, (ring.width - a.width) // 2, (ring.height - a.height) // 2)
-        row.append(V([ring, T(x.label, 17 * s, TXT)], 2, 'center'))
-        if i < len(tr.skill_operators):
-            o = op(tr.skill_operators[i], 30 * s)
-            col = Image.new('RGBA', (o.width, ring.height + 2 + 20), (0, 0, 0, 0))
-            put(col, o, 0, (ring.height - o.height) // 2)
-            row.append(col)
-    return V([name, sp(2), stars, sp(6), badges, sp(8), rat, sp(14), T('BASE STATS  LV.80', 16 * s, MUT), sp(2), grid, sp(12), T('TRACE PRIORITY', 16 * s, GOLD), sp(2), Hs(row, int(12 * s), 'top')], 0, 'center', w)
+    traces = s_tracepriority(D, w, s, acc)
+    return V([name, sp(2), stars, sp(6), badges, sp(8), rat, sp(14), T('BASE STATS  LV.80', 16 * s, MUT), sp(2), grid, sp(12), T('TRACE PRIORITY', 16 * s, GOLD), sp(2), traces], 0, 'center', w)
 
 def chip_rating(r: BuildRating, s):
     c = tiercol(r.tier)
@@ -447,13 +470,13 @@ def bgimg(W, H, col, cx, cy, art):
     im.alpha_composite(ov)
     return im
 
-def hero(D: CharacterBuild, w, h, fx=0.5, fy=0.5, fade=('l', 'r', 'b')):
+def hero(D: CharacterBuild, w, h, fx=0.5, fy=0.5, fade=('l', 'r', 'b'), *, lift=0.2):
     a = _ASSET_STORE.get().image(D.character.drawcard, required=True)
     a = a.crop((int(0.1 * a.width), int(0.03 * a.height), int(0.96 * a.width), int(0.99 * a.height)))
     sc = max(w / a.width, h / a.height)
     a = a.resize((int(a.width * sc) + 1, int(a.height * sc) + 1), LZ)
     x = int((a.width - w) * fx)
-    y = int((a.height - h) * fy)
+    y = int((a.height - h) * fy) + round(h * lift)
     a = a.crop((x, y, x + w, y + h))
     m = np.ones((h, w), 'float32')
     fw, fh = (int(w * 0.18), int(h * 0.22))

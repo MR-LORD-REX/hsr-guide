@@ -128,8 +128,9 @@ claiming unfinished cards exist.
 ## Template behavior
 
 The supplied layout controls content limits: up to four light cones, three editorial
-teams, and nine synergies. Its drawing geometry is unchanged. Long stat-target or
-trace-priority text can still clip in fixed-width cells (visible in The Herta/Cyrene
-source examples); source values are retained rather than shortened or reinterpreted.
+teams, and nine synergies. Long trace priorities wrap labels and tighten spacing to
+fit the center column, scaling the complete row only when necessary. The central
+character artwork is raised by 20% of its frame height. Long stat-target text can
+still clip in fixed-width cells; source values are retained without reinterpretation.
 Optional recommendations without artwork, such as Flex relic slots, use the existing
 glyph tile. Unpublished scores remain blank instead of printing a Python null value.

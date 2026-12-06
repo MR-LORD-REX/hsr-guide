@@ -3,7 +3,8 @@
 from unittest.mock import patch
 
 import pytest
-from PIL import Image
+from PIL import Image, ImageDraw
+from prydwen.games.star_rail.models.builds import TracePriority, TraceStep
 from prydwen.games.star_rail.models.common import CharacterStats
 
 from hsr_guide import AssetStore, BuildCardRenderer, ImageCache, TierListCardRenderer, surface
@@ -82,4 +83,65 @@ def test_cached_images_cannot_be_mutated_by_drawing(build, assets):
     after = assets.image(build.character.drawcard)
     assert isinstance(after, Image.Image)
     assert after.tobytes() == before.tobytes()
+
+
+@pytest.mark.parametrize("width", [500, 320])
+def test_long_trace_priority_fits_available_width(build, assets, width, monkeypatch):
+    labels = ["Memosprite Skill", "Skill", "Talent", "Ultimate", "Memosprite Talent", "Basic ATK"]
+    traces = TracePriority(
+        skill_steps=[TraceStep(label=label) for label in labels],
+        skill_operators=[">", ">", "=", ">", ">"],
+    )
+    seen = []
+    original = surface.T
+
+    def text(label, *args, **kwargs):
+        seen.append(label)
+        return original(label, *args, **kwargs)
+
+    monkeypatch.setattr(surface, "T", text)
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        row = surface.s_tracepriority(build.model_copy(update={"trace_priority": traces}), width, .92, surface.GOLD)
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert 0 < row.width <= width
+    assert row.height > 0
+    assert all(word in seen for label in labels for word in label.split())
+    assert not any("…" in label for label in seen)
+
+
+def test_short_trace_priority_keeps_existing_size(build, assets):
+    traces = TracePriority(
+        skill_steps=[TraceStep(label=label) for label in ["Ultimate", "Skill", "Talent", "Basic"]],
+        skill_operators=[">", ">", ">"],
+    )
+    build = build.model_copy(update={"trace_priority": traces})
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        narrow = surface.s_tracepriority(build, 500, .92, surface.GOLD)
+        wide = surface.s_tracepriority(build, 1000, .92, surface.GOLD)
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert narrow.size == wide.size
+    assert narrow.tobytes() == wide.tobytes()
+
+
+def test_hero_moves_up_twenty_percent_inside_its_frame(build, assets):
+    artwork = Image.new("RGBA", (300, 600))
+    draw = ImageDraw.Draw(artwork)
+    for row in range(artwork.height):
+        draw.line((0, row, artwork.width - 1, row), fill=(row % 256, row // 3, 100, 255))
+    assets.cache.put(assets.key(build.character.drawcard), artwork)
+    width, height = 200, 400
+    offset = round(height * .2)
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        original = surface.hero(build, width, height, fade=(), lift=0)
+        raised = surface.hero(build, width, height, fade=())
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert raised.size == original.size == (width, height)
+    assert raised.crop((0, 0, width, height - offset)).tobytes() == original.crop((0, offset, width, height)).tobytes()
+    assert raised.getpixel((width // 2, height - 1))[3] == 0
 
