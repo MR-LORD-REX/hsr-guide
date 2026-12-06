@@ -75,6 +75,14 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
         if not source.is_file():
             raise FileNotFoundError(source)
         destination = raw_card_url(image)
+        cards = {}
+        for kind, card in record.images.items():
+            if not (root / card.path).is_file():
+                raise FileNotFoundError(root / card.path)
+            cards[kind] = {
+                "image": raw_card_url(card), "width": card.width, "height": card.height,
+                "updated_at": card.rendered_at.isoformat(),
+            }
         portrait = character.icon or character.round_icon or character.drawcard
         entry = {
             "name": record.name, "slug": record.slug, "rarity": character.rarity,
@@ -84,15 +92,21 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
             "image": destination, "page": f"characters/{record.slug}/",
             "source": str(character.source_url), "updated_at": image.rendered_at.isoformat(),
             "source_updated": str(character.last_updated or build.source.updated_on or "") or None,
-            "width": image.width, "height": image.height,
+            "width": image.width, "height": image.height, "cards": cards,
         }
         characters.append(entry)
         description = f"{character.rarity or '★'}-star {character.element or ''} / {character.path or ''}. Light cones, relics, stat goals and teams in one concise guide."
         content = f'''<div class="detail-actions"><a class="button primary" href="{html.escape(destination, quote=True)}" download="{record.slug}-guide.png">Download guide ↓</a>
 <a class="button" href="{html.escape(str(character.source_url), quote=True)}" target="_blank" rel="noopener">Read Prydwen ↗</a></div>
 <a href="{html.escape(destination, quote=True)}"><img class="full-card" src="{html.escape(destination, quote=True)}" alt="{html.escape(record.name, quote=True)} concise build guide" width="{image.width}" height="{image.height}"></a>
-<p class="fine-print">Rendered {image.rendered_at.strftime('%d %b %Y')} · Guide card 01 / 04. Materials, analytics and detailed cards are in development.</p>'''
+<p class="fine-print">Rendered {image.rendered_at.strftime('%d %b %Y')} · Guide card 01 / 03. Analytics is in development.</p>'''
         canonical = site_url() + entry["page"]
+        if "teams" in record.images:
+            team = record.images["teams"]
+            team_url = html.escape(raw_card_url(team), quote=True)
+            content += f'''<section id="teams-card"><h2>Teams</h2>
+<div class="detail-actions"><a class="button primary" href="{team_url}" download="{record.slug}-teams.png">Download teams</a></div>
+<a href="{team_url}"><img class="full-card" src="{team_url}" alt="{html.escape(record.name, quote=True)} endgame teams" loading="lazy" width="{team.width}" height="{team.height}"></a></section>'''
         write_text(docs / entry["page"] / "index.html", page(record.name, description, content, canonical))
         urls.append(canonical)
     tiers = []

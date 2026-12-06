@@ -1,4 +1,4 @@
-"""Render every published concise guide with bounded concurrency."""
+"""Render every published guide and teams card with bounded concurrency."""
 
 import argparse
 import asyncio
@@ -16,7 +16,10 @@ async def render(args: argparse.Namespace) -> None:
     guide = HSR_Guide(args.root, repository=args.repository, concurrency=args.concurrency)
     errors = []
     try:
-        paths = await guide.render_all_builds(height=args.height, refresh=args.refresh)
+        paths = await guide.render_all_builds(
+            height=args.height, teams_height=getattr(args, "teams_height", 1080), refresh=args.refresh,
+            cards=tuple(getattr(args, "cards", ("guide", "teams"))),
+        )
     except BuildRenderError as exc:
         paths = exc.rendered_paths
         errors = exc.errors
@@ -31,15 +34,19 @@ async def render(args: argparse.Namespace) -> None:
                    if not error.startswith("BuildDataUnavailable:")],
     }
     atomic_bytes(guide.root / "outputs" / "render-report.json", (json.dumps(report, indent=2) + "\n").encode())
-    print(f"Rendered {len(paths)} guides; skipped {len(report['skipped'])}; failed {len(report['failed'])}")
+    guides = sum(path.parent.name == "guide" for path in paths)
+    teams = sum(path.parent.name == "teams" for path in paths)
+    print(f"Rendered {guides} guides and {teams} teams cards; skipped {len(report['skipped'])}; failed {len(report['failed'])}")
     if not paths:
-        raise RuntimeError("No guides were rendered; see outputs/render-report.json")
+        raise RuntimeError("No character cards were rendered; see outputs/render-report.json")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--height", type=int, default=1200)
+    parser.add_argument("--teams-height", type=int, default=1080)
+    parser.add_argument("--cards", nargs="+", choices=("guide", "teams"), default=["guide", "teams"])
     parser.add_argument("--concurrency", type=int, default=4)
     parser.add_argument("--refresh", action="store_true")
     parser.add_argument("--repository")

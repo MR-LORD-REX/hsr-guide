@@ -18,7 +18,7 @@ from urllib.parse import urlsplit
 
 import aiohttp
 from PIL import Image
-from prydwen.games.star_rail.models.builds import CharacterBuild, TeamVariant
+from prydwen.games.star_rail.models.builds import CharacterBuild, TeamMode, TeamVariant
 from prydwen.games.star_rail.models.common import AssetRef
 from prydwen.games.star_rail.models.sections import MaterialRequirement
 from prydwen.games.star_rail.models.tiers import ModeTierList, TierLists
@@ -145,8 +145,37 @@ def top_teams(build: CharacterBuild) -> list[tuple[str, TeamVariant]]:
     return selected
 
 
-def render_assets(data: CharacterBuild | ModeTierList) -> list[AssetRef]:
-    if isinstance(data, CharacterBuild):
+def canonical_team_mode(mode: str) -> str:
+    return "aa" if mode.casefold() in {"aa", "anomaly"} else mode.casefold()
+
+
+def team_modes(build: CharacterBuild) -> list[TeamMode]:
+    order = {"moc": 0, "pf": 1, "as": 2, "aa": 3}
+    return sorted(
+        (mode for mode in build.teams if any(team.characters for team in mode.variants)),
+        key=lambda mode: order.get(canonical_team_mode(mode.mode), 4),
+    )
+
+
+def ranked_teams(mode: TeamMode, limit: int = 8) -> list[TeamVariant]:
+    return sorted(
+        (team for team in mode.variants if team.characters),
+        key=lambda team: team.rank if team.rank is not None and team.rank > 0 else float("inf"),
+    )[:limit]
+
+
+def render_assets(data: CharacterBuild | ModeTierList, *, card: str = "guide") -> list[AssetRef]:
+    if isinstance(data, CharacterBuild) and card == "teams":
+        modes = team_modes(data)
+        keys = {canonical_team_mode(mode.mode) for mode in modes}
+        values = (
+            data.character.drawcard, data.character.icon,
+            [team.character_assets[:4] for mode in modes for team in ranked_teams(mode)],
+            [mode.partners[:8] for mode in data.analytics.modes
+             if canonical_team_mode(mode.mode) in keys and mode.partners],
+            [synergy.character_assets[:1] for synergy in data.synergies if synergy.characters],
+        )
+    elif isinstance(data, CharacterBuild):
         values = (
             data.character.drawcard, data.light_cones[:4], data.relic_sets, data.editorial_teams[:3],
             data.synergies[:9], data.main_stats, data.stat_targets, data.trace_priority,
@@ -332,12 +361,12 @@ class AssetStore:
 
     async def prepare(
         self, data: CharacterBuild | ModeTierList, *, session: aiohttp.ClientSession | None = None,
-        refresh: bool = False, concurrency: int = 8,
+        refresh: bool = False, concurrency: int = 8, card: str = "guide",
     ) -> None:
         if concurrency < 1:
             raise ValueError("concurrency must be positive")
         needed = []
-        for asset in render_assets(data):
+        for asset in render_assets(data, card=card):
             if self._open(self._static_path(asset), asset.ref) is not None:
                 continue
             if not refresh and self.cache.get(self.key(asset)) is not None:

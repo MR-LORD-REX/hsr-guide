@@ -1,4 +1,4 @@
-"""Render one concise guide from live or previously cached source models."""
+"""Render one guide or teams card from live or cached source models."""
 
 import argparse
 import asyncio
@@ -11,14 +11,15 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("character", nargs="?", default="acheron")
     parser.add_argument("--root", type=Path, default=Path.cwd())
-    parser.add_argument("--height", type=int, default=1200)
+    parser.add_argument("--card", choices=("guide", "teams"), default="guide")
+    parser.add_argument("--height", type=int, help="Defaults to 1200 for guides and 1080 for teams")
     parser.add_argument("--cached-data", action="store_true", help="Reuse source data; artwork is fetched at runtime")
     parser.add_argument("--refresh", action="store_true")
     parser.add_argument("--repository")
     args = parser.parse_args()
     guide = HSR_Guide(args.root, repository=args.repository)
     path = asyncio.run(guide.render_build_card(
-        args.character, height=args.height, cached_data=args.cached_data, refresh=args.refresh,
+        args.character, card=args.card, height=args.height, cached_data=args.cached_data, refresh=args.refresh,
     ))
     print(path)
 

@@ -7,6 +7,7 @@ import hashlib
 import logging
 import os
 import re
+import shutil
 import threading
 from datetime import UTC, datetime
 from io import BytesIO
@@ -21,7 +22,15 @@ from prydwen.games.star_rail.models.builds import CharacterBuild
 from prydwen.games.star_rail.models.common import Identifier
 from prydwen.games.star_rail.models.tiers import ModeTierList
 
-from .data import AssetStore, ReferenceData, atomic_bytes, load_model, normalize_mode, safe_slug, save_model
+from .data import (
+    AssetStore,
+    ReferenceData,
+    atomic_bytes,
+    load_model,
+    normalize_mode,
+    safe_slug,
+    save_model,
+)
 from .model import (
     CARD_KINDS,
     BuildCardImage,
@@ -31,7 +40,7 @@ from .model import (
     TierListMetadata,
     TierListPlacement,
 )
-from .render import BuildCardRenderer, TierListCardRenderer
+from .render import BuildCardRenderer, TeamsCardRenderer, TierListCardRenderer
 
 _METADATA_LOCKS: dict[Path, Any] = {}
 _LOCKS_GUARD = threading.Lock()
@@ -49,15 +58,16 @@ class BuildRenderError(RuntimeError):
 
 
 class BuildDataUnavailable(ValueError):
-    """An indexed character has no usable published guide yet."""
+    """An indexed character has no usable source data for the requested card."""
 
 
-def _validate_build_data(build: CharacterBuild) -> None:
+def _validate_build_data(build: CharacterBuild, card: CardKind = "guide") -> None:
     missing = []
-    if not build.light_cones:
-        missing.append("light cones")
-    if not any(group.recommendations for group in build.relic_sets):
-        missing.append("relic sets")
+    if card == "guide":
+        if not build.light_cones:
+            missing.append("light cones")
+        if not any(group.recommendations for group in build.relic_sets):
+            missing.append("relic sets")
     if build.character.drawcard is None:
         missing.append("splash-art reference")
     if missing:
@@ -109,8 +119,8 @@ class HSR_Guide:
     def _validate_card(card: str, height: int) -> None:
         if card not in CARD_KINDS:
             raise ValueError(f"card must be one of {', '.join(CARD_KINDS)}")
-        if card != "guide":
-            raise NotImplementedError(f"The {card} card is reserved; only the concise guide is implemented")
+        if card == "analytics":
+            raise NotImplementedError("The analytics card is reserved; guide and teams cards are implemented")
         if isinstance(height, bool) or not isinstance(height, int) or height < 1080:
             raise ValueError("height must be an integer of at least 1080 pixels")
 
@@ -119,10 +129,11 @@ class HSR_Guide:
         character: str | int | Identifier | CharacterBuild,
         *,
         card: CardKind = "guide",
-        height: int = 1200,
+        height: int | None = None,
         refresh: bool = False,
         cached_data: bool = False,
     ) -> Path:
+        height = height if height is not None else (1200 if card == "guide" else 1080)
         self._validate_card(card, height)
         if refresh and cached_data:
             raise ValueError("refresh and cached_data cannot be combined")
@@ -135,16 +146,32 @@ class HSR_Guide:
             async with self._source() as client:
                 identifier = getattr(character, "official_id", None) or getattr(character, "identifier", character)
                 build = await client.character_build(identifier, detailed=False, force_new=refresh)
-        _validate_build_data(build)
+        _validate_build_data(build, card)
         async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=60)) as session:
-            await self._cache_build_assets(session, [build], refresh=refresh)
-        path = await asyncio.to_thread(self._render_image, build, height)
+            await self._cache_build_assets(session, [build], refresh=refresh, card=card)
+        path = await asyncio.to_thread(self._render_image, build, height, card)
         await asyncio.to_thread(self._publish_metadata, [(build, path)])
         await asyncio.to_thread(save_model, self.root / "data" / "builds" / f"{build.character.slug}.json", build)
         return path
 
-    async def render_all_builds(self, *, height: int = 1200, refresh: bool = False) -> list[Path]:
-        self._validate_card("guide", height)
+    async def teams(
+        self, character: str | int | Identifier | CharacterBuild, *, height: int = 1080,
+        refresh: bool = False, cached_data: bool = False,
+    ) -> Path:
+        """Render the supplied teams UI from ranked endgame teams and synergies."""
+        return await self.render_build_card(
+            character, card="teams", height=height, refresh=refresh, cached_data=cached_data,
+        )
+
+    async def render_all_builds(
+        self, *, height: int = 1200, teams_height: int = 1080, refresh: bool = False,
+        cards: tuple[CardKind, ...] = ("guide", "teams"),
+    ) -> list[Path]:
+        cards = tuple(dict.fromkeys(cards))
+        if not cards:
+            raise ValueError("cards must contain at least one implemented card kind")
+        for card in cards:
+            self._validate_card(card, height if card == "guide" else teams_height)
         errors: list[tuple[str, str]] = []
         completed = 0
         async with self._source() as source, aiohttp.ClientSession(
@@ -153,29 +180,38 @@ class HSR_Guide:
             characters = await source.list_characters(force_new=refresh)
             semaphore = asyncio.Semaphore(self.concurrency)
 
-            async def render_one(entry: Identifier) -> tuple[CharacterBuild, Path] | None:
+            async def render_one(entry: Identifier) -> list[tuple[CharacterBuild, Path]]:
                 nonlocal completed
                 try:
                     async with semaphore:
                         identifier = getattr(entry, "official_id", None) or entry.identifier
                         build = await source.character_build(identifier, detailed=False, force_new=refresh)
-                        _validate_build_data(build)
-                        await self._cache_build_assets(session, [build], refresh=refresh)
-                        path = await asyncio.to_thread(self._render_image, build, height)
+                        records = []
+                        for card in cards:
+                            try:
+                                _validate_build_data(build, card)
+                                await self._cache_build_assets(session, [build], refresh=refresh, card=card)
+                                path = await asyncio.to_thread(
+                                    self._render_image, build, height if card == "guide" else teams_height, card,
+                                )
+                                records.append((build, path))
+                            except Exception as exc:
+                                errors.append((f"{entry.name} ({card})", f"{type(exc).__name__}: {exc}"))
+                                _LOGGER.warning("%s (%s): %s", entry.name, card, exc)
                         await asyncio.to_thread(
                             save_model, self.root / "data" / "builds" / f"{build.character.slug}.json", build,
                         )
                         completed += 1
-                        _LOGGER.info("[%s/%s] Rendered %s", completed, len(characters), entry.name)
-                        return build, path
+                        _LOGGER.info("[%s/%s] Rendered %s card(s) for %s", completed, len(characters), len(records), entry.name)
+                        return records
                 except Exception as exc:
                     completed += 1
                     errors.append((entry.name, f"{type(exc).__name__}: {exc}"))
                     _LOGGER.warning("[%s/%s] %s: %s", completed, len(characters), entry.name, exc)
-                    return None
+                    return []
 
             results = await asyncio.gather(*(render_one(entry) for entry in characters))
-        published = [item for item in results if item is not None]
+        published = [item for records in results for item in records]
         if published:
             await asyncio.to_thread(self._publish_metadata, published)
         if errors:
@@ -207,10 +243,11 @@ class HSR_Guide:
 
     async def _cache_build_assets(
         self, session: aiohttp.ClientSession, builds: list[CharacterBuild], *, refresh: bool = False,
+        card: CardKind = "guide",
     ) -> None:
         """Prepare shared runtime memory; no downloaded image is persisted."""
         for build in builds:
-            await self.assets.prepare(build, session=session, refresh=refresh)
+            await self.assets.prepare(build, session=session, refresh=refresh, card=card)
 
     @staticmethod
     def _save_image(image: Image.Image, path: Path) -> None:
@@ -218,12 +255,19 @@ class HSR_Guide:
         image.save(buffer, format="PNG")
         atomic_bytes(path, buffer.getvalue())
 
-    def _render_image(self, build: CharacterBuild, height: int) -> Path:
-        image = BuildCardRenderer(self.assets).render(build, height=height)
+    def _render_image(self, build: CharacterBuild, height: int, card: CardKind = "guide") -> Path:
+        renderer = {"guide": BuildCardRenderer, "teams": TeamsCardRenderer}[card]
+        image = renderer(self.assets).render(build, height=height)
         directory = self.output / safe_slug(build.character.slug)
+        for obsolete in ("materials", "detailed"):
+            legacy = directory / obsolete
+            if legacy.is_symlink():
+                legacy.unlink()
+            elif legacy.is_dir():
+                shutil.rmtree(legacy)
         for kind in CARD_KINDS:
             (directory / kind).mkdir(parents=True, exist_ok=True)
-        path = directory / "guide" / "guide.png"
+        path = directory / card / f"{card}.png"
         self._save_image(image, path)
         return path
 
@@ -257,7 +301,7 @@ class HSR_Guide:
                 identity = build.character
                 previous = characters.get(identity.slug)
                 images = dict(previous.images) if previous else {}
-                images["guide"] = self._image_link(image_path, build.source.content_sha256)
+                images[image_path.parent.name] = self._image_link(image_path, build.source.content_sha256)
                 record = BuildCharacter(
                     identifier=identity.slug, slug=identity.slug, name=identity.name,
                     official_id=identity.official_id, images=images,

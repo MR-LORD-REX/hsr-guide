@@ -3,6 +3,7 @@
 import shutil
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from unittest.mock import AsyncMock
 
 import pytest
 
@@ -53,6 +54,26 @@ def test_raw_card_url_falls_back_to_repository_path_with_url_encoding():
         source_sha256="b" * 64, rendered_at=datetime(2026, 12, 6, tzinfo=UTC), width=1920, height=1200,
     )
     assert raw_card_url(image) == "https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/outputs/builds/name%20with%20spaces/guide/guide.png"
+
+
+async def test_teams_cards_have_raw_previews_downloads_and_modal_choices(tmp_path, analytics_build, assets, monkeypatch):
+    project = Path(__file__).resolve().parents[1]
+    shutil.copytree(project / "site", tmp_path / "site")
+    shutil.copytree(project / "src/hsr_guide/assets", tmp_path / "src/hsr_guide/assets")
+    guide = HSR_Guide(tmp_path, assets=assets, repository="owner/repository")
+    monkeypatch.setattr(assets, "prepare", AsyncMock())
+    await guide.render_build_card(analytics_build)
+    await guide.teams(analytics_build)
+    character = build_gallery(tmp_path)["characters"][0]
+    assert set(character["cards"]) == {"guide", "teams"}
+    teams = character["cards"]["teams"]
+    assert teams["image"] == "https://raw.githubusercontent.com/owner/repository/main/outputs/builds/acheron/teams/teams.png"
+    assert (teams["width"], teams["height"]) == (1920, 1080)
+    page = (tmp_path / "docs" / character["page"] / "index.html").read_text(encoding="utf-8")
+    assert f'src="{teams["image"]}"' in page
+    assert f'href="{teams["image"]}" download="acheron-teams.png"' in page
+    assert 'id="dialog-card-tabs"' in (tmp_path / "docs/index.html").read_text(encoding="utf-8")
+    assert "detailed cards" not in page and "01 / 04" not in page
 
 
 def test_three_day_checkpoint_works_across_month_boundaries(tmp_path):

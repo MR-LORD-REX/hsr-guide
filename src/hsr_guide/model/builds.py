@@ -1,12 +1,12 @@
-"""Standalone metadata contracts for the four character card kinds."""
+"""Standalone metadata contracts for the three character card kinds."""
 
 from datetime import datetime
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
-CardKind = Literal["guide", "materials", "analytics", "detailed"]
-CARD_KINDS: tuple[CardKind, ...] = ("guide", "materials", "analytics", "detailed")
+CardKind = Literal["guide", "analytics", "teams"]
+CARD_KINDS: tuple[CardKind, ...] = ("guide", "analytics", "teams")
 
 
 class BuildCardImage(BaseModel):

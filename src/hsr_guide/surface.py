@@ -561,13 +561,13 @@ def hero(D: CharacterBuild, w, h, fx=0.5, fy=0.5, fade=('l', 'r', 'b'), *, lift=
     a.putalpha(ImageChops.multiply(a.split()[3], Image.fromarray((m * 255).astype('uint8'))))
     return a
 
-def frame(D: CharacterBuild, W, H, k, art_cx):
+def frame(D: CharacterBuild, W, H, k, art_cx, *, title='Concise Build Guide'):
     acc = ELEM.get(D.character.element, (185, 130, 255))
     art = _ASSET_STORE.get().image(D.character.drawcard, required=True)
     cv = bgimg(W, H, acc, art_cx, 0.45, art)
     d = ImageDraw.Draw(cv)
     m = int(28 * k)
-    t = T('HONKAI: STAR RAIL   |   Concise Build Guide', 21 * k, GOLD)
+    t = T(f'HONKAI: STAR RAIL   |   {title}', 21 * k, GOLD)
     put(cv, t, m, int(14 * k))
     pv = f'Patch {D.nanoka.version}' if D.nanoka else ''
     t2 = T(pv, 21 * k, MUT)

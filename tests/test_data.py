@@ -7,7 +7,15 @@ import pytest
 from PIL import Image
 
 from hsr_guide import AssetStore, ImageCache, ReferenceData
-from hsr_guide.data import combined_materials, load_model, render_assets, save_model, top_teams
+from hsr_guide.data import (
+    combined_materials,
+    load_model,
+    ranked_teams,
+    render_assets,
+    save_model,
+    team_modes,
+    top_teams,
+)
 
 
 def test_combined_materials_adds_shared_totals_without_changing_source(materials_build):
@@ -76,6 +84,18 @@ async def test_parallel_stores_fetch_each_url_once_and_never_write_files(tmp_pat
     assert first.image(build.character.drawcard).size == (30, 60)
     await second.prepare(build, session=session)
     assert len(session.calls) == len(render_assets(build))
+    assert list(tmp_path.iterdir()) == []
+
+
+async def test_teams_cache_fetches_ranked_portraits_but_not_guide_equipment(tmp_path, analytics_build):
+    store, session = AssetStore(tmp_path, cache=ImageCache()), ImageSession()
+    await store.prepare(analytics_build, card="teams", session=session)
+    references = render_assets(analytics_build, card="teams")
+    assert len(session.calls) == len({str(reference.source_url) for reference in references})
+    assert not any("light-cones/" in url or "relics/" in url for url in session.calls)
+    assert all(store.image(reference) is not None for reference in references)
+    assert [mode.mode for mode in team_modes(analytics_build)] == ["moc", "pf", "as", "anomaly"]
+    assert [team.rank for team in ranked_teams(analytics_build.teams[0])] == [2, 20, None]
     assert list(tmp_path.iterdir()) == []
 
 

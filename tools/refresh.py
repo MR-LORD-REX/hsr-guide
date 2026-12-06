@@ -36,10 +36,10 @@ async def refresh(args: argparse.Namespace) -> None:
     guide = HSR_Guide(args.root, repository=args.repository)
     for index, mode in enumerate(("MOC", "PF", "AS")):
         print(await guide.tierlist(mode, refresh=index == 0))
-    print(f"Verified {verify(args.root)} guide cards")
+    print(f"Verified {verify(args.root)} character cards")
     report = json.loads((args.root / "outputs/render-report.json").read_text(encoding="utf-8"))
     if report["failed"]:
-        raise RuntimeError("Guide failures remain; see outputs/render-report.json. The refresh checkpoint was not advanced.")
+        raise RuntimeError("Card failures remain; see outputs/render-report.json. The refresh checkpoint was not advanced.")
     atomic_bytes(args.root / "outputs/refresh-state.json", (json.dumps({
         "last_success_at": datetime.now(UTC).isoformat(), "interval_days": 3,
     }, indent=2) + "\n").encode())
@@ -50,6 +50,7 @@ def main() -> None:
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--repository")
     parser.add_argument("--height", type=int, default=1200)
+    parser.add_argument("--teams-height", type=int, default=1080)
     parser.add_argument("--concurrency", type=int, default=2)
     parser.add_argument("--force", action="store_true", help="Ignore the three-day checkpoint")
     parser.add_argument("--check-due", action="store_true", help="Only report whether a refresh is due")

@@ -79,17 +79,25 @@ function clearFilters() {
   renderCharacters();
 }
 
-function openGuide(character) {
+function openGuide(character, kind = "guide") {
   const dialog = find("#card-dialog");
+  const cards = character.cards || { guide: { image: character.image, width: character.width, height: character.height } };
+  const card = cards[kind] || cards.guide;
+  kind = cards[kind] ? kind : "guide";
+  find("#dialog-card-kind").textContent = kind === "teams" ? "TEAMS / 03" : "CONCISE GUIDE / 01";
+  find("#dialog-card-status").textContent = kind === "teams" ? "Teams card 03 / 03" : "Guide card 01 / 03";
+  const tabs = find("#dialog-card-tabs");
+  tabs.innerHTML = ["guide", "teams"].filter((key) => cards[key]).map((key) => '<button type="button" class="mode-tab" aria-pressed="' + (key === kind) + '" data-card="' + key + '">' + (key === "guide" ? "Concise guide" : "Teams") + '</button>').join("");
+  tabs.querySelectorAll("button").forEach((button) => button.addEventListener("click", () => openGuide(character, button.dataset.card)));
   find("#dialog-title").textContent = character.name;
   const image = find("#dialog-image");
-  image.src = character.image;
-  image.alt = character.name + " concise build guide";
-  image.width = character.width;
-  image.height = character.height;
+  image.src = card.image;
+  image.alt = character.name + (kind === "teams" ? " endgame teams" : " concise build guide");
+  image.width = card.width;
+  image.height = card.height;
   const download = find("#dialog-download");
-  download.href = character.image;
-  download.download = character.slug + "-guide.png";
+  download.href = card.image;
+  download.download = character.slug + "-" + kind + ".png";
   find("#dialog-source").href = character.source;
   find("#dialog-page").href = character.page;
   if (!dialog.open) dialog.showModal();
@@ -155,7 +163,7 @@ find("#card-dialog").addEventListener("close", () => {
   if (location.hash.startsWith("#builds/")) history.replaceState(null, "", "#builds");
   document.title = "Star Rail build archive · HSR Guide";
 });
-find("#dialog-image").addEventListener("error", () => { showToast("The guide image could not load. Try the character page."); });
+find("#dialog-image").addEventListener("error", () => { showToast("The card image could not load. Try the character page."); });
 document.addEventListener("keydown", (event) => {
   if (event.key === "/" && !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName) && !find("#card-dialog").open) {
     event.preventDefault();

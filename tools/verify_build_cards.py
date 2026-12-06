@@ -1,4 +1,4 @@
-"""Verify published guide images against the standalone metadata contract."""
+"""Verify published character images against the standalone metadata contract."""
 
 import argparse
 import hashlib
@@ -7,13 +7,18 @@ from pathlib import Path
 from PIL import Image
 
 from hsr_guide.data import load_model
-from hsr_guide.model import BuildMetadata
+from hsr_guide.model import BuildCharacter, BuildMetadata
 
 
 def verify(root: Path) -> int:
     metadata = load_model(root / "outputs" / "builds" / "metadata.json", BuildMetadata)
     count = 0
     for character in metadata.characters:
+        directory = root / "outputs" / "builds" / character.slug
+        if load_model(directory / "metadata.json", BuildCharacter) != character:
+            raise ValueError(f"Character and build metadata differ: {character.slug}")
+        if any((directory / kind).exists() for kind in ("materials", "detailed")):
+            raise ValueError(f"Obsolete card folders remain: {directory}")
         for kind, record in character.images.items():
             expected = f"outputs/builds/{character.slug}/{kind}/{kind}.png"
             if record.path != expected:

@@ -8,6 +8,7 @@ from prydwen.games.star_rail.models.tiers import ModeTierList
 
 from .data import AssetStore
 from .surface import render_guide
+from .teams_surface import render_teams
 from .tier_surface import TierSurface
 
 
@@ -19,6 +20,16 @@ class BuildCardRenderer:
 
     def render(self, build: CharacterBuild, *, height: int = 1200) -> Image.Image:
         return render_guide(build, H=height, assets=self.assets).convert("RGB")
+
+
+class TeamsCardRenderer:
+    """Render endgame team columns with the supplied teams-card UI."""
+
+    def __init__(self, assets: AssetStore) -> None:
+        self.assets = assets
+
+    def render(self, build: CharacterBuild, *, height: int = 1080) -> Image.Image:
+        return render_teams(build, height=height, assets=self.assets).convert("RGB")
 
 
 class TierListCardRenderer:

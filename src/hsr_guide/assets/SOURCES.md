@@ -7,6 +7,8 @@
   energy/healing icons from hsr_cards/src/hsr_cards/assets/prydwen_builds/property.
 - Panels and relic slots: supplied teams.png, relics.png, materials.png, body.png,
   feet.png, sphere.png, and rope.png in the workspace root.
+- Endgame headers: supplied memory-of-chaos.png, pure-fiction.png,
+  apocalyptic-shadow.png, and anomaly-arbitration.png in the workspace root.
 
 Character portraits, splash art, skills, materials, cones, and relic-set art are
 requested from the exact URLs in typed prydwen-py AssetRef objects at runtime.
