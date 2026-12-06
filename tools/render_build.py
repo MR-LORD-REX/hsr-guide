@@ -1,0 +1,28 @@
+"""Render one concise guide from live or previously cached source models."""
+
+import argparse
+import asyncio
+from pathlib import Path
+
+from hsr_guide import HSR_Guide
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("character", nargs="?", default="acheron")
+    parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument("--height", type=int, default=1200)
+    parser.add_argument("--cached-data", action="store_true", help="Reuse source data; artwork is fetched at runtime")
+    parser.add_argument("--refresh", action="store_true")
+    parser.add_argument("--repository")
+    args = parser.parse_args()
+    guide = HSR_Guide(args.root, repository=args.repository)
+    path = asyncio.run(guide.render_build_card(
+        args.character, height=args.height, cached_data=args.cached_data, refresh=args.refresh,
+    ))
+    print(path)
+
+
+if __name__ == "__main__":
+    main()
+

@@ -1,0 +1,85 @@
+"""Small typed guide and tier fixtures independent of live source caches."""
+
+from datetime import UTC, datetime
+from pathlib import PurePosixPath
+
+import pytest
+from PIL import Image
+from prydwen.core.models import SourceInfo
+from prydwen.games.star_rail.models.builds import (
+    CharacterBuild,
+    LightConeRecommendation,
+    RelicRecommendation,
+    RelicWeightGroup,
+)
+from prydwen.games.star_rail.models.common import AssetRef, CharacterIdentity, CharacterStats
+from prydwen.games.star_rail.models.tiers import ModeTierList, RoleHeader, Tier, TierCharacter, TierGroup, TierRole
+
+from hsr_guide import AssetStore, ImageCache
+from hsr_guide.data import render_assets
+
+
+def asset(url_path: str) -> AssetRef:
+    return AssetRef(
+        ref="prydwen:cdn.prydwen.gg/" + url_path,
+        provider="prydwen", relative_path="prydwen/cdn.prydwen.gg/" + url_path,
+        local_name=PurePosixPath(url_path).name, source_url="https://cdn.prydwen.gg/" + url_path,
+    )
+
+
+@pytest.fixture
+def build() -> CharacterBuild:
+    source = SourceInfo(
+        url="https://www.prydwen.gg/star-rail/characters/acheron",
+        fetched_at=datetime(2026, 12, 5, tzinfo=UTC), updated_on="2026-11-28", content_sha256="a" * 64,
+    )
+    return CharacterBuild(
+        source=source, generated_at=source.fetched_at,
+        character=CharacterIdentity(
+            name="Acheron", slug="acheron", element="Lightning", path="Nihility", rarity=5,
+            source_url=source.url, nanoka_id=1308, drawcard=asset("characters/acheron.webp"),
+        ),
+        stats=CharacterStats(hp=1125, atk=698, defence=436, speed=101),
+        light_cones=[LightConeRecommendation(
+            name="Along the Passing Shore", rarity=5, superimposition=1, score_text="100%", weight="best",
+            asset=asset("light-cones/shore.webp"),
+        )],
+        relic_sets=[RelicWeightGroup(
+            heading="Best", slot=slot, weight="best", recommendations=[RelicRecommendation(
+                name=name, pieces=pieces, slot=slot, score_text="100%", weight="best", asset=asset(url),
+            )],
+        ) for slot, name, pieces, url in (
+            ("cavern", "Pioneer Diver of Dead Waters", 4, "relics/pioneer.webp"),
+            ("planar", "Izumo Gensei and Takama Divine Realm", 2, "relics/izumo.webp"),
+        )],
+    )
+
+
+@pytest.fixture
+def tiers(build: CharacterBuild) -> ModeTierList:
+    headers = [RoleHeader(key=key, name=name) for key, name in (
+        ("dps", "DPS"), ("debuffer", "Debuffer"), ("support", "Support"), ("sustain", "Sustain"),
+    )]
+    character = TierCharacter(
+        name=build.character.name, slug=build.character.slug, element="Lightning", path="Nihility", rarity=5,
+        source_url=build.character.source_url, nanoka_id=1308, icon=build.character.drawcard,
+        eidolon="E2", tags=["Buff", "SP-Unfriendly"], marks=["new", "up", "watchlist"],
+    )
+    return ModeTierList(
+        source=build.source, mode="MOC", mode_key="moc", updated="November 28, 2026", roles=headers,
+        groups=[TierGroup(key="apex", name="Apex", tiers=[
+            Tier(name="T0", key="t0", roles=[TierRole(
+                key=header.key, name=header.name, characters=[character] if header.key in {"dps", "support"} else [],
+            ) for header in headers]),
+            Tier(name="T1", key="t1", roles=[TierRole(key=header.key, name=header.name) for header in headers]),
+        ])],
+    )
+
+
+@pytest.fixture
+def assets(tmp_path, build: CharacterBuild) -> AssetStore:
+    store = AssetStore(tmp_path, cache=ImageCache())
+    for reference in render_assets(build):
+        store.cache.put(store.key(reference), Image.new("RGBA", (300, 600), (110, 65, 160, 255)))
+    return store
+
