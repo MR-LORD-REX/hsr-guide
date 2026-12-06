@@ -18,7 +18,7 @@ from urllib.parse import urlsplit
 
 import aiohttp
 from PIL import Image
-from prydwen.games.star_rail.models.builds import CharacterBuild
+from prydwen.games.star_rail.models.builds import CharacterBuild, TeamVariant
 from prydwen.games.star_rail.models.common import AssetRef
 from prydwen.games.star_rail.models.tiers import ModeTierList, TierLists
 from pydantic import BaseModel
@@ -102,12 +102,29 @@ def iter_assets(value: Any) -> Iterator[AssetRef]:
             yield from iter_assets(item)
 
 
+def top_teams(build: CharacterBuild) -> list[tuple[str, TeamVariant]]:
+    """Choose the best-ranked team per mode only when editorial teams are absent."""
+    if build.editorial_teams:
+        return []
+    selected = []
+    for key, label in (("moc", "MoC"), ("pf", "PF"), ("as", "AS"), ("anomaly", "Anomaly")):
+        variants = [
+            variant for mode in build.teams if mode.mode.casefold() == key
+            for variant in mode.variants if variant.characters
+        ]
+        if variants:
+            team = min(variants, key=lambda item: item.rank if item.rank is not None and item.rank > 0 else float("inf"))
+            selected.append((label, team))
+    return selected
+
+
 def render_assets(data: CharacterBuild | ModeTierList) -> list[AssetRef]:
     if isinstance(data, CharacterBuild):
         values = (
             data.character.drawcard, data.light_cones[:4], data.relic_sets, data.editorial_teams[:3],
             data.synergies[:9], data.main_stats, data.stat_targets, data.trace_priority,
             data.trace_bonuses, data.profile.materials,
+            [team.character_assets[:4] for _, team in top_teams(data)],
         )
     else:
         values = tuple(

@@ -128,9 +128,15 @@ claiming unfinished cards exist.
 ## Template behavior
 
 The supplied layout controls content limits: up to four light cones, three editorial
-teams, and nine synergies. Long trace priorities wrap labels and tighten spacing to
+teams, and nine synergies. When editorial teams are absent, TOP TEAMS shows the
+highest-ranked available analytics team for MoC, PF, AS, and Anomaly, in that order.
+Tied or unranked teams retain source order, and modes without data are omitted.
+All four available mode teams remain visible while the left column adapts to their
+height, reclaiming spare light-cone panel space as needed. Only the selected teams’
+portraits are fetched at runtime and cached in memory.
+Long trace priorities wrap labels and tighten spacing to
 fit the center column, scaling the complete row only when necessary. The central
-character artwork is raised by 20% of its frame height. Long stat-target text can
-still clip in fixed-width cells; source values are retained without reinterpretation.
+character artwork is raised by 20% of its frame height. Long stat-target values
+wrap onto additional lines within their cells, preserving the complete suggestion.
 Optional recommendations without artwork, such as Flex relic slots, use the existing
 glyph tile. Unpublished scores remain blank instead of printing a Python null value.

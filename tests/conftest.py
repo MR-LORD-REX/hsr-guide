@@ -11,6 +11,8 @@ from prydwen.games.star_rail.models.builds import (
     LightConeRecommendation,
     RelicRecommendation,
     RelicWeightGroup,
+    TeamMode,
+    TeamVariant,
 )
 from prydwen.games.star_rail.models.common import AssetRef, CharacterIdentity, CharacterStats
 from prydwen.games.star_rail.models.tiers import (
@@ -60,6 +62,27 @@ def build() -> CharacterBuild:
             ("planar", "Izumo Gensei and Takama Divine Realm", 2, "relics/izumo.webp"),
         )],
     )
+
+
+@pytest.fixture
+def analytics_build(build: CharacterBuild) -> CharacterBuild:
+    modes = []
+    for key, label in reversed((("moc", "MoC"), ("pf", "PF"), ("as", "AS"), ("anomaly", "Anomaly"))):
+        modes.append(TeamMode(mode=key, label=label, variants=[
+            TeamVariant(
+                rank=20, characters=["Unused Team"],
+                character_assets=[asset(f"teams/{key}/unused.webp")],
+            ),
+            TeamVariant(
+                rank=2, characters=[f"{label} Damage", "Second Damage", "Team Support", "Team Sustain"],
+                character_assets=[asset(f"teams/{key}/selected-{index}.webp") for index in range(4)],
+            ),
+            TeamVariant(
+                characters=["Unranked Team"],
+                character_assets=[asset(f"teams/{key}/unranked.webp")],
+            ),
+        ]))
+    return build.model_copy(update={"teams": modes})
 
 
 @pytest.fixture

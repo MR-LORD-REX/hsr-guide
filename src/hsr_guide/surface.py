@@ -10,7 +10,7 @@ How the dynamic layout works
   * fit_cols() renders all sections of every column at decreasing scales (LADDER) until every column fits the
     available height, then builds the panels with one shared scale so text sizes stay consistent
   * sections that return None are skipped and the freed height is shared by the remaining panels
-  * if even the smallest scale does not fit with lim=3, fewer teams/synergies are shown (lim 2, then 1)
+  * if even the smallest scale does not fit with lim=3, fewer editorial teams/synergies are shown (lim 2, then 1)
 """
 from contextvars import ContextVar
 from functools import lru_cache
@@ -21,10 +21,12 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 from prydwen.games.star_rail.models.builds import BuildRating, CharacterBuild
 from prydwen.games.star_rail.models.common import AssetRef
 
-from .data import PACKAGE_ASSETS, AssetStore
+from .data import PACKAGE_ASSETS, AssetStore, top_teams
 
 FD = str(PACKAGE_ASSETS / 'fonts' / 'DIN-Bold.ttf')
 FI = str(PACKAGE_ASSETS / 'fonts' / 'hsr-icon.ttf')
+CHARACTER_ICON_SCALE = 1.3
+LIGHT_CONE_ICON_SCALE = 1.3
 TITLE_ICONS = {
     'teams': str(PACKAGE_ASSETS / 'icons' / 'teams.png'),
     'relics': str(PACKAGE_ASSETS / 'icons' / 'relics.png'),
@@ -194,9 +196,10 @@ def short(n):
 
 def chip(name, asset, sz, lab=True):
     source = _ASSET_STORE.get().image(asset)
-    ic = source.resize((int(sz), int(sz)), LZ) if source is not None else tile(int(sz), int(sz), MUT, 'character')
-    ic = rround(ic, max(6, int(sz / 7)))
-    ImageDraw.Draw(ic).rounded_rectangle([0, 0, ic.width - 1, ic.height - 1], max(6, int(sz / 7)), outline=(255, 255, 255, 70), width=2)
+    icon_size = int(sz * CHARACTER_ICON_SCALE)
+    ic = source.resize((icon_size, icon_size), LZ) if source is not None else tile(icon_size, icon_size, MUT, 'character')
+    ic = rround(ic, max(6, int(icon_size / 7)))
+    ImageDraw.Draw(ic).rounded_rectangle([0, 0, ic.width - 1, ic.height - 1], max(6, int(icon_size / 7)), outline=(255, 255, 255, 70), width=2)
     return V([ic, wrapt(short(name), max(16, sz * 0.27), TXT, sz + 18, 3, 'center') if lab else None], 3, 'center')
 
 def op(o, sz=20):
@@ -236,7 +239,7 @@ def s_lc(D: CharacterBuild, w, s, acc, lim=3):
     gx = int(12 * s)
     cols = min(n, 4)
     cw = (w - gx * (cols - 1)) // cols
-    ah = int(min(cw * 1.05, 104 * s))
+    ah = int(min(cw * 1.05, 104 * s) * LIGHT_CONE_ICON_SCALE)
     items = []
     for c in L:
         art = asset(c.asset, ah, trim=True) or tile(int(ah * 0.8), ah, GOLD, 'lightcone')
@@ -249,6 +252,14 @@ def s_lc(D: CharacterBuild, w, s, acc, lim=3):
 
 def s_teams(D: CharacterBuild, w, s, acc, lim=3):
     out = []
+    if not D.editorial_teams:
+        for mode, team in top_teams(D):
+            members = [
+                chip(name, team.character_assets[index] if index < len(team.character_assets) else None, 60 * s)
+                for index, name in enumerate(team.characters[:4])
+            ]
+            out.append(V([T(f'Top {mode} Team', 21 * s, GOLD), spread(members, w, s, 0)], 6, 'left', w))
+        return V(out, 10 * s) if out else None
     lh = T('Ag', 16 * s).height
     for t in D.editorial_teams[:lim]:
         gs = []
@@ -269,7 +280,7 @@ def s_syn(D: CharacterBuild, w, s, acc, lim=3):
     items = []
     for x in S:
         ic = chip(x.characters[0], x.character_assets[0] if x.character_assets else None, sz, lab=False)
-        items.append(Hs([ic, wrapt(x.characters[0], 19 * s, TXT, iw - sz - 12, 3)], 8))
+        items.append(Hs([ic, wrapt(x.characters[0], 19 * s, TXT, iw - ic.width - 12, 3)], 8))
     return flow([V([i], 0, 'left', iw) for i in items], w, gx, int(9 * s))
 
 def s_relics(D: CharacterBuild, w, s, acc, lim=3):
@@ -300,7 +311,7 @@ def s_goals(D: CharacterBuild, w, s, acc, lim=3):
     cols = 3 if w >= 440 * s else 2
     gx = int(10 * s)
     cw = (w - gx * (cols - 1)) // cols
-    return flow([V([Hs([stat_ico(g.stat, 24 * s, acc), T(g.stat.upper(), 17 * s, MUT)], 5), T(g.target, 26 * s, TXT)], 2, 'left', cw) for g in G], w, gx, int(10 * s))
+    return flow([V([Hs([stat_ico(g.stat, 24 * s, acc), T(g.stat.upper(), 17 * s, MUT)], 5), wrapt(g.target, 26 * s, TXT, cw - 4, max(1, len(g.target.split())))], 2, 'left', cw) for g in G], w, gx, int(10 * s))
 
 def s_eid(D: CharacterBuild, w, s, acc, lim=3):
     E = D.analytics.eidolons if D.analytics.available else None
@@ -423,7 +434,7 @@ LADDER = [1.6, 1.5, 1.45, 1.35, 1.25, 1.15, 1.06, 1.0, 0.94, 0.88, 0.82, 0.76, 0
 
 def _cs(D: CharacterBuild, spec, w, acc, k, s, lim):
     pad = int(18 * k)
-    return [c for c in [(t, g, fn(D, w - 2 * pad, s * k, acc, lim)) for t, g, fn in spec] if c[2] is not None]
+    return [c for c in [('Top Teams' if fn is s_teams and not D.editorial_teams else t, g, fn(D, w - 2 * pad, s * k, acc, lim)) for t, g, fn in spec] if c[2] is not None]
 
 def _tot(cs, k, gap):
     pad, th = (int(18 * k), int(46 * k))
@@ -566,7 +577,7 @@ def spread(gs, w, s, lh):
         for i, g in enumerate(r):
             put(im, g, int(x), 0)
             if i < len(r) - 1:
-                put(im, vline(sh, 10), int(x + g.width + gap / 2 - 5), max(0, lh + 3 + int(30 * s) - sh // 2))
+                put(im, vline(sh, 10), int(x + g.width + gap / 2 - 5), max(0, lh + 3 + int(30 * s * CHARACTER_ICON_SCALE) - sh // 2))
             x += g.width + gap
         out.append(im)
     return V(out, 6 * s, 'left', w)
@@ -620,7 +631,7 @@ def s_goalsbonus(D: CharacterBuild, w, s, acc, lim=3):
     rw = w - dw - lw
     gx = int(8 * s)
     cw = (lw - gx * 2) // 3
-    cells = [V([Hs([stat_ico(g.stat, 24 * s, None), T(g.stat.upper(), max(14, 16 * s), MUT)], 5), T(g.target, 25 * s, TXT)], 2, 'left', cw) for g in G]
+    cells = [V([Hs([stat_ico(g.stat, 24 * s, None), T(g.stat.upper(), max(14, 16 * s), MUT)], 5), wrapt(g.target, 25 * s, TXT, cw - 4, max(1, len(g.target.split())))], 2, 'left', cw) for g in G]
     left = V([subhead('Stat Goals', lw, s), flow(cells, lw, gx, int(8 * s))], 8, 'center', lw)
     rows = [Hs([stat_ico(b.stat, 26 * s, None), V([T(b.value, 22 * s, TXT), T(b.stat, max(13, 15 * s), MUT)], 0)], 7) for b in B]
     right = V([subhead('Trace Bonus', rw, s), V(rows, 6 * s, 'left')], 8, 'center', rw)
@@ -644,10 +655,10 @@ def s_mats(D: CharacterBuild, w, s, acc, lim=3):
 
 def fit_cols(D: CharacterBuild, specs, ws, h, acc, k, gap, thr=0.55):
     for lim in (3, 2, 1):
-        ss = [next((x for x in LADDER if _tot(_cs(D, sp, w, acc, k, x, lim), k, gap) <= h), LADDER[-1]) for sp, w in zip(specs, ws, strict=False)]
-        if min(ss) >= thr:
-            break
-    return [build_col(D, sp, w, h, acc, k, gap, min(ss), lim) for sp, w in zip(specs, ws, strict=False)]
+        ss = [next((x for x in LADDER if _tot(_cs(D, sp, w, acc, k, x, lim), k, gap) <= h), None) for sp, w in zip(specs, ws, strict=False)]
+        if all(scale is not None and scale >= thr for scale in ss):
+            return [build_col(D, sp, w, h, acc, k, gap, min(ss), lim) for sp, w in zip(specs, ws, strict=False)]
+    raise ValueError('Guide sections do not fit the available card height')
 SPEC_L = [('Light Cones', 'lightcone', s_lc), ('Teams', TITLE_ICONS['teams'], s_teams), ('Synergies', 'character', s_syn)]
 SPEC_R = [('Relics & Planar', TITLE_ICONS['relics'], s_relics), ('Relic Stats', TITLE_ICONS['relics'], s_stats), ('Stat Goals & Trace Bonus', 'embers', s_goalsbonus), ('Ascension & Trace Materials', TITLE_ICONS['key'], s_mats)]
 

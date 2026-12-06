@@ -4,10 +4,20 @@ from unittest.mock import patch
 
 import pytest
 from PIL import Image, ImageDraw
-from prydwen.games.star_rail.models.builds import TracePriority, TraceStep
+from prydwen.games.star_rail.models.builds import (
+    EditorTeam,
+    EditorTeamMember,
+    EditorTeamSlot,
+    StatTarget,
+    Synergy,
+    TraceBonus,
+    TracePriority,
+    TraceStep,
+)
 from prydwen.games.star_rail.models.common import CharacterStats
 
 from hsr_guide import AssetStore, BuildCardRenderer, ImageCache, TierListCardRenderer, surface
+from hsr_guide.data import render_assets, top_teams
 from hsr_guide.tier_surface import BG, GROUP_H, HEADER_H, ROLE_W, TIER_W, TITLE_H
 
 
@@ -17,6 +27,95 @@ def test_guide_draws_models_without_dictionary_serialization(build, assets):
     assert image.mode == "RGB"
     assert image.size == (1920, 1080)
     assert image.getbbox() == (0, 0, 1920, 1080)
+
+
+@pytest.mark.parametrize("limit", [3, 2, 1])
+def test_fallback_teams_keep_all_four_modes_and_use_top_teams_title(analytics_build, assets, monkeypatch, limit):
+    labels = []
+    original = surface.T
+
+    def text(label, *args, **kwargs):
+        labels.append(label)
+        return original(label, *args, **kwargs)
+
+    monkeypatch.setattr(surface, "T", text)
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        sections = surface._cs(analytics_build, surface.SPEC_L, 640, surface.GOLD, 1, .92, limit)
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert [title for title, _, _ in sections] == ["Light Cones", "Top Teams"]
+    assert [label for label in labels if label.startswith("Top ")] == [
+        "Top MoC Team", "Top PF Team", "Top AS Team", "Top Anomaly Team",
+    ]
+
+
+def test_editorial_teams_take_priority_over_analytics(analytics_build, assets):
+    editorial = EditorTeam(name="Editorial Team", slots=[EditorTeamSlot(members=[
+        EditorTeamMember(name=analytics_build.character.name, asset=analytics_build.character.drawcard),
+    ])])
+    model = analytics_build.model_copy(update={"editorial_teams": [editorial]})
+    assert top_teams(model) == []
+    assert not any("/teams/" in str(asset.source_url) for asset in render_assets(model))
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        sections = surface._cs(model, surface.SPEC_L, 640, surface.GOLD, 1, .92, 3)
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert [title for title, _, _ in sections] == ["Light Cones", "Teams"]
+
+
+@pytest.mark.parametrize("height", [1080, 1200])
+def test_four_mode_teams_fit_with_maximum_light_cones_and_synergies(analytics_build, assets, monkeypatch, height):
+    model = analytics_build.model_copy(update={
+        "light_cones": analytics_build.light_cones * 4,
+        "synergies": [Synergy(characters=[f"Character {index}"], note="") for index in range(9)],
+    })
+    panels = []
+    original = surface.panel
+
+    def panel(title, glyph, content, width, panel_height, accent, scale):
+        assert content.height + int(46 * scale) + int(18 * scale) // 2 + int(18 * scale) <= panel_height
+        panels.append((title, panel_height))
+        return original(title, glyph, content, width, panel_height, accent, scale)
+
+    monkeypatch.setattr(surface, "panel", panel)
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        with patch.object(type(model), "model_dump", side_effect=AssertionError("Use typed models")):
+            column = surface.fit_cols(model, [surface.SPEC_L], [640], height - 114, surface.GOLD, 1, 12)[0]
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert column.size == (640, height - 114)
+    assert [title for title, _ in panels] == ["Light Cones", "Top Teams", "Synergies"]
+    assert sum(panel_height for _, panel_height in panels) + 24 <= column.height
+
+
+@pytest.mark.parametrize("size", [60, 54])
+def test_character_portraits_are_thirty_percent_larger(build, assets, size):
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        portrait = surface.chip(build.character.name, build.character.drawcard, size, lab=False)
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert portrait.size == (int(size * 1.3), int(size * 1.3))
+
+
+def test_light_cone_art_is_thirty_percent_larger(build, assets, monkeypatch):
+    sizes = []
+    original = surface.asset
+
+    def asset(reference, size=None, trim=False):
+        sizes.append(size)
+        return original(reference, size, trim)
+
+    monkeypatch.setattr(surface, "asset", asset)
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        surface.s_lc(build, 604, 1, surface.GOLD)
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert sizes == [int(104 * 1.3)]
 
 
 def test_missing_optional_sections_and_unknown_stats_render(build, assets, monkeypatch):
@@ -109,6 +208,41 @@ def test_long_trace_priority_fits_available_width(build, assets, width, monkeypa
     assert row.height > 0
     assert all(word in seen for label in labels for word in label.split())
     assert not any("…" in label for label in seen)
+
+
+@pytest.mark.parametrize("with_bonuses", [False, True])
+def test_long_stat_target_wraps_without_clipping_or_truncation(build, assets, monkeypatch, with_bonuses):
+    target = "Base Speed / 134 / 160 with buffs and additional breakpoints"
+    build = build.model_copy(update={
+        "stat_targets": [StatTarget(stat="Speed", target=target)],
+        "trace_bonuses": [TraceBonus(stat="ATK", value="+18%")] if with_bonuses else [],
+    })
+    rendered_lines = []
+    original_text = surface.T
+    original_put = surface.put
+
+    def text(label, size, color=surface.TXT):
+        if size in (25, 26):
+            rendered_lines.append(label)
+        return original_text(label, size, color)
+
+    def put(destination, source, x, y):
+        if source is not None:
+            assert x >= 0 and y >= 0
+            assert x + source.width <= destination.width
+            assert y + source.height <= destination.height
+        return original_put(destination, source, x, y)
+
+    monkeypatch.setattr(surface, "T", text)
+    monkeypatch.setattr(surface, "put", put)
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        image = surface.s_goalsbonus(build, 648, 1, surface.GOLD)
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert image is not None
+    assert len(rendered_lines) >= 3
+    assert " ".join(rendered_lines) == target
 
 
 def test_short_trace_priority_keeps_existing_size(build, assets):

@@ -7,7 +7,7 @@ import pytest
 from PIL import Image
 
 from hsr_guide import AssetStore, ImageCache, ReferenceData
-from hsr_guide.data import load_model, render_assets, save_model
+from hsr_guide.data import load_model, render_assets, save_model, top_teams
 
 
 class ImageResponse:
@@ -100,6 +100,32 @@ async def test_tiers_fetch_portraits_without_unused_splash_arts(tmp_path, tiers,
     await store.prepare(model, session=session)
     assert session.calls == [str(build.character.drawcard.source_url)]
     assert store.cache.get(str(unrelated.source_url)) is None
+
+
+def test_top_teams_selects_one_best_ranked_team_per_mode_in_display_order(analytics_build):
+    selected = top_teams(analytics_build)
+    assert [mode for mode, _ in selected] == ["MoC", "PF", "AS", "Anomaly"]
+    assert all(team.rank == 2 for _, team in selected)
+    assert all(team.characters[0] == f"{mode} Damage" for mode, team in selected)
+
+
+@pytest.mark.parametrize("rank", [None, 2])
+def test_top_teams_keeps_source_order_for_ties_and_omits_missing_modes(analytics_build, rank):
+    mode = analytics_build.teams[0]
+    first, second = [variant.model_copy(update={"rank": rank}) for variant in mode.variants[:2]]
+    missing = mode.model_copy(update={"mode": "moc", "variants": []})
+    model = analytics_build.model_copy(update={"teams": [mode.model_copy(update={"variants": [first, second]}), missing]})
+    assert top_teams(model) == [("Anomaly", first)]
+
+
+async def test_fallback_teams_fetch_only_selected_portraits_in_memory(tmp_path, analytics_build):
+    store, session = AssetStore(tmp_path, cache=ImageCache()), ImageSession()
+    await store.prepare(analytics_build, session=session)
+    selected = {str(icon.source_url) for _, team in top_teams(analytics_build) for icon in team.character_assets}
+    assert len(selected) == 16
+    assert selected <= set(session.calls)
+    assert not any("/unused.webp" in url or "/unranked.webp" in url for url in session.calls)
+    assert list(tmp_path.iterdir()) == []
 
 
 def test_memory_cache_enforces_lru_and_byte_limits():
