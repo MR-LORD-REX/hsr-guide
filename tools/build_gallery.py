@@ -1,0 +1,144 @@
+"""Publish a static Star Rail archive from typed source and image metadata."""
+
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import os
+import shutil
+from pathlib import Path
+from urllib.parse import urlparse
+
+from hsr_guide.data import ReferenceData, atomic_bytes, load_model
+from hsr_guide.model import BuildMetadata, TierListMetadata
+
+REPOSITORY = "https://github.com/MR-LORD-REX/hsr-guide"
+MODE_NAMES = {"MOC": "Memory of Chaos", "PF": "Pure Fiction", "AS": "Apocalyptic Shadow"}
+
+
+def site_url() -> str:
+    value = os.getenv("SITE_URL", "").strip() or "https://mr-lord-rex.github.io/hsr-guide/"
+    parsed = urlparse(value)
+    if parsed.scheme not in {"http", "https"} or not parsed.netloc or parsed.query or parsed.fragment:
+        raise ValueError("SITE_URL must be an absolute HTTP(S) URL without a query or fragment")
+    return value.rstrip("/") + "/"
+
+
+def write_text(path: Path, text: str) -> None:
+    atomic_bytes(path, text.encode("utf-8"))
+
+
+def page(title: str, description: str, content: str, canonical: str) -> str:
+    escape = html.escape
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{escape(title)} · HSR Guide</title><meta name="description" content="{escape(description, quote=True)}">
+<meta name="theme-color" content="#10121e"><link rel="canonical" href="{escape(canonical, quote=True)}">
+<link rel="icon" href="../../favicon.svg"><link rel="stylesheet" href="../../styles.css"></head>
+<body class="detail-page"><a class="back-link" href="../../index.html">← Return to the archive</a>
+<main class="detail-content"><p class="eyebrow">ASTRAL ARCHIVE / HSR GUIDE</p><h1>{escape(title)}</h1>
+<p class="lede">{escape(description)}</p>{content}</main>
+<footer>Independent fan project. Game artwork © HoYoverse. Build data from Prydwen.</footer></body></html>'''
+
+
+def build_gallery(root: Path, stage: Path | None = None) -> dict:
+    root = root.resolve()
+    docs = root / "docs"
+    if stage is not None:
+        stage = stage.resolve()
+        if stage == root or stage == docs or root.is_relative_to(stage):
+            raise ValueError("Stage must be a separate output directory")
+    shutil.copytree(root / "site", docs, dirs_exist_ok=True)
+    shared = root / "src/hsr_guide/assets"
+    for directory in ("fonts", "elements", "paths"):
+        shutil.copytree(shared / directory, docs / "assets" / directory, dirs_exist_ok=True)
+    metadata = load_model(root / "outputs/builds/metadata.json", BuildMetadata)
+    reference = ReferenceData(root)
+    characters = []
+    public_cards: list[tuple[Path, str]] = []
+    urls = [site_url()]
+    for record in sorted(metadata.characters, key=lambda item: item.name.casefold()):
+        if "guide" not in record.images:
+            continue
+        build = reference.build(record.slug)
+        character = build.character
+        image = record.images["guide"]
+        source = root / image.path
+        if not source.is_file():
+            raise FileNotFoundError(source)
+        destination = f"cards/builds/{record.slug}/guide.png"
+        public_cards.append((source, destination))
+        portrait = character.icon or character.round_icon or character.drawcard
+        entry = {
+            "name": record.name, "slug": record.slug, "rarity": character.rarity,
+            "element": character.element, "path": character.path,
+            "portrait": str(portrait.source_url) if portrait else None,
+            "splash": str(character.drawcard.source_url) if character.drawcard else None,
+            "image": destination, "page": f"characters/{record.slug}/",
+            "source": str(character.source_url), "updated_at": image.rendered_at.isoformat(),
+            "source_updated": str(character.last_updated or build.source.updated_on or "") or None,
+            "width": image.width, "height": image.height,
+        }
+        characters.append(entry)
+        description = f"{character.rarity or '★'}-star {character.element or ''} / {character.path or ''}. Light cones, relics, stat goals and teams in one concise guide."
+        content = f'''<div class="detail-actions"><a class="button primary" href="../../{destination}" download="{record.slug}-guide.png">Download guide ↓</a>
+<a class="button" href="{html.escape(str(character.source_url), quote=True)}" target="_blank" rel="noopener">Read Prydwen ↗</a></div>
+<a href="../../{destination}"><img class="full-card" src="../../{destination}" alt="{html.escape(record.name, quote=True)} concise build guide" width="{image.width}" height="{image.height}"></a>
+<p class="fine-print">Rendered {image.rendered_at.strftime('%d %b %Y')} · Guide card 01 / 04. Materials, analytics and detailed cards are in development.</p>'''
+        canonical = site_url() + entry["page"]
+        write_text(docs / entry["page"] / "index.html", page(record.name, description, content, canonical))
+        urls.append(canonical)
+    tiers = []
+    for mode, label in MODE_NAMES.items():
+        path = root / f"outputs/tierlist/{mode.lower()}/metadata.json"
+        if not path.exists():
+            continue
+        tier = load_model(path, TierListMetadata)
+        destination = f"cards/tierlist/{mode.lower()}/tierlist.png"
+        public_cards.append((root / tier.image.path, destination))
+        entry = {
+            "mode": mode, "name": label, "image": destination,
+            "page": f"tier-lists/{mode.lower()}/", "source": tier.source_url,
+            "source_updated": tier.source_updated, "updated_at": tier.updated_at.isoformat(),
+            "width": tier.image.width, "height": tier.image.height,
+            "placements": len(tier.placements),
+        }
+        tiers.append(entry)
+        content = f'''<div class="detail-actions"><a class="button primary" href="../../{destination}" download="{mode.lower()}-tierlist.png">Download tier list ↓</a>
+<a class="button" href="{html.escape(tier.source_url, quote=True)}" target="_blank" rel="noopener">Methodology on Prydwen ↗</a></div>
+<img class="full-card" src="../../{destination}" alt="{label} tier list" width="{tier.image.width}" height="{tier.image.height}">'''
+        canonical = site_url() + entry["page"]
+        write_text(docs / entry["page"] / "index.html", page(label, "Role-based Star Rail character rankings from Prydwen.", content, canonical))
+        urls.append(canonical)
+    catalog = {"updated_at": metadata.updated_at.isoformat(), "repository": REPOSITORY,
+               "characters": characters, "tier_lists": tiers}
+    write_text(docs / "catalog.json", json.dumps(catalog, indent=2, ensure_ascii=False) + "\n")
+    links = "".join(f'<a href="{html.escape(item["page"], quote=True)}">{html.escape(item["name"])}</a>' for item in characters)
+    index_path = docs / "index.html"
+    index = index_path.read_text(encoding="utf-8").replace("<!-- CHARACTER_LINKS -->", links)
+    index = index.replace("<!-- CANONICAL -->", f'<link rel="canonical" href="{html.escape(site_url(), quote=True)}">')
+    write_text(index_path, index)
+    write_text(docs / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{html.escape(url)}</loc></url>" for url in urls) + "</urlset>\n")
+    write_text(docs / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {site_url()}sitemap.xml\n")
+    write_text(docs / ".nojekyll", "")
+    if stage is not None:
+        shutil.copytree(docs, stage, dirs_exist_ok=True)
+        for source, destination in public_cards:
+            target = stage / destination
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, target)
+    return catalog
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument("--stage", type=Path, help="Assemble a self-contained Pages artifact, including rendered cards")
+    args = parser.parse_args()
+    catalog = build_gallery(args.root, args.stage)
+    print(f"Published {len(catalog['characters'])} guides and {len(catalog['tier_lists'])} tier lists")
+
+
+if __name__ == "__main__":
+    main()

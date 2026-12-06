@@ -1,0 +1,3985 @@
+{
+  "source": {
+    "url": "https://www.prydwen.gg/star-rail/characters/asta",
+    "fetched_at": "2026-12-06T07:33:03.889495Z",
+    "updated_on": "2026-05-31",
+    "content_sha256": "951075cd408b8ed660263a7c545c1c8f64e09cdfc23405b9dce56319522c4b4e",
+    "parser_version": 1,
+    "extraction": "dom+embedded"
+  },
+  "diagnostics": [],
+  "nanoka": {
+    "version": "4.7",
+    "sources": [
+      {
+        "url": "https://static.nanoka.cc/manifest.json",
+        "fetched_at": "2026-12-06T07:33:04.104282Z",
+        "updated_on": null,
+        "content_sha256": "d7bc26e44e80c389387c786da90800a6bc0d4a4e345f89149f758b1273aa0489",
+        "parser_version": 1,
+        "extraction": "json"
+      },
+      {
+        "url": "https://static.nanoka.cc/hsr/4.7/character.json",
+        "fetched_at": "2026-12-06T07:33:04.689408Z",
+        "updated_on": null,
+        "content_sha256": "cbfdf3e5cee794e0ca9549d98dc9a8e35164dd8ab9ae5fab424af7e8cb43a976",
+        "parser_version": 1,
+        "extraction": "json"
+      },
+      {
+        "url": "https://static.nanoka.cc/hsr/4.7/lightcone.json",
+        "fetched_at": "2026-12-06T07:33:05.271572Z",
+        "updated_on": null,
+        "content_sha256": "7cb7aefe5743ef07b994d4e7d7597dcb634b0205c5aa8c6338a2289bc154d845",
+        "parser_version": 1,
+        "extraction": "json"
+      },
+      {
+        "url": "https://static.nanoka.cc/hsr/4.7/relicset.json",
+        "fetched_at": "2026-12-06T07:33:05.720301Z",
+        "updated_on": null,
+        "content_sha256": "3addc93e5d779671b27d6f78468d04bc127cfd793b096ff2aaac2feada405f94",
+        "parser_version": 1,
+        "extraction": "json"
+      }
+    ]
+  },
+  "schema_version": 2,
+  "generated_at": "2026-12-06T07:33:03.889495Z",
+  "detailed": false,
+  "profile": {
+    "level_label": "80/80",
+    "facts": [
+      {
+        "label": "Release Date",
+        "value": "2023-04-26"
+      },
+      {
+        "label": "Faction",
+        "value": "Herta Space Station"
+      }
+    ],
+    "overview": [],
+    "banner_history_url": null,
+    "stats": {
+      "hp": 1023,
+      "atk": 511,
+      "defence": 463,
+      "speed": 106
+    },
+    "base_stats": {
+      "hp_base": 139.2,
+      "atk_base": 69.6,
+      "def_base": 63.0,
+      "speed_base": 106.0
+    },
+    "levels": [
+      {
+        "level": 1,
+        "ascended": false,
+        "label": "1/20",
+        "stats": {
+          "hp": 139,
+          "atk": 69,
+          "defence": 63,
+          "speed": 106
+        }
+      },
+      {
+        "level": 20,
+        "ascended": false,
+        "label": "20/20",
+        "stats": {
+          "hp": 271,
+          "atk": 135,
+          "defence": 122,
+          "speed": 106
+        }
+      },
+      {
+        "level": 20,
+        "ascended": true,
+        "label": "20/30",
+        "stats": {
+          "hp": 327,
+          "atk": 163,
+          "defence": 148,
+          "speed": 106
+        }
+      },
+      {
+        "level": 30,
+        "ascended": false,
+        "label": "30/30",
+        "stats": {
+          "hp": 396,
+          "atk": 198,
+          "defence": 179,
+          "speed": 106
+        }
+      },
+      {
+        "level": 30,
+        "ascended": true,
+        "label": "30/40",
+        "stats": {
+          "hp": 452,
+          "atk": 226,
+          "defence": 204,
+          "speed": 106
+        }
+      },
+      {
+        "level": 40,
+        "ascended": false,
+        "label": "40/40",
+        "stats": {
+          "hp": 522,
+          "atk": 261,
+          "defence": 236,
+          "speed": 106
+        }
+      },
+      {
+        "level": 40,
+        "ascended": true,
+        "label": "40/50",
+        "stats": {
+          "hp": 577,
+          "atk": 288,
+          "defence": 261,
+          "speed": 106
+        }
+      },
+      {
+        "level": 50,
+        "ascended": false,
+        "label": "50/50",
+        "stats": {
+          "hp": 647,
+          "atk": 323,
+          "defence": 292,
+          "speed": 106
+        }
+      },
+      {
+        "level": 50,
+        "ascended": true,
+        "label": "50/60",
+        "stats": {
+          "hp": 702,
+          "atk": 351,
+          "defence": 318,
+          "speed": 106
+        }
+      },
+      {
+        "level": 60,
+        "ascended": false,
+        "label": "60/60",
+        "stats": {
+          "hp": 772,
+          "atk": 386,
+          "defence": 349,
+          "speed": 106
+        }
+      },
+      {
+        "level": 60,
+        "ascended": true,
+        "label": "60/70",
+        "stats": {
+          "hp": 828,
+          "atk": 414,
+          "defence": 374,
+          "speed": 106
+        }
+      },
+      {
+        "level": 70,
+        "ascended": false,
+        "label": "70/70",
+        "stats": {
+          "hp": 897,
+          "atk": 448,
+          "defence": 406,
+          "speed": 106
+        }
+      },
+      {
+        "level": 70,
+        "ascended": true,
+        "label": "70/80",
+        "stats": {
+          "hp": 953,
+          "atk": 476,
+          "defence": 431,
+          "speed": 106
+        }
+      },
+      {
+        "level": 80,
+        "ascended": true,
+        "label": "80/80",
+        "stats": {
+          "hp": 1023,
+          "atk": 511,
+          "defence": 463,
+          "speed": 106
+        }
+      }
+    ],
+    "materials": [
+      {
+        "title": "Ascension Materials",
+        "note": "Total materials needed to ascend from level 1 to level 80.",
+        "materials": [
+          {
+            "name": "Credit",
+            "quantity": 246400,
+            "quantity_text": "246,400",
+            "obtained_from": "Great Mine: Calyx · Mission rewards",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "local_name": "credit.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp"
+            }
+          },
+          {
+            "name": "Silvermane Badge",
+            "quantity": 12,
+            "quantity_text": "12",
+            "obtained_from": "Outlying Snow Plains: Silvermane Guards or other enemies · Corridor of Fading Echoes: Everwinter Shadewalkers or other enemies · Simulated Universe enemies · Assignment rewards · Embers Exchange · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp",
+              "local_name": "silvermane-badge.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp"
+            }
+          },
+          {
+            "name": "Silvermane Insignia",
+            "quantity": 13,
+            "quantity_text": "13",
+            "obtained_from": "Outlying Snow Plains: Equilibrium Level 2+ Silvermane Guards or other enemies · Corridor of Fading Echoes: Equilibrium Level 2+ Everwinter Shadewalkers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Assignment rewards · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp",
+              "local_name": "silvermane-insignia.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp"
+            }
+          },
+          {
+            "name": "Endotherm Chitin",
+            "quantity": 50,
+            "quantity_text": "50",
+            "obtained_from": "Silvermane Guard Restricted Zone: Stagnant Shadow · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/endotherm-chitin.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/endotherm-chitin.webp",
+              "local_name": "endotherm-chitin.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/endotherm-chitin.webp"
+            }
+          },
+          {
+            "name": "Silvermane Medal",
+            "quantity": 12,
+            "quantity_text": "12",
+            "obtained_from": "Outlying Snow Plains: Equilibrium Level 4+ Silvermane Guards or other enemies · Corridor of Fading Echoes: Equilibrium Level 4+ Everwinter Shadewalkers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp",
+              "local_name": "silvermane-medal.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Trace Materials",
+        "note": "Total materials needed to unlock and level every trace.",
+        "materials": [
+          {
+            "name": "Credit",
+            "quantity": 2400000,
+            "quantity_text": "2,400,000",
+            "obtained_from": "Great Mine: Calyx · Mission rewards",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "local_name": "credit.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp"
+            }
+          },
+          {
+            "name": "Tracks of Destiny",
+            "quantity": 5,
+            "quantity_text": "5",
+            "obtained_from": "Omni-Synthesizer — Material Synthesis · Nameless Honor",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/tracks-of-destiny.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/tracks-of-destiny.webp",
+              "local_name": "tracks-of-destiny.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/tracks-of-destiny.webp"
+            }
+          },
+          {
+            "name": "Harmonic Tune",
+            "quantity": 12,
+            "quantity_text": "12",
+            "obtained_from": "Robot Settlement: Calyx",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/harmonic-tune.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/harmonic-tune.webp",
+              "local_name": "harmonic-tune.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/harmonic-tune.webp"
+            }
+          },
+          {
+            "name": "Ancestral Hymn",
+            "quantity": 54,
+            "quantity_text": "54",
+            "obtained_from": "Robot Settlement: Calyx · Omni-Synthesizer — Material Synthesis",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/ancestral-hymn.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/ancestral-hymn.webp",
+              "local_name": "ancestral-hymn.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/ancestral-hymn.webp"
+            }
+          },
+          {
+            "name": "Stellaris Symphony",
+            "quantity": 105,
+            "quantity_text": "105",
+            "obtained_from": "Robot Settlement: Calyx · Omni-Synthesizer — Material Synthesis",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/stellaris-symphony.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/stellaris-symphony.webp",
+              "local_name": "stellaris-symphony.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/stellaris-symphony.webp"
+            }
+          },
+          {
+            "name": "Destroyer's Final Road",
+            "quantity": 12,
+            "quantity_text": "12",
+            "obtained_from": "Supply Zone: Echo of War",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/destroyers-final-road.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/destroyers-final-road.webp",
+              "local_name": "destroyers-final-road.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/destroyers-final-road.webp"
+            }
+          },
+          {
+            "name": "Silvermane Badge",
+            "quantity": 28,
+            "quantity_text": "28",
+            "obtained_from": "Outlying Snow Plains: Silvermane Guards or other enemies · Corridor of Fading Echoes: Everwinter Shadewalkers or other enemies · Simulated Universe enemies · Assignment rewards · Embers Exchange · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp",
+              "local_name": "silvermane-badge.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp"
+            }
+          },
+          {
+            "name": "Silvermane Insignia",
+            "quantity": 42,
+            "quantity_text": "42",
+            "obtained_from": "Outlying Snow Plains: Equilibrium Level 2+ Silvermane Guards or other enemies · Corridor of Fading Echoes: Equilibrium Level 2+ Everwinter Shadewalkers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Assignment rewards · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp",
+              "local_name": "silvermane-insignia.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp"
+            }
+          },
+          {
+            "name": "Silvermane Medal",
+            "quantity": 42,
+            "quantity_text": "42",
+            "obtained_from": "Outlying Snow Plains: Equilibrium Level 4+ Silvermane Guards or other enemies · Corridor of Fading Echoes: Equilibrium Level 4+ Everwinter Shadewalkers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp",
+              "local_name": "silvermane-medal.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp"
+            }
+          }
+        ]
+      }
+    ],
+    "skill_groups": [
+      {
+        "key": "hsr-skills",
+        "title": "Skills",
+        "ally": null,
+        "skills": [
+          {
+            "source_id": "100901",
+            "kind": "Basic ATK",
+            "name": "Spectrum Beam",
+            "effect": "Single Target",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100901.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100901.webp",
+              "local_name": "100901.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100901.webp"
+            },
+            "default_level": 6,
+            "max_level": 7,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.5
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  0.6
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  0.7
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  0.8
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  0.9
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  1.0
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  1.1
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": "20",
+            "toughness_damage": "10",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": "30",
+            "source_toughness_damage_secondary": null,
+            "extra_effects": []
+          },
+          {
+            "source_id": "100902",
+            "kind": "Skill",
+            "name": "Meteor Storm",
+            "effect": "Bounce",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100902.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100902.webp",
+              "local_name": "100902.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100902.webp"
+            },
+            "default_level": 10,
+            "max_level": 12,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.25
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  0.275
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  0.3
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  0.325
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  0.35
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  0.375
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  0.40625
+                ]
+              },
+              {
+                "level": 8,
+                "parameters": [
+                  0.4375
+                ]
+              },
+              {
+                "level": 9,
+                "parameters": [
+                  0.46875
+                ]
+              },
+              {
+                "level": 10,
+                "parameters": [
+                  0.5
+                ]
+              },
+              {
+                "level": 11,
+                "parameters": [
+                  0.525
+                ]
+              },
+              {
+                "level": 12,
+                "parameters": [
+                  0.55
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": "6",
+            "toughness_damage": "10",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": "30",
+            "source_toughness_damage_secondary": null,
+            "extra_effects": []
+          },
+          {
+            "source_id": "100903",
+            "kind": "Ultimate",
+            "name": "Astral Blessing",
+            "effect": "Support",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100903.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100903.webp",
+              "local_name": "100903.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100903.webp"
+            },
+            "default_level": 10,
+            "max_level": 12,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  36.0,
+                  2.0
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  37.4,
+                  2.0
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  38.8,
+                  2.0
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  40.2,
+                  2.0
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  41.6,
+                  2.0
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  43.0,
+                  2.0
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  44.75,
+                  2.0
+                ]
+              },
+              {
+                "level": 8,
+                "parameters": [
+                  46.5,
+                  2.0
+                ]
+              },
+              {
+                "level": 9,
+                "parameters": [
+                  48.25,
+                  2.0
+                ]
+              },
+              {
+                "level": 10,
+                "parameters": [
+                  50.0,
+                  2.0
+                ]
+              },
+              {
+                "level": 11,
+                "parameters": [
+                  51.4,
+                  2.0
+                ]
+              },
+              {
+                "level": 12,
+                "parameters": [
+                  52.8,
+                  2.0
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": 120.0,
+            "energy_generation": "5",
+            "toughness_damage": "-",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": null,
+            "source_toughness_damage_secondary": null,
+            "extra_effects": []
+          },
+          {
+            "source_id": "100904",
+            "kind": "Talent",
+            "name": "Astrometry",
+            "effect": "Support",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100904.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100904.webp",
+              "local_name": "100904.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100904.webp"
+            },
+            "default_level": 10,
+            "max_level": 12,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.07,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  0.077,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  0.084,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  0.091,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  0.098,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  0.105,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  0.11375,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 8,
+                "parameters": [
+                  0.1225,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 9,
+                "parameters": [
+                  0.13125,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 10,
+                "parameters": [
+                  0.14,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 11,
+                "parameters": [
+                  0.147,
+                  5.0,
+                  3.0
+                ]
+              },
+              {
+                "level": 12,
+                "parameters": [
+                  0.154,
+                  5.0,
+                  3.0
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": null,
+            "toughness_damage": "-",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": null,
+            "source_toughness_damage_secondary": null,
+            "extra_effects": []
+          },
+          {
+            "source_id": "100907",
+            "kind": "Technique",
+            "name": "Miracle Flash",
+            "effect": "$undefined",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100907.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100907.webp",
+              "local_name": "100907.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100907.webp"
+            },
+            "default_level": 1,
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.5
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": null,
+            "toughness_damage": "20",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": "60",
+            "source_toughness_damage_secondary": null,
+            "extra_effects": []
+          }
+        ]
+      }
+    ],
+    "major_traces": [
+      {
+        "kind": "trace",
+        "name": "Sparks",
+        "label": null,
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1009101.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1009101.webp",
+          "local_name": "1009101.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1009101.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "trace",
+        "name": "Ignite",
+        "label": null,
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1009102.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1009102.webp",
+          "local_name": "1009102.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1009102.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "trace",
+        "name": "Constellation",
+        "label": null,
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1009103.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1009103.webp",
+          "local_name": "1009103.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1009103.webp"
+        },
+        "description": []
+      }
+    ],
+    "eidolons": [
+      {
+        "kind": "eidolon",
+        "name": "Star Sings Sans Verses or Vocals",
+        "label": "E1",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100901.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100901.webp",
+          "local_name": "100901.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100901.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Moon Speaks in Wax and Wane",
+        "label": "E2",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100902.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100902.webp",
+          "local_name": "100902.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100902.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Meteor Showers for Wish and Want",
+        "label": "E3",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100903.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100903.webp",
+          "local_name": "100903.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100903.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Aurora Basks in Beauty and Bliss",
+        "label": "E4",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100904.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100904.webp",
+          "local_name": "100904.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100904.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Nebula Secludes in Cold Cosmos",
+        "label": "E5",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100905.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100905.webp",
+          "local_name": "100905.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100905.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Galaxy Dreams in Calm and Comfort",
+        "label": "E6",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100906.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100906.webp",
+          "local_name": "100906.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100906.webp"
+        },
+        "description": []
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_full.webp",
+        "alt": "Asta full art",
+        "width": null,
+        "height": null
+      }
+    ]
+  },
+  "analytics": {
+    "available": false,
+    "unavailable_reason": "Asta usage statistics aren't available yet.",
+    "sample_size": null,
+    "sample_scope": "source_snapshot",
+    "modes": [],
+    "equipment_scope": "combined",
+    "light_cones": [],
+    "relic_sets": [],
+    "planar_sets": [],
+    "main_stats": [],
+    "eidolons": []
+  },
+  "page_sections": [],
+  "review_sections": [],
+  "review_ratings": [
+    {
+      "role": "Amplifier",
+      "mode": "MoC",
+      "tier": "T3",
+      "condition": "Eidolon 0"
+    },
+    {
+      "role": "Amplifier",
+      "mode": "PF",
+      "tier": "T1.5",
+      "condition": "Eidolon 0"
+    },
+    {
+      "role": "Amplifier",
+      "mode": "AS",
+      "tier": "T2",
+      "condition": "Eidolon 0"
+    },
+    {
+      "role": "Amplifier",
+      "mode": "MoC",
+      "tier": "T2",
+      "condition": "Eidolon 6"
+    },
+    {
+      "role": "Amplifier",
+      "mode": "PF",
+      "tier": "T1.5",
+      "condition": "Eidolon 6"
+    },
+    {
+      "role": "Amplifier",
+      "mode": "AS",
+      "tier": "T1.5",
+      "condition": "Eidolon 6"
+    }
+  ],
+  "eidolons": [
+    {
+      "kind": "Eidolon",
+      "name": "Star Sings Sans Verses or Vocals",
+      "trace_level": "E1",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100901.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100901.webp",
+        "local_name": "100901.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100901.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Moon Speaks in Wax and Wane",
+      "trace_level": "E2",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100902.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100902.webp",
+        "local_name": "100902.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100902.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Meteor Showers for Wish and Want",
+      "trace_level": "E3",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100903.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100903.webp",
+        "local_name": "100903.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100903.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Aurora Basks in Beauty and Bliss",
+      "trace_level": "E4",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100904.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100904.webp",
+        "local_name": "100904.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100904.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Nebula Secludes in Cold Cosmos",
+      "trace_level": "E5",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100905.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100905.webp",
+        "local_name": "100905.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100905.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Galaxy Dreams in Calm and Comfort",
+      "trace_level": "E6",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/100906.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/100906.webp",
+        "local_name": "100906.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/100906.webp"
+      }
+    }
+  ],
+  "calculations": [],
+  "source_meta": {
+    "url": "https://www.prydwen.gg/star-rail/characters/asta",
+    "fetched_at": "2026-12-06T07:33:03.889495Z",
+    "last_updated": "May 31, 2026",
+    "last_review_update": null,
+    "last_major_build_update": null,
+    "primary_mode": "moc",
+    "html_sha256": "951075cd408b8ed660263a7c545c1c8f64e09cdfc23405b9dce56319522c4b4e",
+    "raw_file": null,
+    "parser_version": "3",
+    "website_updates": {}
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_at": null,
+    "note": null
+  },
+  "character": {
+    "name": "Asta",
+    "slug": "asta",
+    "title": null,
+    "rarity": 4,
+    "element": "Fire",
+    "path": "Harmony",
+    "version": null,
+    "last_updated": "May 31, 2026",
+    "description": null,
+    "source_url": "https://www.prydwen.gg/star-rail/characters/asta",
+    "nanoka_id": 1009,
+    "alternate_ids": [],
+    "source_id": "cmoxpr79c009noakop13lle1x",
+    "source_unit_id": "10",
+    "aliases": [
+      "asta",
+      "Asta"
+    ],
+    "icon": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+      "local_name": "asta_icon.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+    },
+    "round_icon": {
+      "ref": "character_round:1009",
+      "provider": "nanoka",
+      "relative_path": "avatarroundicon/1009.webp",
+      "local_name": "1009.webp",
+      "source_url": "https://static.nanoka.cc/assets/hsr/avatarroundicon/1009.webp"
+    },
+    "drawcard": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_full.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_full.webp",
+      "local_name": "asta_full.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_full.webp"
+    },
+    "element_icon": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/ele_fire.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/ele_fire.webp",
+      "local_name": "ele_fire.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/ele_fire.webp"
+    },
+    "path_icon": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/path_harmony.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/path_harmony.webp",
+      "local_name": "path_harmony.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/path_harmony.webp"
+    }
+  },
+  "build_name": null,
+  "stats": {
+    "hp": 1023,
+    "atk": 511,
+    "defence": 463,
+    "speed": 106
+  },
+  "light_cones": [
+    {
+      "name": "Dance! Dance! Dance!",
+      "official_id": 21018,
+      "heading": "Asta Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 4,
+      "rank": 1,
+      "score": null,
+      "score_text": null,
+      "weight": "best",
+      "reason": "Allows characters with high Speed and/or an accessible Ultimate to grant substantial action boosts to themselves and the team allowing for higher Speed (and cycle) breakpoints. Strongest on characters who can access their Ultimate at least once every 3 (but ideally 2) actions. Specifically strong when combined with other additional action advances or energy generation.",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/dance-dance-dance.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/dance-dance-dance.webp",
+        "local_name": "dance-dance-dance.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/dance-dance-dance.webp"
+      }
+    },
+    {
+      "name": "Meshing Cogs",
+      "official_id": 20012,
+      "heading": "Asta Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 3,
+      "rank": 2,
+      "score": null,
+      "score_text": null,
+      "weight": "alternative",
+      "reason": "One of the strongest energy generating Cone in the game - especially in encounters where the wearer is getting hit many times as each hit grants 8 energy. Will help a lot with Energy issues, but at the cost of all other supportive effects and base stats.",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/meshing-cogs.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/meshing-cogs.webp",
+        "local_name": "meshing-cogs.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/meshing-cogs.webp"
+      }
+    },
+    {
+      "name": "But the Battle Isn't Over",
+      "official_id": 23003,
+      "heading": "Asta Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 1,
+      "rarity": 5,
+      "rank": 3,
+      "score": null,
+      "score_text": null,
+      "weight": "alternative",
+      "reason": "A top option for characters that advance others via their skill, guaranteeing the DMG% boost of this Cone. Useful even on characters without the ability, thanks to the Energy Regen and skill point generation.",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/but-the-battle-isnt-over.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/but-the-battle-isnt-over.webp",
+        "local_name": "but-the-battle-isnt-over.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/but-the-battle-isnt-over.webp"
+      }
+    },
+    {
+      "name": "Planetary Rendezvous",
+      "official_id": 21011,
+      "heading": "Specialist Light Cones",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 4,
+      "rank": null,
+      "score": null,
+      "score_text": null,
+      "weight": "specialist",
+      "reason": "Decent team buffing Cone, but with the restriction of only granting its boost to allies of the same Element as the wearer.",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/planetary-rendezvous.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/planetary-rendezvous.webp",
+        "local_name": "planetary-rendezvous.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/planetary-rendezvous.webp"
+      }
+    }
+  ],
+  "relic_sets": [
+    {
+      "heading": "Best Relic Sets",
+      "weight": "best",
+      "slot": "cavern",
+      "recommendations": [
+        {
+          "name": "Messenger Traversing Hackerspace",
+          "official_id": 114,
+          "pieces": null,
+          "rank": 1,
+          "combination_id": null,
+          "slot": "cavern",
+          "score": null,
+          "score_text": null,
+          "weight": "best",
+          "reason": "Good team wide supportive option for characters with Ultimates which target allies. With this set equipped Ultimates are best timed carefully to ensure the Speed buff is active on key members for as long as possible.",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/messenger-traversing-hackerspace.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/messenger-traversing-hackerspace.webp",
+            "local_name": "messenger-traversing-hackerspace.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/messenger-traversing-hackerspace.webp"
+          }
+        },
+        {
+          "name": "Messenger Traversing Hackerspace",
+          "official_id": 114,
+          "pieces": null,
+          "rank": 2,
+          "combination_id": "0:1",
+          "slot": "cavern",
+          "score": null,
+          "score_text": null,
+          "weight": "best",
+          "reason": "If you can't put together a top recommended 4-piece set with satisfactory sub and main stats, mix and match the 2-piece bonuses from the following instead: Sacerdos' Relived Ordeal Diviner of Distant Reach Warrior Goddess of Sun and Thunder",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/messenger-traversing-hackerspace.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/messenger-traversing-hackerspace.webp",
+            "local_name": "messenger-traversing-hackerspace.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/messenger-traversing-hackerspace.webp"
+          }
+        },
+        {
+          "name": "Flex",
+          "official_id": null,
+          "pieces": null,
+          "rank": 2,
+          "combination_id": "0:1",
+          "slot": "cavern",
+          "score": null,
+          "score_text": null,
+          "weight": "best",
+          "reason": "If you can't put together a top recommended 4-piece set with satisfactory sub and main stats, mix and match the 2-piece bonuses from the following instead: Sacerdos' Relived Ordeal Diviner of Distant Reach Warrior Goddess of Sun and Thunder",
+          "usage": null,
+          "flex": false,
+          "asset": null
+        }
+      ]
+    },
+    {
+      "heading": "Specialist Relic Sets",
+      "weight": "specialist",
+      "slot": "cavern",
+      "recommendations": [
+        {
+          "name": "Eagle of Twilight Line",
+          "official_id": 110,
+          "pieces": null,
+          "rank": null,
+          "combination_id": null,
+          "slot": "cavern",
+          "score": null,
+          "score_text": null,
+          "weight": "specialist",
+          "reason": "Allows characters with accessible Ultimates to reach higher Speed (and cycle) breakpoints compared to just stacking Speed. Strongest on characters with powerful ultimate related effects or who can access their ultimate at least once every 3 (but ideally 2) actions. Particularly strong when combined with other action advancement effects.",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/eagle-of-twilight-line.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/eagle-of-twilight-line.webp",
+            "local_name": "eagle-of-twilight-line.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/eagle-of-twilight-line.webp"
+          }
+        },
+        {
+          "name": "Watchmaker, Master of Dream Machinations",
+          "official_id": 118,
+          "pieces": null,
+          "rank": null,
+          "combination_id": null,
+          "slot": "cavern",
+          "score": null,
+          "score_text": null,
+          "weight": "specialist",
+          "reason": "Incredible team-wide supportive set for Break-focused teams. Most optimally played on the character in the team with the most frequent access to an Ultimate which buffs allies to ensure strong uptime. In teams with particularly fast Break-focused damage dealers, equipping this to multiple Supports for better uptime may be advised. Asta is sometimes played in Break Damage focused teams. Whe she is - and only then - this set is a strong option for her.",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/watchmaker-master-of-dream-machinations.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/watchmaker-master-of-dream-machinations.webp",
+            "local_name": "watchmaker-master-of-dream-machinations.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/watchmaker-master-of-dream-machinations.webp"
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Best Planetary Sets",
+      "weight": "best",
+      "slot": "planar",
+      "recommendations": [
+        {
+          "name": "Sprightly Vonwacq",
+          "official_id": 308,
+          "pieces": null,
+          "rank": 1,
+          "combination_id": null,
+          "slot": "planar",
+          "score": null,
+          "score_text": null,
+          "weight": "best",
+          "reason": "Incredibly potent option for buff/debuff based characters. The advance from this set allows the wearer to apply their buffs/debuffs before the rest of the team acts, accelerate rotations, allows access to ultimates closer to the start of the fight and also grants Energy Regen - a valuable stat for many supports.",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/sprightly-vonwacq.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/sprightly-vonwacq.webp",
+            "local_name": "sprightly-vonwacq.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/sprightly-vonwacq.webp"
+          }
+        },
+        {
+          "name": "Fleet of the Ageless",
+          "official_id": 302,
+          "pieces": null,
+          "rank": 2,
+          "combination_id": null,
+          "slot": "planar",
+          "score": null,
+          "score_text": null,
+          "weight": "best",
+          "reason": "Ideal for supporting teams that scale on ATK.",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/fleet-of-the-ageless.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/fleet-of-the-ageless.webp",
+            "local_name": "fleet-of-the-ageless.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/fleet-of-the-ageless.webp"
+          }
+        },
+        {
+          "name": "Broken Keel",
+          "official_id": 310,
+          "pieces": null,
+          "rank": 3,
+          "combination_id": null,
+          "slot": "planar",
+          "score": null,
+          "score_text": null,
+          "weight": "best",
+          "reason": "An option for supports stacking Effect RES, while also increasing the entire team's CRIT DMG. Requires at least 30% Effect RES to activate.",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/broken-keel.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/broken-keel.webp",
+            "local_name": "broken-keel.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/broken-keel.webp"
+          }
+        },
+        {
+          "name": "Penacony, Land of the Dreams",
+          "official_id": 312,
+          "pieces": null,
+          "rank": 4,
+          "combination_id": null,
+          "slot": "planar",
+          "score": null,
+          "score_text": null,
+          "weight": "best",
+          "reason": "Top option for supporting teams with the same Element as the wearer, and for its Energy Regen.",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/penacony-land-of-the-dreams.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/penacony-land-of-the-dreams.webp",
+            "local_name": "penacony-land-of-the-dreams.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/penacony-land-of-the-dreams.webp"
+          }
+        },
+        {
+          "name": "Lushaka, the Sunken Seas",
+          "official_id": 317,
+          "pieces": null,
+          "rank": 5,
+          "combination_id": null,
+          "slot": "planar",
+          "score": null,
+          "score_text": null,
+          "weight": "best",
+          "reason": "Top option for Supporting a single ATK-scaling DPS, and for its Energy Regen.",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
+            "local_name": "lushaka-the-sunken-seas.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "mixed_relic_sets": [],
+  "main_stats": [
+    {
+      "slot": "Body",
+      "values": [
+        "HP%",
+        "DEF%"
+      ],
+      "operators": [
+        ">"
+      ],
+      "raw_text": "Body HP% > DEF%",
+      "icons": [
+        {
+          "ref": "stat:IconMaxHP",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconMaxHP.webp",
+          "local_name": "IconMaxHP.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconMaxHP.webp"
+        },
+        {
+          "ref": "stat:IconDefence",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconDefence.webp",
+          "local_name": "IconDefence.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconDefence.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp",
+        "local_name": "relic_body.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp"
+      },
+      "note": null
+    },
+    {
+      "slot": "Feet",
+      "values": [
+        "Speed"
+      ],
+      "operators": [],
+      "raw_text": "Feet Speed",
+      "icons": [
+        {
+          "ref": "stat:IconSpeed",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconSpeed.webp",
+          "local_name": "IconSpeed.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconSpeed.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp",
+        "local_name": "relic_feet.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp"
+      },
+      "note": null
+    },
+    {
+      "slot": "Planar Sphere",
+      "values": [
+        "Fire DMG",
+        "HP%"
+      ],
+      "operators": [
+        ">="
+      ],
+      "raw_text": "Planar Sphere Fire DMG >= HP%",
+      "icons": [
+        {
+          "ref": "stat:element:fire",
+          "provider": "nanoka",
+          "relative_path": "element/fire.webp",
+          "local_name": "fire.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/element/fire.webp"
+        },
+        {
+          "ref": "stat:IconMaxHP",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconMaxHP.webp",
+          "local_name": "IconMaxHP.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconMaxHP.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp",
+        "local_name": "relic_sphere.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp"
+      },
+      "note": null
+    },
+    {
+      "slot": "Link Rope",
+      "values": [
+        "Energy Regen Rate"
+      ],
+      "operators": [],
+      "raw_text": "Link Rope Energy Regen Rate",
+      "icons": [
+        {
+          "ref": "stat:IconEnergyRecovery",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconEnergyRecovery.webp",
+          "local_name": "IconEnergyRecovery.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconEnergyRecovery.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
+        "local_name": "relic_rope.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp"
+      },
+      "note": null
+    }
+  ],
+  "substats": [
+    "SPD",
+    "HP",
+    "DEF",
+    "EFF RES%"
+  ],
+  "substats_raw": "SPD > HP = DEF > EFF RES%",
+  "substat_priority": {
+    "steps": [
+      {
+        "label": "SPD",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+          "local_name": "stat_speed.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
+        }
+      },
+      {
+        "label": "HP",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+          "local_name": "stat_hp.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
+        }
+      },
+      {
+        "label": "DEF",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+          "local_name": "stat_def.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
+        }
+      },
+      {
+        "label": "EFF RES%",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effectres.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effectres.webp",
+          "local_name": "stat_effectres.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effectres.webp"
+        }
+      }
+    ],
+    "operators": [
+      ">",
+      "=",
+      ">"
+    ],
+    "notes": [
+      "Asta's energy economy depends on many factors such as her rotation, Eidolons, and getting hit. Specifically, her Eidolon 1 gives 6 extra energy per Skill, Eidolon 4 grants 15% Energy Recharge, and her Eidolon 6 makes her E4 uptime more consistent. The choice of your Planar set depends on the team you use Asta in - Broken Keel for Crit teams, Penacony for Fire teams, and Fleet for DoT teams. SPD : Until breakpoint EFF RES% : 30% If using Broken Keel"
+    ]
+  },
+  "stat_targets": [
+    {
+      "stat": "HP",
+      "target": "3600 - 4400+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+        "local_name": "stat_hp.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
+      }
+    },
+    {
+      "stat": "DEF",
+      "target": "900 - 1100+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+        "local_name": "stat_def.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
+      }
+    },
+    {
+      "stat": "Speed",
+      "target": "134 / 143 / 160+",
+      "notes": [
+        "143 : Recommended"
+      ],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+        "local_name": "stat_speed.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
+      }
+    },
+    {
+      "stat": "Energy Regen",
+      "target": "19.44%+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp",
+        "local_name": "stat_energy.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp"
+      }
+    }
+  ],
+  "stat_target_notes": [],
+  "trace_priority": {
+    "skills": "Talent = Ultimate > Skill > Basic",
+    "major_traces": null,
+    "raw_text": "Talent = Ultimate > Skill > Basic",
+    "skill_steps": [
+      {
+        "label": "Talent",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100904.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100904.webp",
+          "local_name": "100904.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100904.webp"
+        }
+      },
+      {
+        "label": "Ultimate",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100903.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100903.webp",
+          "local_name": "100903.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100903.webp"
+        }
+      },
+      {
+        "label": "Skill",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100902.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100902.webp",
+          "local_name": "100902.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100902.webp"
+        }
+      },
+      {
+        "label": "Basic",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100901.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100901.webp",
+          "local_name": "100901.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100901.webp"
+        }
+      }
+    ],
+    "skill_operators": [
+      "=",
+      ">",
+      ">"
+    ]
+  },
+  "trace_bonuses": [
+    {
+      "stat": "Fire DMG",
+      "value": "+22.4%",
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_firedmg.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_firedmg.webp",
+        "local_name": "stat_firedmg.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_firedmg.webp"
+      }
+    },
+    {
+      "stat": "DEF",
+      "value": "+22.5%",
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+        "local_name": "stat_def.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
+      }
+    },
+    {
+      "stat": "CRIT Rate",
+      "value": "+6.7%",
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+        "local_name": "stat_critrate.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
+      }
+    },
+    {
+      "stat": "Fire DMG",
+      "value": "+18%",
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_firedmg.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_firedmg.webp",
+        "local_name": "stat_firedmg.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_firedmg.webp"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "kind": "Basic ATK",
+      "name": "Spectrum Beam",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100901.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100901.webp",
+        "local_name": "100901.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100901.webp"
+      }
+    },
+    {
+      "kind": "Skill",
+      "name": "Meteor Storm",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100902.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100902.webp",
+        "local_name": "100902.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100902.webp"
+      }
+    },
+    {
+      "kind": "Ultimate",
+      "name": "Astral Blessing",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100903.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100903.webp",
+        "local_name": "100903.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100903.webp"
+      }
+    },
+    {
+      "kind": "Talent",
+      "name": "Astrometry",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100904.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100904.webp",
+        "local_name": "100904.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100904.webp"
+      }
+    },
+    {
+      "kind": "Technique",
+      "name": "Miracle Flash",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/100907.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/100907.webp",
+        "local_name": "100907.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/100907.webp"
+      }
+    }
+  ],
+  "major_traces": [
+    {
+      "kind": "Major Trace",
+      "name": "Sparks",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1009101.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1009101.webp",
+        "local_name": "1009101.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1009101.webp"
+      }
+    },
+    {
+      "kind": "Major Trace",
+      "name": "Ignite",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1009102.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1009102.webp",
+        "local_name": "1009102.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1009102.webp"
+      }
+    },
+    {
+      "kind": "Major Trace",
+      "name": "Constellation",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1009103.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1009103.webp",
+        "local_name": "1009103.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1009103.webp"
+      }
+    }
+  ],
+  "investment": {
+    "order": [],
+    "notes": [
+      "Asta's energy economy depends on many factors such as her rotation, Eidolons, and getting hit. Specifically, her Eidolon 1 gives 6 extra energy per Skill, Eidolon 4 grants 15% Energy Recharge, and her Eidolon 6 makes her E4 uptime more consistent. The choice of your Planar set depends on the team you use Asta in - Broken Keel for Crit teams, Penacony for Fire teams, and Fleet for DoT teams.",
+      "SPD : Until breakpoint",
+      "EFF RES% : 30% If using Broken Keel"
+    ]
+  },
+  "review_notes": [],
+  "editorial_teams": [],
+  "synergies": [
+    {
+      "characters": [
+        "Silver Wolf • Lv. 999"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+          "local_name": "silver-wolf-lv-999_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Imaginary Elation",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Silver Wolf • Lv. 999",
+          "slug": "silver-wolf-lv-999",
+          "official_id": 1506,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+            "local_name": "silver-wolf-lv-999_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    },
+    {
+      "characters": [
+        "Kafka"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+          "local_name": "kafka_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Lightning Nihility",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Kafka",
+          "slug": "kafka",
+          "official_id": 1005,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/kafka",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+            "local_name": "kafka_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    },
+    {
+      "characters": [
+        "Black Swan"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+          "local_name": "black-swan_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Wind Nihility",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Black Swan",
+          "slug": "black-swan",
+          "official_id": 1307,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/black-swan",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+            "local_name": "black-swan_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    }
+  ],
+  "synergy_intro": null,
+  "teams": [
+    {
+      "mode": "moc",
+      "label": "Memory of Chaos",
+      "variants": [
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Sparxie",
+            "Asta",
+            "Pearl"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+              "local_name": "sparxie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+            }
+          ],
+          "rank": 274,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "5.5"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "sparxie",
+            "asta",
+            "pearl"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Sparxie",
+              "slug": "sparxie",
+              "official_id": 1501,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparxie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+                "local_name": "sparxie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "5.5",
+                "value": 5.5,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Trailblazer • Elation",
+            "Asta",
+            "Pearl"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "local_name": "trailblazer-elation_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+            }
+          ],
+          "rank": 274,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "8"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "trailblazer-elation",
+            "asta",
+            "pearl"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Elation",
+              "slug": "trailblazer-elation",
+              "official_id": 8009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "local_name": "trailblazer-elation_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "8",
+                "value": 8.0,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Trailblazer • Elation",
+            "Asta",
+            "Huohuo"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "local_name": "trailblazer-elation_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "local_name": "huohuo_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+            }
+          ],
+          "rank": 274,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "10"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "trailblazer-elation",
+            "asta",
+            "huohuo"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Elation",
+              "slug": "trailblazer-elation",
+              "official_id": 8009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "local_name": "trailblazer-elation_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Huohuo",
+              "slug": "huohuo",
+              "official_id": 1217,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "local_name": "huohuo_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "10",
+                "value": 10.0,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Asta",
+            "Yao Guang",
+            "Huohuo"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "local_name": "yao-guang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "local_name": "huohuo_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+            }
+          ],
+          "rank": 274,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "asta",
+            "yao-guang",
+            "huohuo"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Yao Guang",
+              "slug": "yao-guang",
+              "official_id": 1502,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "local_name": "yao-guang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+              }
+            },
+            {
+              "name": "Huohuo",
+              "slug": "huohuo",
+              "official_id": 1217,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "local_name": "huohuo_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Trailblazer • Elation",
+            "Asta",
+            "Welt"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "local_name": "trailblazer-elation_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "local_name": "welt_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+            }
+          ],
+          "rank": 274,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "trailblazer-elation",
+            "asta",
+            "welt"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Elation",
+              "slug": "trailblazer-elation",
+              "official_id": 8009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "local_name": "trailblazer-elation_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Welt",
+              "slug": "welt",
+              "official_id": 1004,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "local_name": "welt_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Trailblazer • Elation",
+            "Asta",
+            "Dan Heng • Permansor Terrae"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "local_name": "trailblazer-elation_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "local_name": "dan-heng-permansor-terrae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+            }
+          ],
+          "rank": 274,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "trailblazer-elation",
+            "asta",
+            "dan-heng-permansor-terrae"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Elation",
+              "slug": "trailblazer-elation",
+              "official_id": 8009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "local_name": "trailblazer-elation_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "March 7th • Evernight",
+            "Asta",
+            "Cyrene",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+              "local_name": "march-7th-evernight_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "local_name": "cyrene_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 274,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "march-7th-evernight",
+            "asta",
+            "cyrene",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "March 7th • Evernight",
+              "slug": "march-7th-evernight",
+              "official_id": 1413,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-evernight",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+                "local_name": "march-7th-evernight_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Cyrene",
+              "slug": "cyrene",
+              "official_id": 1415,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "local_name": "cyrene_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Trailblazer • Elation",
+            "Aha",
+            "Asta"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "local_name": "trailblazer-elation_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            }
+          ],
+          "rank": 274,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "trailblazer-elation",
+            "aha",
+            "asta"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Elation",
+              "slug": "trailblazer-elation",
+              "official_id": 8009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "local_name": "trailblazer-elation_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+              }
+            },
+            {
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Boothill",
+            "Asta",
+            "Tingyun • Fugue",
+            "The Dahlia"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/boothill_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/boothill_icon.webp",
+              "local_name": "boothill_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/boothill_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+              "local_name": "tingyun-fugue_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+              "local_name": "the-dahlia_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
+            }
+          ],
+          "rank": 274,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "boothill",
+            "asta",
+            "tingyun-fugue",
+            "the-dahlia"
+          ],
+          "members": [
+            {
+              "name": "Boothill",
+              "slug": "boothill",
+              "official_id": 1315,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/boothill",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/boothill_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/boothill_icon.webp",
+                "local_name": "boothill_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/boothill_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun • Fugue",
+              "slug": "tingyun-fugue",
+              "official_id": 1225,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun-fugue",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+                "local_name": "tingyun-fugue_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
+              }
+            },
+            {
+              "name": "The Dahlia",
+              "slug": "the-dahlia",
+              "official_id": 1321,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-dahlia",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+                "local_name": "the-dahlia_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        }
+      ],
+      "source_file": null,
+      "source_path": "embedded.teams.moc",
+      "phase": null
+    },
+    {
+      "mode": "pf",
+      "label": "Pure Fiction",
+      "variants": [
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Asta",
+            "Trailblazer • Remembrance",
+            "Pearl"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "local_name": "trailblazer-remembrance_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+            }
+          ],
+          "rank": 411,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "24720"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "asta",
+            "trailblazer-remembrance",
+            "pearl"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Remembrance",
+              "slug": "trailblazer-remembrance",
+              "official_id": 8007,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "local_name": "trailblazer-remembrance_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+              }
+            },
+            {
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "24720",
+                "value": 24720.0,
+                "unit": "score"
+              }
+            }
+          ]
+        }
+      ],
+      "source_file": null,
+      "source_path": "embedded.teams.pf",
+      "phase": null
+    },
+    {
+      "mode": "as",
+      "label": "Apocalyptic Shadow",
+      "variants": [
+        {
+          "characters": [
+            "Sparxie",
+            "Asta",
+            "Tingyun",
+            "Yao Guang"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+              "local_name": "sparxie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "local_name": "tingyun_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "local_name": "yao-guang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+            }
+          ],
+          "rank": 433,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "sparxie",
+            "asta",
+            "tingyun",
+            "yao-guang"
+          ],
+          "members": [
+            {
+              "name": "Sparxie",
+              "slug": "sparxie",
+              "official_id": 1501,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparxie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+                "local_name": "sparxie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun",
+              "slug": "tingyun",
+              "official_id": 1202,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "local_name": "tingyun_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+              }
+            },
+            {
+              "name": "Yao Guang",
+              "slug": "yao-guang",
+              "official_id": 1502,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "local_name": "yao-guang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Aventurine Waveflair",
+            "Asta",
+            "Trailblazer • Remembrance",
+            "Huohuo"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "local_name": "aventurine-waveflair_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "local_name": "trailblazer-remembrance_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "local_name": "huohuo_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+            }
+          ],
+          "rank": 433,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3218"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "aventurine-waveflair",
+            "asta",
+            "trailblazer-remembrance",
+            "huohuo"
+          ],
+          "members": [
+            {
+              "name": "Aventurine Waveflair",
+              "slug": "aventurine-waveflair",
+              "official_id": 1513,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine-waveflair",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "local_name": "aventurine-waveflair_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Remembrance",
+              "slug": "trailblazer-remembrance",
+              "official_id": 8007,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "local_name": "trailblazer-remembrance_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+              }
+            },
+            {
+              "name": "Huohuo",
+              "slug": "huohuo",
+              "official_id": 1217,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "local_name": "huohuo_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3218",
+                "value": 3218.0,
+                "unit": "score"
+              }
+            }
+          ]
+        }
+      ],
+      "source_file": null,
+      "source_path": "embedded.teams.as",
+      "phase": null
+    },
+    {
+      "mode": "anomaly",
+      "label": "Anomaly Arbitration",
+      "variants": [
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Asta",
+            "Yao Guang",
+            "Pearl"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "local_name": "yao-guang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+            }
+          ],
+          "rank": 403,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "asta",
+            "yao-guang",
+            "pearl"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Yao Guang",
+              "slug": "yao-guang",
+              "official_id": 1502,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "local_name": "yao-guang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+              }
+            },
+            {
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Aventurine Waveflair",
+            "Asta",
+            "Trailblazer • Remembrance",
+            "Huohuo"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "local_name": "aventurine-waveflair_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "local_name": "trailblazer-remembrance_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "local_name": "huohuo_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+            }
+          ],
+          "rank": 403,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "5"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "aventurine-waveflair",
+            "asta",
+            "trailblazer-remembrance",
+            "huohuo"
+          ],
+          "members": [
+            {
+              "name": "Aventurine Waveflair",
+              "slug": "aventurine-waveflair",
+              "official_id": 1513,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine-waveflair",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "local_name": "aventurine-waveflair_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Remembrance",
+              "slug": "trailblazer-remembrance",
+              "official_id": 8007,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "local_name": "trailblazer-remembrance_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+              }
+            },
+            {
+              "name": "Huohuo",
+              "slug": "huohuo",
+              "official_id": 1217,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "local_name": "huohuo_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "5",
+                "value": 5.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "March 7th • Evernight",
+            "Asta",
+            "Cyrene",
+            "Trailblazer • Remembrance"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+              "local_name": "march-7th-evernight_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+              "local_name": "asta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "local_name": "cyrene_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "local_name": "trailblazer-remembrance_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+            }
+          ],
+          "rank": 403,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "0"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "march-7th-evernight",
+            "asta",
+            "cyrene",
+            "trailblazer-remembrance"
+          ],
+          "members": [
+            {
+              "name": "March 7th • Evernight",
+              "slug": "march-7th-evernight",
+              "official_id": 1413,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-evernight",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+                "local_name": "march-7th-evernight_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
+              }
+            },
+            {
+              "name": "Asta",
+              "slug": "asta",
+              "official_id": 1009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/asta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp",
+                "local_name": "asta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/asta_icon.webp"
+              }
+            },
+            {
+              "name": "Cyrene",
+              "slug": "cyrene",
+              "official_id": 1415,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "local_name": "cyrene_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Remembrance",
+              "slug": "trailblazer-remembrance",
+              "official_id": 8007,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "local_name": "trailblazer-remembrance_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "0",
+                "value": 0.0,
+                "unit": "score"
+              }
+            }
+          ]
+        }
+      ],
+      "source_file": null,
+      "source_path": "embedded.teams.aa",
+      "phase": null
+    }
+  ],
+  "team_comments": [],
+  "notes": [
+    "Asta's energy economy depends on many factors such as her rotation, Eidolons, and getting hit. Specifically, her Eidolon 1 gives 6 extra energy per Skill, Eidolon 4 grants 15% Energy Recharge, and her Eidolon 6 makes her E4 uptime more consistent. The choice of your Planar set depends on the team you use Asta in - Broken Keel for Crit teams, Penacony for Fire teams, and Fleet for DoT teams. SPD : Until breakpoint EFF RES% : 30% If using Broken Keel"
+  ],
+  "warnings": [],
+  "sections": {
+    "has_build_section": true,
+    "has_light_cones": true,
+    "has_relics": true,
+    "has_main_stats": true,
+    "has_stat_targets": true,
+    "has_trace_priority": true,
+    "has_trace_bonuses": true,
+    "has_skills": true,
+    "has_teams": true,
+    "has_editorial_teams": false,
+    "has_synergies": true,
+    "has_source_updated": true,
+    "has_analytics": false
+  }
+}

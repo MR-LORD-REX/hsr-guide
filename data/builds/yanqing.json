@@ -1,0 +1,2202 @@
+{
+  "source": {
+    "url": "https://www.prydwen.gg/star-rail/characters/yanqing",
+    "fetched_at": "2026-12-06T07:39:19.461915Z",
+    "updated_on": "2026-05-31",
+    "content_sha256": "c9a93172c7591fe8069f04a1959c2b76b3f74c864bce5767176458d34f588dde",
+    "parser_version": 1,
+    "extraction": "dom+embedded"
+  },
+  "diagnostics": [],
+  "nanoka": {
+    "version": "4.7",
+    "sources": [
+      {
+        "url": "https://static.nanoka.cc/manifest.json",
+        "fetched_at": "2026-12-06T07:39:19.656252Z",
+        "updated_on": null,
+        "content_sha256": "d7bc26e44e80c389387c786da90800a6bc0d4a4e345f89149f758b1273aa0489",
+        "parser_version": 1,
+        "extraction": "json"
+      },
+      {
+        "url": "https://static.nanoka.cc/hsr/4.7/character.json",
+        "fetched_at": "2026-12-06T07:39:20.176844Z",
+        "updated_on": null,
+        "content_sha256": "cbfdf3e5cee794e0ca9549d98dc9a8e35164dd8ab9ae5fab424af7e8cb43a976",
+        "parser_version": 1,
+        "extraction": "json"
+      },
+      {
+        "url": "https://static.nanoka.cc/hsr/4.7/lightcone.json",
+        "fetched_at": "2026-12-06T07:39:20.767853Z",
+        "updated_on": null,
+        "content_sha256": "7cb7aefe5743ef07b994d4e7d7597dcb634b0205c5aa8c6338a2289bc154d845",
+        "parser_version": 1,
+        "extraction": "json"
+      },
+      {
+        "url": "https://static.nanoka.cc/hsr/4.7/relicset.json",
+        "fetched_at": "2026-12-06T07:39:21.259182Z",
+        "updated_on": null,
+        "content_sha256": "3addc93e5d779671b27d6f78468d04bc127cfd793b096ff2aaac2feada405f94",
+        "parser_version": 1,
+        "extraction": "json"
+      }
+    ]
+  },
+  "schema_version": 2,
+  "generated_at": "2026-12-06T07:39:19.461915Z",
+  "detailed": false,
+  "profile": {
+    "level_label": "80/80",
+    "facts": [
+      {
+        "label": "Release Date",
+        "value": "2023-04-26"
+      },
+      {
+        "label": "Faction",
+        "value": "Xianzhou Luofu"
+      }
+    ],
+    "overview": [],
+    "banner_history_url": null,
+    "stats": {
+      "hp": 892,
+      "atk": 679,
+      "defence": 412,
+      "speed": 109
+    },
+    "base_stats": {
+      "hp_base": 121.44,
+      "atk_base": 92.4,
+      "def_base": 56.1,
+      "speed_base": 109.0
+    },
+    "levels": [
+      {
+        "level": 1,
+        "ascended": false,
+        "label": "1/20",
+        "stats": {
+          "hp": 121,
+          "atk": 92,
+          "defence": 56,
+          "speed": 109
+        }
+      },
+      {
+        "level": 20,
+        "ascended": false,
+        "label": "20/20",
+        "stats": {
+          "hp": 236,
+          "atk": 180,
+          "defence": 109,
+          "speed": 109
+        }
+      },
+      {
+        "level": 20,
+        "ascended": true,
+        "label": "20/30",
+        "stats": {
+          "hp": 285,
+          "atk": 217,
+          "defence": 131,
+          "speed": 109
+        }
+      },
+      {
+        "level": 30,
+        "ascended": false,
+        "label": "30/30",
+        "stats": {
+          "hp": 346,
+          "atk": 263,
+          "defence": 159,
+          "speed": 109
+        }
+      },
+      {
+        "level": 30,
+        "ascended": true,
+        "label": "30/40",
+        "stats": {
+          "hp": 394,
+          "atk": 300,
+          "defence": 182,
+          "speed": 109
+        }
+      },
+      {
+        "level": 40,
+        "ascended": false,
+        "label": "40/40",
+        "stats": {
+          "hp": 455,
+          "atk": 346,
+          "defence": 210,
+          "speed": 109
+        }
+      },
+      {
+        "level": 40,
+        "ascended": true,
+        "label": "40/50",
+        "stats": {
+          "hp": 503,
+          "atk": 383,
+          "defence": 232,
+          "speed": 109
+        }
+      },
+      {
+        "level": 50,
+        "ascended": false,
+        "label": "50/50",
+        "stats": {
+          "hp": 564,
+          "atk": 429,
+          "defence": 260,
+          "speed": 109
+        }
+      },
+      {
+        "level": 50,
+        "ascended": true,
+        "label": "50/60",
+        "stats": {
+          "hp": 613,
+          "atk": 466,
+          "defence": 283,
+          "speed": 109
+        }
+      },
+      {
+        "level": 60,
+        "ascended": false,
+        "label": "60/60",
+        "stats": {
+          "hp": 673,
+          "atk": 512,
+          "defence": 311,
+          "speed": 109
+        }
+      },
+      {
+        "level": 60,
+        "ascended": true,
+        "label": "60/70",
+        "stats": {
+          "hp": 722,
+          "atk": 549,
+          "defence": 333,
+          "speed": 109
+        }
+      },
+      {
+        "level": 70,
+        "ascended": false,
+        "label": "70/70",
+        "stats": {
+          "hp": 783,
+          "atk": 595,
+          "defence": 361,
+          "speed": 109
+        }
+      },
+      {
+        "level": 70,
+        "ascended": true,
+        "label": "70/80",
+        "stats": {
+          "hp": 831,
+          "atk": 632,
+          "defence": 384,
+          "speed": 109
+        }
+      },
+      {
+        "level": 80,
+        "ascended": true,
+        "label": "80/80",
+        "stats": {
+          "hp": 892,
+          "atk": 679,
+          "defence": 412,
+          "speed": 109
+        }
+      }
+    ],
+    "materials": [
+      {
+        "title": "Ascension Materials",
+        "note": "Total materials needed to ascend from level 1 to level 80.",
+        "materials": [
+          {
+            "name": "Credit",
+            "quantity": 308000,
+            "quantity_text": "308,000",
+            "obtained_from": "Great Mine: Calyx · Mission rewards",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "local_name": "credit.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp"
+            }
+          },
+          {
+            "name": "Thief's Instinct",
+            "quantity": 15,
+            "quantity_text": "15",
+            "obtained_from": "Storage Zone: Voidranger: Reavers or other enemies · Supply Zone: Voidranger: Reavers or other enemies · Simulated Universe enemies · Assignment rewards · Embers Exchange · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/thiefs-instinct.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/thiefs-instinct.webp",
+              "local_name": "thiefs-instinct.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/thiefs-instinct.webp"
+            }
+          },
+          {
+            "name": "Usurper's Scheme",
+            "quantity": 15,
+            "quantity_text": "15",
+            "obtained_from": "Storage Zone: Equilibrium Level 2+ Voidranger: Reavers or other enemies · Supply Zone: Equilibrium Level 2+ Voidranger: Reavers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Assignment rewards · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/usurpers-scheme.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/usurpers-scheme.webp",
+              "local_name": "usurpers-scheme.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/usurpers-scheme.webp"
+            }
+          },
+          {
+            "name": "Gelid Chitin",
+            "quantity": 65,
+            "quantity_text": "65",
+            "obtained_from": "Cloudford — Stagnant Shadow · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/gelid-chitin.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/gelid-chitin.webp",
+              "local_name": "gelid-chitin.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/gelid-chitin.webp"
+            }
+          },
+          {
+            "name": "Conqueror's Will",
+            "quantity": 15,
+            "quantity_text": "15",
+            "obtained_from": "Storage Zone: Equilibrium Level 4+ Voidranger: Reavers or other enemies · Supply Zone: Equilibrium Level 4+ Voidranger: Reavers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/conquerors-will.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/conquerors-will.webp",
+              "local_name": "conquerors-will.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/conquerors-will.webp"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Trace Materials",
+        "note": "Total materials needed to unlock and level every trace.",
+        "materials": [
+          {
+            "name": "Credit",
+            "quantity": 3000000,
+            "quantity_text": "3,000,000",
+            "obtained_from": "Great Mine: Calyx · Mission rewards",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "local_name": "credit.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp"
+            }
+          },
+          {
+            "name": "Tracks of Destiny",
+            "quantity": 8,
+            "quantity_text": "8",
+            "obtained_from": "Omni-Synthesizer — Material Synthesis · Nameless Honor",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/tracks-of-destiny.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/tracks-of-destiny.webp",
+              "local_name": "tracks-of-destiny.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/tracks-of-destiny.webp"
+            }
+          },
+          {
+            "name": "Arrow of the Beast Hunter",
+            "quantity": 18,
+            "quantity_text": "18",
+            "obtained_from": "Outlying Snow Plains: Calyx",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/arrow-of-the-beast-hunter.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/arrow-of-the-beast-hunter.webp",
+              "local_name": "arrow-of-the-beast-hunter.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/arrow-of-the-beast-hunter.webp"
+            }
+          },
+          {
+            "name": "Arrow of the Demon Slayer",
+            "quantity": 69,
+            "quantity_text": "69",
+            "obtained_from": "Outlying Snow Plains: Calyx · Omni-Synthesizer — Material Synthesis",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/arrow-of-the-demon-slayer.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/arrow-of-the-demon-slayer.webp",
+              "local_name": "arrow-of-the-demon-slayer.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/arrow-of-the-demon-slayer.webp"
+            }
+          },
+          {
+            "name": "Arrow of the Starchaser",
+            "quantity": 139,
+            "quantity_text": "139",
+            "obtained_from": "Outlying Snow Plains: Calyx · Omni-Synthesizer — Material Synthesis",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/arrow-of-the-starchaser.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/arrow-of-the-starchaser.webp",
+              "local_name": "arrow-of-the-starchaser.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/arrow-of-the-starchaser.webp"
+            }
+          },
+          {
+            "name": "Guardian's Lament",
+            "quantity": 12,
+            "quantity_text": "12",
+            "obtained_from": "Everwinter Hill: Echo of War",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/guardians-lament.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/guardians-lament.webp",
+              "local_name": "guardians-lament.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/guardians-lament.webp"
+            }
+          },
+          {
+            "name": "Thief's Instinct",
+            "quantity": 41,
+            "quantity_text": "41",
+            "obtained_from": "Storage Zone: Voidranger: Reavers or other enemies · Supply Zone: Voidranger: Reavers or other enemies · Simulated Universe enemies · Assignment rewards · Embers Exchange · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/thiefs-instinct.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/thiefs-instinct.webp",
+              "local_name": "thiefs-instinct.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/thiefs-instinct.webp"
+            }
+          },
+          {
+            "name": "Usurper's Scheme",
+            "quantity": 56,
+            "quantity_text": "56",
+            "obtained_from": "Storage Zone: Equilibrium Level 2+ Voidranger: Reavers or other enemies · Supply Zone: Equilibrium Level 2+ Voidranger: Reavers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Assignment rewards · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/usurpers-scheme.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/usurpers-scheme.webp",
+              "local_name": "usurpers-scheme.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/usurpers-scheme.webp"
+            }
+          },
+          {
+            "name": "Conqueror's Will",
+            "quantity": 58,
+            "quantity_text": "58",
+            "obtained_from": "Storage Zone: Equilibrium Level 4+ Voidranger: Reavers or other enemies · Supply Zone: Equilibrium Level 4+ Voidranger: Reavers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/conquerors-will.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/conquerors-will.webp",
+              "local_name": "conquerors-will.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/conquerors-will.webp"
+            }
+          }
+        ]
+      }
+    ],
+    "skill_groups": [
+      {
+        "key": "hsr-skills",
+        "title": "Skills",
+        "ally": null,
+        "skills": [
+          {
+            "source_id": "120901",
+            "kind": "Basic ATK",
+            "name": "Frost Thorn",
+            "effect": "Single Target",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120901.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120901.webp",
+              "local_name": "120901.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120901.webp"
+            },
+            "default_level": 6,
+            "max_level": 7,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.5
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  0.6
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  0.7
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  0.8
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  0.9
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  1.0
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  1.1
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": "20",
+            "toughness_damage": "10",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": "30",
+            "source_toughness_damage_secondary": null,
+            "extra_effects": []
+          },
+          {
+            "source_id": "120902",
+            "kind": "Skill",
+            "name": "Darting Ironthorn",
+            "effect": "Single Target",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120902.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120902.webp",
+              "local_name": "120902.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120902.webp"
+            },
+            "default_level": 10,
+            "max_level": 12,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  1.1
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  1.21
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  1.32
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  1.43
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  1.54
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  1.65
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  1.7875
+                ]
+              },
+              {
+                "level": 8,
+                "parameters": [
+                  1.925
+                ]
+              },
+              {
+                "level": 9,
+                "parameters": [
+                  2.0625
+                ]
+              },
+              {
+                "level": 10,
+                "parameters": [
+                  2.2
+                ]
+              },
+              {
+                "level": 11,
+                "parameters": [
+                  2.31
+                ]
+              },
+              {
+                "level": 12,
+                "parameters": [
+                  2.42
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": "30",
+            "toughness_damage": "20",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": "60",
+            "source_toughness_damage_secondary": null,
+            "extra_effects": []
+          },
+          {
+            "source_id": "120903",
+            "kind": "Ultimate",
+            "name": "Amidst the Raining Bliss",
+            "effect": "Single Target",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120903.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120903.webp",
+              "local_name": "120903.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120903.webp"
+            },
+            "default_level": 10,
+            "max_level": 12,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.6,
+                  0.3,
+                  2.1
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  0.6,
+                  0.32,
+                  2.24
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  0.6,
+                  0.34,
+                  2.38
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  0.6,
+                  0.36,
+                  2.52
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  0.6,
+                  0.38,
+                  2.66
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  0.6,
+                  0.4,
+                  2.8
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  0.6,
+                  0.425,
+                  2.975
+                ]
+              },
+              {
+                "level": 8,
+                "parameters": [
+                  0.6,
+                  0.45,
+                  3.15
+                ]
+              },
+              {
+                "level": 9,
+                "parameters": [
+                  0.6,
+                  0.475,
+                  3.325
+                ]
+              },
+              {
+                "level": 10,
+                "parameters": [
+                  0.6,
+                  0.5,
+                  3.5
+                ]
+              },
+              {
+                "level": 11,
+                "parameters": [
+                  0.6,
+                  0.52,
+                  3.64
+                ]
+              },
+              {
+                "level": 12,
+                "parameters": [
+                  0.6,
+                  0.54,
+                  3.78
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": 140.0,
+            "energy_generation": "5",
+            "toughness_damage": "30",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": "90",
+            "source_toughness_damage_secondary": null,
+            "extra_effects": [
+              {
+                "name": "Buff",
+                "description": null
+              }
+            ]
+          },
+          {
+            "source_id": "120904",
+            "kind": "Talent",
+            "name": "One With the Sword",
+            "effect": "Single Target",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120904.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120904.webp",
+              "local_name": "120904.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120904.webp"
+            },
+            "default_level": 10,
+            "max_level": 12,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.15,
+                  0.15,
+                  0.5,
+                  0.25,
+                  0.25,
+                  0.65
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  0.155,
+                  0.165,
+                  0.51,
+                  0.275,
+                  0.275,
+                  0.65
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  0.16,
+                  0.18,
+                  0.52,
+                  0.3,
+                  0.3,
+                  0.65
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  0.165,
+                  0.195,
+                  0.53,
+                  0.325,
+                  0.325,
+                  0.65
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  0.17,
+                  0.21,
+                  0.54,
+                  0.35,
+                  0.35,
+                  0.65
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  0.175,
+                  0.225,
+                  0.55,
+                  0.375,
+                  0.375,
+                  0.65
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  0.18125,
+                  0.24375,
+                  0.5625,
+                  0.40625,
+                  0.40625,
+                  0.65
+                ]
+              },
+              {
+                "level": 8,
+                "parameters": [
+                  0.1875,
+                  0.2625,
+                  0.575,
+                  0.4375,
+                  0.4375,
+                  0.65
+                ]
+              },
+              {
+                "level": 9,
+                "parameters": [
+                  0.19375,
+                  0.28125,
+                  0.5875,
+                  0.46875,
+                  0.46875,
+                  0.65
+                ]
+              },
+              {
+                "level": 10,
+                "parameters": [
+                  0.2,
+                  0.3,
+                  0.6,
+                  0.5,
+                  0.5,
+                  0.65
+                ]
+              },
+              {
+                "level": 11,
+                "parameters": [
+                  0.205,
+                  0.315,
+                  0.61,
+                  0.525,
+                  0.525,
+                  0.65
+                ]
+              },
+              {
+                "level": 12,
+                "parameters": [
+                  0.21,
+                  0.33,
+                  0.62,
+                  0.55,
+                  0.55,
+                  0.65
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": "10",
+            "toughness_damage": "10",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": "30",
+            "source_toughness_damage_secondary": null,
+            "extra_effects": [
+              {
+                "name": "Fixed Chance",
+                "description": null
+              },
+              {
+                "name": "Follow-Up ATK",
+                "description": null
+              },
+              {
+                "name": "Base Chance",
+                "description": null
+              },
+              {
+                "name": "Additional DMG",
+                "description": null
+              }
+            ]
+          },
+          {
+            "source_id": "120907",
+            "kind": "Technique",
+            "name": "The One True Sword",
+            "effect": "Enhance",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120907.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120907.webp",
+              "local_name": "120907.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120907.webp"
+            },
+            "default_level": 1,
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.5,
+                  0.3,
+                  2.0
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": null,
+            "toughness_damage": "-",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": null,
+            "source_toughness_damage_secondary": null,
+            "extra_effects": []
+          }
+        ]
+      }
+    ],
+    "major_traces": [
+      {
+        "kind": "trace",
+        "name": "Icing on the Kick",
+        "label": null,
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1209101.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1209101.webp",
+          "local_name": "1209101.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1209101.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "trace",
+        "name": "Frost Favors the Brave",
+        "label": null,
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1209102.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1209102.webp",
+          "local_name": "1209102.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1209102.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "trace",
+        "name": "Gentle Blade",
+        "label": null,
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1209103.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1209103.webp",
+          "local_name": "1209103.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1209103.webp"
+        },
+        "description": []
+      }
+    ],
+    "eidolons": [
+      {
+        "kind": "eidolon",
+        "name": "Svelte Saber",
+        "label": "E1",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120901.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120901.webp",
+          "local_name": "120901.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120901.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Supine Serenade",
+        "label": "E2",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120902.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120902.webp",
+          "local_name": "120902.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120902.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Sword Savant",
+        "label": "E3",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120903.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120903.webp",
+          "local_name": "120903.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120903.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Searing Sting",
+        "label": "E4",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120904.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120904.webp",
+          "local_name": "120904.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120904.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Surging Strife",
+        "label": "E5",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120905.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120905.webp",
+          "local_name": "120905.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120905.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Swift Swoop",
+        "label": "E6",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120906.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120906.webp",
+          "local_name": "120906.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120906.webp"
+        },
+        "description": []
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yanqing_full.webp",
+        "alt": "Yanqing full art",
+        "width": null,
+        "height": null
+      }
+    ]
+  },
+  "analytics": {
+    "available": false,
+    "unavailable_reason": "Yanqing usage statistics aren't available yet.",
+    "sample_size": null,
+    "sample_scope": "source_snapshot",
+    "modes": [],
+    "equipment_scope": "combined",
+    "light_cones": [],
+    "relic_sets": [],
+    "planar_sets": [],
+    "main_stats": [],
+    "eidolons": []
+  },
+  "page_sections": [],
+  "review_sections": [],
+  "review_ratings": [
+    {
+      "role": "Damage dealer",
+      "mode": "MoC",
+      "tier": "T5",
+      "condition": null
+    },
+    {
+      "role": "Damage dealer",
+      "mode": "PF",
+      "tier": "T5",
+      "condition": null
+    },
+    {
+      "role": "Damage dealer",
+      "mode": "AS",
+      "tier": "T5",
+      "condition": null
+    }
+  ],
+  "eidolons": [
+    {
+      "kind": "Eidolon",
+      "name": "Svelte Saber",
+      "trace_level": "E1",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120901.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120901.webp",
+        "local_name": "120901.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120901.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Supine Serenade",
+      "trace_level": "E2",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120902.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120902.webp",
+        "local_name": "120902.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120902.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Sword Savant",
+      "trace_level": "E3",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120903.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120903.webp",
+        "local_name": "120903.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120903.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Searing Sting",
+      "trace_level": "E4",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120904.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120904.webp",
+        "local_name": "120904.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120904.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Surging Strife",
+      "trace_level": "E5",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120905.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120905.webp",
+        "local_name": "120905.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120905.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Swift Swoop",
+      "trace_level": "E6",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120906.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120906.webp",
+        "local_name": "120906.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120906.webp"
+      }
+    }
+  ],
+  "calculations": [],
+  "source_meta": {
+    "url": "https://www.prydwen.gg/star-rail/characters/yanqing",
+    "fetched_at": "2026-12-06T07:39:19.461915Z",
+    "last_updated": "May 31, 2026",
+    "last_review_update": null,
+    "last_major_build_update": null,
+    "primary_mode": "moc",
+    "html_sha256": "c9a93172c7591fe8069f04a1959c2b76b3f74c864bce5767176458d34f588dde",
+    "raw_file": null,
+    "parser_version": "3",
+    "website_updates": {}
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_at": null,
+    "note": null
+  },
+  "character": {
+    "name": "Yanqing",
+    "slug": "yanqing",
+    "title": null,
+    "rarity": 5,
+    "element": "Ice",
+    "path": "Hunt",
+    "version": null,
+    "last_updated": "May 31, 2026",
+    "description": null,
+    "source_url": "https://www.prydwen.gg/star-rail/characters/yanqing",
+    "nanoka_id": 1209,
+    "alternate_ids": [],
+    "source_id": "cmoxpr7k400dtoakowtgjswna",
+    "source_unit_id": "23",
+    "aliases": [
+      "yanqing",
+      "Yanqing"
+    ],
+    "icon": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yanqing_icon.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yanqing_icon.webp",
+      "local_name": "yanqing_icon.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yanqing_icon.webp"
+    },
+    "round_icon": {
+      "ref": "character_round:1209",
+      "provider": "nanoka",
+      "relative_path": "avatarroundicon/1209.webp",
+      "local_name": "1209.webp",
+      "source_url": "https://static.nanoka.cc/assets/hsr/avatarroundicon/1209.webp"
+    },
+    "drawcard": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yanqing_full.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yanqing_full.webp",
+      "local_name": "yanqing_full.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yanqing_full.webp"
+    },
+    "element_icon": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/ele_ice.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/ele_ice.webp",
+      "local_name": "ele_ice.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/ele_ice.webp"
+    },
+    "path_icon": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/path_hunt.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/path_hunt.webp",
+      "local_name": "path_hunt.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/path_hunt.webp"
+    }
+  },
+  "build_name": null,
+  "stats": {
+    "hp": 892,
+    "atk": 679,
+    "defence": 412,
+    "speed": 109
+  },
+  "light_cones": [
+    {
+      "name": "In the Night",
+      "official_id": 23001,
+      "heading": "Yanqing Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 1,
+      "rarity": 5,
+      "rank": 1,
+      "score": 109.89,
+      "score_text": "109.89%",
+      "weight": "best",
+      "reason": "Calcs contain some reallocation of ATK%, CRIT RATE, and CRIT DMG% to SPD in order to achieve 4-6 stacks of the bonus.",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/in-the-night.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/in-the-night.webp",
+        "local_name": "in-the-night.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/in-the-night.webp"
+      }
+    },
+    {
+      "name": "Swordplay",
+      "official_id": 21010,
+      "heading": "Yanqing Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 4,
+      "rank": 2,
+      "score": 107.65,
+      "score_text": "107.65%",
+      "weight": "alternative",
+      "reason": "Assumes full access to all 5 stacks throughout the entire duration of the fight. In fights where target swapping is required this Cone performance can be reduced substantially.",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/swordplay.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/swordplay.webp",
+        "local_name": "swordplay.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/swordplay.webp"
+      }
+    },
+    {
+      "name": "Only Silence Remains",
+      "official_id": 21003,
+      "heading": "Yanqing Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 4,
+      "rank": 3,
+      "score": 100.65,
+      "score_text": "100.65%",
+      "weight": "alternative",
+      "reason": "Assumes the fight is limited to 2 or fewer enemies at all times. In fights where more than two enemies are present for any portion of it, this Cone performance will drop.",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/only-silence-remains.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/only-silence-remains.webp",
+        "local_name": "only-silence-remains.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/only-silence-remains.webp"
+      }
+    },
+    {
+      "name": "Cruising in the Stellar Sea",
+      "official_id": 24001,
+      "heading": "Yanqing Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 5,
+      "rank": 4,
+      "score": 100.0,
+      "score_text": "100%",
+      "weight": "alternative",
+      "reason": "—",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/cruising-in-the-stellar-sea.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/cruising-in-the-stellar-sea.webp",
+        "local_name": "cruising-in-the-stellar-sea.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/cruising-in-the-stellar-sea.webp"
+      }
+    },
+    {
+      "name": "Sleep Like the Dead",
+      "official_id": 23012,
+      "heading": "Yanqing Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 5,
+      "rank": 5,
+      "score": 98.31,
+      "score_text": "98.31%",
+      "weight": "alternative",
+      "reason": "Buffs Yanqing's Crit Rate during Ultimate Downtime",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/sleep-like-the-dead.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/sleep-like-the-dead.webp",
+        "local_name": "sleep-like-the-dead.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/sleep-like-the-dead.webp"
+      }
+    }
+  ],
+  "relic_sets": [
+    {
+      "heading": "Best Relic Sets",
+      "weight": "best",
+      "slot": "cavern",
+      "recommendations": [
+        {
+          "name": "Scholar Lost in Erudition",
+          "official_id": 122,
+          "pieces": null,
+          "rank": 1,
+          "combination_id": null,
+          "slot": "cavern",
+          "score": 106.17,
+          "score_text": "106.17%",
+          "weight": "best",
+          "reason": "—",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
+            "local_name": "scholar-lost-in-erudition.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp"
+          }
+        },
+        {
+          "name": "Hunter of Glacial Forest",
+          "official_id": 104,
+          "pieces": null,
+          "rank": 2,
+          "combination_id": null,
+          "slot": "cavern",
+          "score": 100.0,
+          "score_text": "100%",
+          "weight": "best",
+          "reason": "—",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/hunter-of-glacial-forest.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/hunter-of-glacial-forest.webp",
+            "local_name": "hunter-of-glacial-forest.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/hunter-of-glacial-forest.webp"
+          }
+        },
+        {
+          "name": "Scholar Lost in Erudition",
+          "official_id": 122,
+          "pieces": null,
+          "rank": 3,
+          "combination_id": "0:2",
+          "slot": "cavern",
+          "score": 99.54,
+          "score_text": "99.54%",
+          "weight": "best",
+          "reason": "If you can't put together a top recommended 4-piece set with satisfactory sub and main stats, mix and match the 2-piece bonuses from the following instead: Hunter of Glacial Forest Pioneer Diver of Dead Waters Musketeer of Wild Wheat Prisoner in Deep Confinement The Wind-Soaring Valorous",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
+            "local_name": "scholar-lost-in-erudition.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp"
+          }
+        },
+        {
+          "name": "Flex",
+          "official_id": null,
+          "pieces": null,
+          "rank": 3,
+          "combination_id": "0:2",
+          "slot": "cavern",
+          "score": 99.54,
+          "score_text": "99.54%",
+          "weight": "best",
+          "reason": "If you can't put together a top recommended 4-piece set with satisfactory sub and main stats, mix and match the 2-piece bonuses from the following instead: Hunter of Glacial Forest Pioneer Diver of Dead Waters Musketeer of Wild Wheat Prisoner in Deep Confinement The Wind-Soaring Valorous",
+          "usage": null,
+          "flex": false,
+          "asset": null
+        }
+      ]
+    },
+    {
+      "heading": "Best Planetary Sets",
+      "weight": "best",
+      "slot": "planar",
+      "recommendations": [
+        {
+          "name": "Firmament Frontline: Glamoth",
+          "official_id": 311,
+          "pieces": null,
+          "rank": 1,
+          "combination_id": null,
+          "slot": "planar",
+          "score": 100.0,
+          "score_text": "100%",
+          "weight": "best",
+          "reason": "135 Speed",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/firmament-frontline-glamoth.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/firmament-frontline-glamoth.webp",
+            "local_name": "firmament-frontline-glamoth.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/firmament-frontline-glamoth.webp"
+          }
+        },
+        {
+          "name": "Rutilant Arena",
+          "official_id": 309,
+          "pieces": null,
+          "rank": 2,
+          "combination_id": null,
+          "slot": "planar",
+          "score": 98.74,
+          "score_text": "98.74%",
+          "weight": "best",
+          "reason": "—",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/rutilant-arena.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/rutilant-arena.webp",
+            "local_name": "rutilant-arena.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/rutilant-arena.webp"
+          }
+        },
+        {
+          "name": "Space Sealing Station",
+          "official_id": 301,
+          "pieces": null,
+          "rank": 3,
+          "combination_id": null,
+          "slot": "planar",
+          "score": 96.99,
+          "score_text": "96.99%",
+          "weight": "best",
+          "reason": "—",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/space-sealing-station.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/space-sealing-station.webp",
+            "local_name": "space-sealing-station.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/space-sealing-station.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "mixed_relic_sets": [],
+  "main_stats": [
+    {
+      "slot": "Body",
+      "values": [
+        "CRIT DMG"
+      ],
+      "operators": [],
+      "raw_text": "Body CRIT DMG",
+      "icons": [
+        {
+          "ref": "stat:IconCriticalDamage",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconCriticalDamage.webp",
+          "local_name": "IconCriticalDamage.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconCriticalDamage.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp",
+        "local_name": "relic_body.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp"
+      },
+      "note": null
+    },
+    {
+      "slot": "Feet",
+      "values": [
+        "Speed",
+        "ATK%"
+      ],
+      "operators": [
+        ">="
+      ],
+      "raw_text": "Feet Speed >= ATK%",
+      "icons": [
+        {
+          "ref": "stat:IconSpeed",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconSpeed.webp",
+          "local_name": "IconSpeed.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconSpeed.webp"
+        },
+        {
+          "ref": "stat:IconAttack",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconAttack.webp",
+          "local_name": "IconAttack.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconAttack.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp",
+        "local_name": "relic_feet.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp"
+      },
+      "note": null
+    },
+    {
+      "slot": "Planar Sphere",
+      "values": [
+        "Ice DMG",
+        "ATK%"
+      ],
+      "operators": [
+        ">="
+      ],
+      "raw_text": "Planar Sphere Ice DMG >= ATK%",
+      "icons": [
+        {
+          "ref": "stat:element:ice",
+          "provider": "nanoka",
+          "relative_path": "element/ice.webp",
+          "local_name": "ice.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/element/ice.webp"
+        },
+        {
+          "ref": "stat:IconAttack",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconAttack.webp",
+          "local_name": "IconAttack.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconAttack.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp",
+        "local_name": "relic_sphere.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp"
+      },
+      "note": null
+    },
+    {
+      "slot": "Link Rope",
+      "values": [
+        "ATK%"
+      ],
+      "operators": [],
+      "raw_text": "Link Rope ATK%",
+      "icons": [
+        {
+          "ref": "stat:IconAttack",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconAttack.webp",
+          "local_name": "IconAttack.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconAttack.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
+        "local_name": "relic_rope.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp"
+      },
+      "note": null
+    }
+  ],
+  "substats": [
+    "SPD",
+    "CRIT RATE",
+    "CRIT DMG",
+    "ATK%",
+    "CRIT RATE"
+  ],
+  "substats_raw": "SPD > CRIT RATE = CRIT DMG > ATK% > CRIT RATE",
+  "substat_priority": {
+    "steps": [
+      {
+        "label": "SPD",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+          "local_name": "stat_speed.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
+        }
+      },
+      {
+        "label": "CRIT RATE",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+          "local_name": "stat_critrate.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
+        }
+      },
+      {
+        "label": "CRIT DMG",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp",
+          "local_name": "stat_critdmg.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
+        }
+      },
+      {
+        "label": "ATK%",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+          "local_name": "stat_atk.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
+        }
+      },
+      {
+        "label": "CRIT RATE",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+          "local_name": "stat_critrate.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
+        }
+      }
+    ],
+    "operators": [
+      ">",
+      "=",
+      ">",
+      ">"
+    ],
+    "notes": [
+      "Yanqing's kit grants himself up to 80% Crit Rate. With high uptime on the buff, any Crit Rate above 20% is essentially wasted. SPD : breakpoint CRIT RATE : Until soft cap CRIT RATE : After soft cap"
+    ]
+  },
+  "stat_targets": [
+    {
+      "stat": "HP",
+      "target": "2800 - 3000+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+        "local_name": "stat_hp.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
+      }
+    },
+    {
+      "stat": "DEF",
+      "target": "800 - 900+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+        "local_name": "stat_def.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
+      }
+    },
+    {
+      "stat": "ATK",
+      "target": "2500 - 2900+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+        "local_name": "stat_atk.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
+      }
+    },
+    {
+      "stat": "Crit Rate",
+      "target": "20%",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+        "local_name": "stat_critrate.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
+      }
+    },
+    {
+      "stat": "Crit DMG",
+      "target": "160% - 200%+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp",
+        "local_name": "stat_critdmg.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
+      }
+    },
+    {
+      "stat": "Speed",
+      "target": "Base Speed / 134 / 143",
+      "notes": [
+        "Base Speed : Hyperspeed Sparkle/Bronya",
+        "134 : Recommended"
+      ],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+        "local_name": "stat_speed.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
+      }
+    }
+  ],
+  "stat_target_notes": [],
+  "trace_priority": {
+    "skills": "Skill > Ultimate > Talent > Basic",
+    "major_traces": null,
+    "raw_text": "Skill > Ultimate > Talent > Basic",
+    "skill_steps": [
+      {
+        "label": "Skill",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120902.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120902.webp",
+          "local_name": "120902.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120902.webp"
+        }
+      },
+      {
+        "label": "Ultimate",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120903.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120903.webp",
+          "local_name": "120903.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120903.webp"
+        }
+      },
+      {
+        "label": "Talent",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120904.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120904.webp",
+          "local_name": "120904.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120904.webp"
+        }
+      },
+      {
+        "label": "Basic",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120901.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120901.webp",
+          "local_name": "120901.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120901.webp"
+        }
+      }
+    ],
+    "skill_operators": [
+      ">",
+      ">",
+      ">"
+    ]
+  },
+  "trace_bonuses": [
+    {
+      "stat": "Ice DMG",
+      "value": "+14.4%",
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_icedmg.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_icedmg.webp",
+        "local_name": "stat_icedmg.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_icedmg.webp"
+      }
+    },
+    {
+      "stat": "ATK",
+      "value": "+28%",
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+        "local_name": "stat_atk.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
+      }
+    },
+    {
+      "stat": "HP",
+      "value": "+10%",
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+        "local_name": "stat_hp.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "kind": "Basic ATK",
+      "name": "Frost Thorn",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120901.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120901.webp",
+        "local_name": "120901.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120901.webp"
+      }
+    },
+    {
+      "kind": "Skill",
+      "name": "Darting Ironthorn",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120902.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120902.webp",
+        "local_name": "120902.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120902.webp"
+      }
+    },
+    {
+      "kind": "Ultimate",
+      "name": "Amidst the Raining Bliss",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120903.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120903.webp",
+        "local_name": "120903.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120903.webp"
+      }
+    },
+    {
+      "kind": "Talent",
+      "name": "One With the Sword",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120904.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120904.webp",
+        "local_name": "120904.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120904.webp"
+      }
+    },
+    {
+      "kind": "Technique",
+      "name": "The One True Sword",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/120907.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/120907.webp",
+        "local_name": "120907.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/120907.webp"
+      }
+    }
+  ],
+  "major_traces": [
+    {
+      "kind": "Major Trace",
+      "name": "Icing on the Kick",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1209101.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1209101.webp",
+        "local_name": "1209101.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1209101.webp"
+      }
+    },
+    {
+      "kind": "Major Trace",
+      "name": "Frost Favors the Brave",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1209102.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1209102.webp",
+        "local_name": "1209102.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1209102.webp"
+      }
+    },
+    {
+      "kind": "Major Trace",
+      "name": "Gentle Blade",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1209103.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1209103.webp",
+        "local_name": "1209103.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1209103.webp"
+      }
+    }
+  ],
+  "investment": {
+    "order": [],
+    "notes": [
+      "Yanqing's kit grants himself up to 80% Crit Rate. With high uptime on the buff, any Crit Rate above 20% is essentially wasted.",
+      "SPD : breakpoint",
+      "CRIT RATE : Until soft cap",
+      "CRIT RATE : After soft cap"
+    ]
+  },
+  "review_notes": [],
+  "editorial_teams": [],
+  "synergies": [
+    {
+      "characters": [
+        "Aventurine"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+          "local_name": "aventurine_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Imaginary Preservation",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Aventurine",
+          "slug": "aventurine",
+          "official_id": 1304,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+            "local_name": "aventurine_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    },
+    {
+      "characters": [
+        "Gepard"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
+          "local_name": "gepard_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Ice Preservation",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Gepard",
+          "slug": "gepard",
+          "official_id": 1104,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/gepard",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
+            "local_name": "gepard_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    },
+    {
+      "characters": [
+        "Bronya"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+          "local_name": "bronya_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Wind Harmony",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Bronya",
+          "slug": "bronya",
+          "official_id": 1101,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+            "local_name": "bronya_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    },
+    {
+      "characters": [
+        "Sunday"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+          "local_name": "sunday_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Imaginary Harmony",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Sunday",
+          "slug": "sunday",
+          "official_id": 1313,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+            "local_name": "sunday_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    }
+  ],
+  "synergy_intro": null,
+  "teams": [
+    {
+      "mode": "moc",
+      "label": "Memory of Chaos",
+      "variants": [],
+      "source_file": null,
+      "source_path": "embedded.teams.moc",
+      "phase": null
+    },
+    {
+      "mode": "pf",
+      "label": "Pure Fiction",
+      "variants": [],
+      "source_file": null,
+      "source_path": "embedded.teams.pf",
+      "phase": null
+    },
+    {
+      "mode": "as",
+      "label": "Apocalyptic Shadow",
+      "variants": [],
+      "source_file": null,
+      "source_path": "embedded.teams.as",
+      "phase": null
+    },
+    {
+      "mode": "anomaly",
+      "label": "Anomaly Arbitration",
+      "variants": [],
+      "source_file": null,
+      "source_path": "embedded.teams.aa",
+      "phase": null
+    }
+  ],
+  "team_comments": [],
+  "notes": [
+    "Yanqing's kit grants himself up to 80% Crit Rate. With high uptime on the buff, any Crit Rate above 20% is essentially wasted. SPD : breakpoint CRIT RATE : Until soft cap CRIT RATE : After soft cap"
+  ],
+  "warnings": [],
+  "sections": {
+    "has_build_section": true,
+    "has_light_cones": true,
+    "has_relics": true,
+    "has_main_stats": true,
+    "has_stat_targets": true,
+    "has_trace_priority": true,
+    "has_trace_bonuses": true,
+    "has_skills": true,
+    "has_teams": false,
+    "has_editorial_teams": false,
+    "has_synergies": true,
+    "has_source_updated": true,
+    "has_analytics": false
+  }
+}

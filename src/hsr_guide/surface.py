@@ -288,7 +288,7 @@ def s_relics(D: CharacterBuild, w, s, acc, lim=3):
     sw = (w - dw) // 2
     subs = []
     for slot, lab in (('cavern', 'Relics'), ('planar', 'Planar')):
-        its = [r for g in D.relic_sets if g.slot == slot for r in g.recommendations]
+        its = [r for g in D.relic_sets if g.slot == slot for r in g.recommendations][:max(3, lim * 3)]
         if not its:
             continue
         pc = its[0].pieces or (4 if slot == 'cavern' else 2)

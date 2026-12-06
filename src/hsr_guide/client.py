@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import hashlib
+import logging
 import os
 import re
 import threading
@@ -34,13 +35,15 @@ from .render import BuildCardRenderer, TierListCardRenderer
 
 _METADATA_LOCKS: dict[Path, Any] = {}
 _LOCKS_GUARD = threading.Lock()
+_LOGGER = logging.getLogger(__name__)
 
 
 class BuildRenderError(RuntimeError):
     """Failures collected after successful cards have been published."""
 
-    def __init__(self, errors: list[tuple[str, str]]) -> None:
+    def __init__(self, errors: list[tuple[str, str]], rendered_paths: list[Path] | None = None) -> None:
         self.errors = errors
+        self.rendered_paths = rendered_paths or []
         details = "\n".join(f"- {name}: {error}" for name, error in errors)
         super().__init__(f"{len(errors)} build card(s) failed:\n{details}")
 
@@ -130,7 +133,7 @@ class HSR_Guide:
             build = ReferenceData(self.root).build(identifier)
         else:
             async with self._source() as client:
-                identifier = getattr(character, "identifier", character)
+                identifier = getattr(character, "official_id", None) or getattr(character, "identifier", character)
                 build = await client.character_build(identifier, detailed=False, force_new=refresh)
         _validate_build_data(build)
         async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=60)) as session:
@@ -143,6 +146,7 @@ class HSR_Guide:
     async def render_all_builds(self, *, height: int = 1200, refresh: bool = False) -> list[Path]:
         self._validate_card("guide", height)
         errors: list[tuple[str, str]] = []
+        completed = 0
         async with self._source() as source, aiohttp.ClientSession(
             timeout=aiohttp.ClientTimeout(total=60),
         ) as session:
@@ -150,18 +154,24 @@ class HSR_Guide:
             semaphore = asyncio.Semaphore(self.concurrency)
 
             async def render_one(entry: Identifier) -> tuple[CharacterBuild, Path] | None:
+                nonlocal completed
                 try:
                     async with semaphore:
-                        build = await source.character_build(entry.identifier, detailed=False, force_new=refresh)
+                        identifier = getattr(entry, "official_id", None) or entry.identifier
+                        build = await source.character_build(identifier, detailed=False, force_new=refresh)
                         _validate_build_data(build)
                         await self._cache_build_assets(session, [build], refresh=refresh)
                         path = await asyncio.to_thread(self._render_image, build, height)
                         await asyncio.to_thread(
                             save_model, self.root / "data" / "builds" / f"{build.character.slug}.json", build,
                         )
+                        completed += 1
+                        _LOGGER.info("[%s/%s] Rendered %s", completed, len(characters), entry.name)
                         return build, path
                 except Exception as exc:
+                    completed += 1
                     errors.append((entry.name, f"{type(exc).__name__}: {exc}"))
+                    _LOGGER.warning("[%s/%s] %s: %s", completed, len(characters), entry.name, exc)
                     return None
 
             results = await asyncio.gather(*(render_one(entry) for entry in characters))
@@ -169,7 +179,9 @@ class HSR_Guide:
         if published:
             await asyncio.to_thread(self._publish_metadata, published)
         if errors:
-            raise BuildRenderError(sorted(errors, key=lambda item: item[0].casefold()))
+            raise BuildRenderError(
+                sorted(errors, key=lambda item: item[0].casefold()), [path for _, path in published],
+            )
         return [path for _, path in published]
 
     async def tierlist(

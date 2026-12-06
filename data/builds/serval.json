@@ -1,0 +1,3074 @@
+{
+  "source": {
+    "url": "https://www.prydwen.gg/star-rail/characters/serval",
+    "fetched_at": "2026-12-06T07:37:40.738521Z",
+    "updated_on": "2026-05-31",
+    "content_sha256": "c4eb7135c93a1419d45d3f5f5107f2219f5b472ecd1dbb15fd9fd07f3d420dcd",
+    "parser_version": 1,
+    "extraction": "dom+embedded"
+  },
+  "diagnostics": [],
+  "nanoka": {
+    "version": "4.7",
+    "sources": [
+      {
+        "url": "https://static.nanoka.cc/manifest.json",
+        "fetched_at": "2026-12-06T07:37:40.929362Z",
+        "updated_on": null,
+        "content_sha256": "d7bc26e44e80c389387c786da90800a6bc0d4a4e345f89149f758b1273aa0489",
+        "parser_version": 1,
+        "extraction": "json"
+      },
+      {
+        "url": "https://static.nanoka.cc/hsr/4.7/character.json",
+        "fetched_at": "2026-12-06T07:37:41.451371Z",
+        "updated_on": null,
+        "content_sha256": "cbfdf3e5cee794e0ca9549d98dc9a8e35164dd8ab9ae5fab424af7e8cb43a976",
+        "parser_version": 1,
+        "extraction": "json"
+      },
+      {
+        "url": "https://static.nanoka.cc/hsr/4.7/lightcone.json",
+        "fetched_at": "2026-12-06T07:37:42.057128Z",
+        "updated_on": null,
+        "content_sha256": "7cb7aefe5743ef07b994d4e7d7597dcb634b0205c5aa8c6338a2289bc154d845",
+        "parser_version": 1,
+        "extraction": "json"
+      },
+      {
+        "url": "https://static.nanoka.cc/hsr/4.7/relicset.json",
+        "fetched_at": "2026-12-06T07:37:42.487914Z",
+        "updated_on": null,
+        "content_sha256": "3addc93e5d779671b27d6f78468d04bc127cfd793b096ff2aaac2feada405f94",
+        "parser_version": 1,
+        "extraction": "json"
+      }
+    ]
+  },
+  "schema_version": 2,
+  "generated_at": "2026-12-06T07:37:40.738521Z",
+  "detailed": false,
+  "profile": {
+    "level_label": "80/80",
+    "facts": [
+      {
+        "label": "Release Date",
+        "value": "2023-04-26"
+      },
+      {
+        "label": "Faction",
+        "value": "Belobog"
+      }
+    ],
+    "overview": [],
+    "banner_history_url": null,
+    "stats": {
+      "hp": 917,
+      "atk": 652,
+      "defence": 374,
+      "speed": 104
+    },
+    "base_stats": {
+      "hp_base": 124.8,
+      "atk_base": 88.8,
+      "def_base": 51.0,
+      "speed_base": 104.0
+    },
+    "levels": [
+      {
+        "level": 1,
+        "ascended": false,
+        "label": "1/20",
+        "stats": {
+          "hp": 124,
+          "atk": 88,
+          "defence": 51,
+          "speed": 104
+        }
+      },
+      {
+        "level": 20,
+        "ascended": false,
+        "label": "20/20",
+        "stats": {
+          "hp": 243,
+          "atk": 173,
+          "defence": 99,
+          "speed": 104
+        }
+      },
+      {
+        "level": 20,
+        "ascended": true,
+        "label": "20/30",
+        "stats": {
+          "hp": 293,
+          "atk": 208,
+          "defence": 119,
+          "speed": 104
+        }
+      },
+      {
+        "level": 30,
+        "ascended": false,
+        "label": "30/30",
+        "stats": {
+          "hp": 355,
+          "atk": 253,
+          "defence": 145,
+          "speed": 104
+        }
+      },
+      {
+        "level": 30,
+        "ascended": true,
+        "label": "30/40",
+        "stats": {
+          "hp": 405,
+          "atk": 288,
+          "defence": 165,
+          "speed": 104
+        }
+      },
+      {
+        "level": 40,
+        "ascended": false,
+        "label": "40/40",
+        "stats": {
+          "hp": 468,
+          "atk": 333,
+          "defence": 191,
+          "speed": 104
+        }
+      },
+      {
+        "level": 40,
+        "ascended": true,
+        "label": "40/50",
+        "stats": {
+          "hp": 517,
+          "atk": 368,
+          "defence": 211,
+          "speed": 104
+        }
+      },
+      {
+        "level": 50,
+        "ascended": false,
+        "label": "50/50",
+        "stats": {
+          "hp": 580,
+          "atk": 412,
+          "defence": 237,
+          "speed": 104
+        }
+      },
+      {
+        "level": 50,
+        "ascended": true,
+        "label": "50/60",
+        "stats": {
+          "hp": 630,
+          "atk": 448,
+          "defence": 257,
+          "speed": 104
+        }
+      },
+      {
+        "level": 60,
+        "ascended": false,
+        "label": "60/60",
+        "stats": {
+          "hp": 692,
+          "atk": 492,
+          "defence": 283,
+          "speed": 104
+        }
+      },
+      {
+        "level": 60,
+        "ascended": true,
+        "label": "60/70",
+        "stats": {
+          "hp": 742,
+          "atk": 528,
+          "defence": 303,
+          "speed": 104
+        }
+      },
+      {
+        "level": 70,
+        "ascended": false,
+        "label": "70/70",
+        "stats": {
+          "hp": 804,
+          "atk": 572,
+          "defence": 328,
+          "speed": 104
+        }
+      },
+      {
+        "level": 70,
+        "ascended": true,
+        "label": "70/80",
+        "stats": {
+          "hp": 854,
+          "atk": 608,
+          "defence": 349,
+          "speed": 104
+        }
+      },
+      {
+        "level": 80,
+        "ascended": true,
+        "label": "80/80",
+        "stats": {
+          "hp": 917,
+          "atk": 652,
+          "defence": 374,
+          "speed": 104
+        }
+      }
+    ],
+    "materials": [
+      {
+        "title": "Ascension Materials",
+        "note": "Total materials needed to ascend from level 1 to level 80.",
+        "materials": [
+          {
+            "name": "Credit",
+            "quantity": 246400,
+            "quantity_text": "246,400",
+            "obtained_from": "Great Mine: Calyx · Mission rewards",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "local_name": "credit.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp"
+            }
+          },
+          {
+            "name": "Silvermane Badge",
+            "quantity": 12,
+            "quantity_text": "12",
+            "obtained_from": "Outlying Snow Plains: Silvermane Guards or other enemies · Corridor of Fading Echoes: Everwinter Shadewalkers or other enemies · Simulated Universe enemies · Assignment rewards · Embers Exchange · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp",
+              "local_name": "silvermane-badge.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp"
+            }
+          },
+          {
+            "name": "Silvermane Insignia",
+            "quantity": 13,
+            "quantity_text": "13",
+            "obtained_from": "Outlying Snow Plains: Equilibrium Level 2+ Silvermane Guards or other enemies · Corridor of Fading Echoes: Equilibrium Level 2+ Everwinter Shadewalkers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Assignment rewards · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp",
+              "local_name": "silvermane-insignia.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp"
+            }
+          },
+          {
+            "name": "Lightning Crown of the Past Shadow",
+            "quantity": 50,
+            "quantity_text": "50",
+            "obtained_from": "Backwater Pass: Stagnant Shadow · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/lightning-crown-of-the-past-shadow.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/lightning-crown-of-the-past-shadow.webp",
+              "local_name": "lightning-crown-of-the-past-shadow.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/lightning-crown-of-the-past-shadow.webp"
+            }
+          },
+          {
+            "name": "Silvermane Medal",
+            "quantity": 12,
+            "quantity_text": "12",
+            "obtained_from": "Outlying Snow Plains: Equilibrium Level 4+ Silvermane Guards or other enemies · Corridor of Fading Echoes: Equilibrium Level 4+ Everwinter Shadewalkers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp",
+              "local_name": "silvermane-medal.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Trace Materials",
+        "note": "Total materials needed to unlock and level every trace.",
+        "materials": [
+          {
+            "name": "Credit",
+            "quantity": 2400000,
+            "quantity_text": "2,400,000",
+            "obtained_from": "Great Mine: Calyx · Mission rewards",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp",
+              "local_name": "credit.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/credit.webp"
+            }
+          },
+          {
+            "name": "Tracks of Destiny",
+            "quantity": 5,
+            "quantity_text": "5",
+            "obtained_from": "Omni-Synthesizer — Material Synthesis · Nameless Honor",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/tracks-of-destiny.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/tracks-of-destiny.webp",
+              "local_name": "tracks-of-destiny.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/tracks-of-destiny.webp"
+            }
+          },
+          {
+            "name": "Key of Inspiration",
+            "quantity": 12,
+            "quantity_text": "12",
+            "obtained_from": "Rivet Town: Calyx",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/key-of-inspiration.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/key-of-inspiration.webp",
+              "local_name": "key-of-inspiration.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/key-of-inspiration.webp"
+            }
+          },
+          {
+            "name": "Key of Knowledge",
+            "quantity": 54,
+            "quantity_text": "54",
+            "obtained_from": "Rivet Town: Calyx · Omni-Synthesizer — Material Synthesis",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/key-of-knowledge.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/key-of-knowledge.webp",
+              "local_name": "key-of-knowledge.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/key-of-knowledge.webp"
+            }
+          },
+          {
+            "name": "Key of Wisdom",
+            "quantity": 105,
+            "quantity_text": "105",
+            "obtained_from": "Rivet Town: Calyx · Omni-Synthesizer — Material Synthesis",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/key-of-wisdom.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/key-of-wisdom.webp",
+              "local_name": "key-of-wisdom.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/key-of-wisdom.webp"
+            }
+          },
+          {
+            "name": "Guardian's Lament",
+            "quantity": 12,
+            "quantity_text": "12",
+            "obtained_from": "Everwinter Hill: Echo of War",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/guardians-lament.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/guardians-lament.webp",
+              "local_name": "guardians-lament.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/guardians-lament.webp"
+            }
+          },
+          {
+            "name": "Silvermane Badge",
+            "quantity": 28,
+            "quantity_text": "28",
+            "obtained_from": "Outlying Snow Plains: Silvermane Guards or other enemies · Corridor of Fading Echoes: Everwinter Shadewalkers or other enemies · Simulated Universe enemies · Assignment rewards · Embers Exchange · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp",
+              "local_name": "silvermane-badge.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-badge.webp"
+            }
+          },
+          {
+            "name": "Silvermane Insignia",
+            "quantity": 42,
+            "quantity_text": "42",
+            "obtained_from": "Outlying Snow Plains: Equilibrium Level 2+ Silvermane Guards or other enemies · Corridor of Fading Echoes: Equilibrium Level 2+ Everwinter Shadewalkers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Assignment rewards · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp",
+              "local_name": "silvermane-insignia.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-insignia.webp"
+            }
+          },
+          {
+            "name": "Silvermane Medal",
+            "quantity": 42,
+            "quantity_text": "42",
+            "obtained_from": "Outlying Snow Plains: Equilibrium Level 4+ Silvermane Guards or other enemies · Corridor of Fading Echoes: Equilibrium Level 4+ Everwinter Shadewalkers or other enemies · Omni-Synthesizer — Material Synthesis · Simulated Universe enemies · Omni-Synthesizer — Material Exchange",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp",
+              "local_name": "silvermane-medal.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/items/silvermane-medal.webp"
+            }
+          }
+        ]
+      }
+    ],
+    "skill_groups": [
+      {
+        "key": "hsr-skills",
+        "title": "Skills",
+        "ally": null,
+        "skills": [
+          {
+            "source_id": "110301",
+            "kind": "Basic ATK",
+            "name": "Roaring Thunderclap",
+            "effect": "Single Target",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110301.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110301.webp",
+              "local_name": "110301.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110301.webp"
+            },
+            "default_level": 6,
+            "max_level": 7,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.5
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  0.6
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  0.7
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  0.8
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  0.9
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  1.0
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  1.1
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": "20",
+            "toughness_damage": "10",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": "30",
+            "source_toughness_damage_secondary": null,
+            "extra_effects": []
+          },
+          {
+            "source_id": "110302",
+            "kind": "Skill",
+            "name": "Lightning Flash",
+            "effect": "Blast",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110302.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110302.webp",
+              "local_name": "110302.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110302.webp"
+            },
+            "default_level": 10,
+            "max_level": 12,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.7,
+                  0.3,
+                  0.8,
+                  2.0,
+                  0.4
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  0.77,
+                  0.33,
+                  0.8,
+                  2.0,
+                  0.44
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  0.84,
+                  0.36,
+                  0.8,
+                  2.0,
+                  0.48
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  0.91,
+                  0.39,
+                  0.8,
+                  2.0,
+                  0.52
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  0.98,
+                  0.42,
+                  0.8,
+                  2.0,
+                  0.56
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  1.05,
+                  0.45,
+                  0.8,
+                  2.0,
+                  0.62
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  1.1375,
+                  0.4875,
+                  0.8,
+                  2.0,
+                  0.7
+                ]
+              },
+              {
+                "level": 8,
+                "parameters": [
+                  1.225,
+                  0.525,
+                  0.8,
+                  2.0,
+                  0.8
+                ]
+              },
+              {
+                "level": 9,
+                "parameters": [
+                  1.3125,
+                  0.5625,
+                  0.8,
+                  2.0,
+                  0.92
+                ]
+              },
+              {
+                "level": 10,
+                "parameters": [
+                  1.4,
+                  0.6,
+                  0.8,
+                  2.0,
+                  1.04
+                ]
+              },
+              {
+                "level": 11,
+                "parameters": [
+                  1.47,
+                  0.63,
+                  0.8,
+                  2.0,
+                  1.092
+                ]
+              },
+              {
+                "level": 12,
+                "parameters": [
+                  1.54,
+                  0.66,
+                  0.8,
+                  2.0,
+                  1.144
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": "30",
+            "toughness_damage": "20",
+            "toughness_damage_secondary": "10",
+            "source_toughness_damage": "60",
+            "source_toughness_damage_secondary": "30",
+            "extra_effects": [
+              {
+                "name": "Base Chance",
+                "description": null
+              }
+            ]
+          },
+          {
+            "source_id": "110303",
+            "kind": "Ultimate",
+            "name": "Here Comes the Mechanical Fever",
+            "effect": "AoE",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110303.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110303.webp",
+              "local_name": "110303.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110303.webp"
+            },
+            "default_level": 10,
+            "max_level": 12,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  1.08,
+                  2.0
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  1.152,
+                  2.0
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  1.224,
+                  2.0
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  1.296,
+                  2.0
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  1.368,
+                  2.0
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  1.44,
+                  2.0
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  1.53,
+                  2.0
+                ]
+              },
+              {
+                "level": 8,
+                "parameters": [
+                  1.62,
+                  2.0
+                ]
+              },
+              {
+                "level": 9,
+                "parameters": [
+                  1.71,
+                  2.0
+                ]
+              },
+              {
+                "level": 10,
+                "parameters": [
+                  1.8,
+                  2.0
+                ]
+              },
+              {
+                "level": 11,
+                "parameters": [
+                  1.872,
+                  2.0
+                ]
+              },
+              {
+                "level": 12,
+                "parameters": [
+                  1.944,
+                  2.0
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": 100.0,
+            "energy_generation": "5",
+            "toughness_damage": "20",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": "60",
+            "source_toughness_damage_secondary": null,
+            "extra_effects": []
+          },
+          {
+            "source_id": "110304",
+            "kind": "Talent",
+            "name": "Galvanic Chords",
+            "effect": "Enhance",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110304.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110304.webp",
+              "local_name": "110304.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110304.webp"
+            },
+            "default_level": 10,
+            "max_level": 12,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  0.36
+                ]
+              },
+              {
+                "level": 2,
+                "parameters": [
+                  0.396
+                ]
+              },
+              {
+                "level": 3,
+                "parameters": [
+                  0.432
+                ]
+              },
+              {
+                "level": 4,
+                "parameters": [
+                  0.468
+                ]
+              },
+              {
+                "level": 5,
+                "parameters": [
+                  0.504
+                ]
+              },
+              {
+                "level": 6,
+                "parameters": [
+                  0.54
+                ]
+              },
+              {
+                "level": 7,
+                "parameters": [
+                  0.585
+                ]
+              },
+              {
+                "level": 8,
+                "parameters": [
+                  0.63
+                ]
+              },
+              {
+                "level": 9,
+                "parameters": [
+                  0.675
+                ]
+              },
+              {
+                "level": 10,
+                "parameters": [
+                  0.72
+                ]
+              },
+              {
+                "level": 11,
+                "parameters": [
+                  0.756
+                ]
+              },
+              {
+                "level": 12,
+                "parameters": [
+                  0.792
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": null,
+            "toughness_damage": "-",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": null,
+            "source_toughness_damage_secondary": null,
+            "extra_effects": [
+              {
+                "name": "Additional DMG",
+                "description": null
+              }
+            ]
+          },
+          {
+            "source_id": "110307",
+            "kind": "Technique",
+            "name": "Good Night, Belobog",
+            "effect": "$undefined",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110307.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110307.webp",
+              "local_name": "110307.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110307.webp"
+            },
+            "default_level": 1,
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "parameters": [
+                  1.0,
+                  0.5,
+                  3.0,
+                  0.5
+                ]
+              }
+            ],
+            "description_template": null,
+            "description": [],
+            "energy_cost": null,
+            "energy_generation": null,
+            "toughness_damage": "20",
+            "toughness_damage_secondary": null,
+            "source_toughness_damage": "60",
+            "source_toughness_damage_secondary": null,
+            "extra_effects": [
+              {
+                "name": "Base Chance",
+                "description": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "major_traces": [
+      {
+        "kind": "trace",
+        "name": "Rock 'n' Roll",
+        "label": null,
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1103101.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1103101.webp",
+          "local_name": "1103101.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1103101.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "trace",
+        "name": "String Vibration",
+        "label": null,
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1103102.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1103102.webp",
+          "local_name": "1103102.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1103102.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "trace",
+        "name": "Mania",
+        "label": null,
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1103103.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1103103.webp",
+          "local_name": "1103103.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1103103.webp"
+        },
+        "description": []
+      }
+    ],
+    "eidolons": [
+      {
+        "kind": "eidolon",
+        "name": "Echo Chamber",
+        "label": "E1",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110301.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110301.webp",
+          "local_name": "110301.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110301.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Encore!",
+        "label": "E2",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110302.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110302.webp",
+          "local_name": "110302.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110302.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Listen, the Heartbeat of the Gears",
+        "label": "E3",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110303.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110303.webp",
+          "local_name": "110303.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110303.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Make Some Noise!",
+        "label": "E4",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110304.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110304.webp",
+          "local_name": "110304.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110304.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "Belobog's Loudest Roar!",
+        "label": "E5",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110305.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110305.webp",
+          "local_name": "110305.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110305.webp"
+        },
+        "description": []
+      },
+      {
+        "kind": "eidolon",
+        "name": "This Song Rocks to Heaven!",
+        "label": "E6",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110306.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110306.webp",
+          "local_name": "110306.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110306.webp"
+        },
+        "description": []
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_full.webp",
+        "alt": "Serval full art",
+        "width": null,
+        "height": null
+      }
+    ]
+  },
+  "analytics": {
+    "available": false,
+    "unavailable_reason": "Serval usage statistics aren't available yet.",
+    "sample_size": null,
+    "sample_scope": "source_snapshot",
+    "modes": [],
+    "equipment_scope": "combined",
+    "light_cones": [],
+    "relic_sets": [],
+    "planar_sets": [],
+    "main_stats": [],
+    "eidolons": []
+  },
+  "page_sections": [],
+  "review_sections": [],
+  "review_ratings": [
+    {
+      "role": "Support DPS",
+      "mode": "MoC",
+      "tier": "T5",
+      "condition": "Eidolon 0"
+    },
+    {
+      "role": "Support DPS",
+      "mode": "PF",
+      "tier": "T5",
+      "condition": "Eidolon 0"
+    },
+    {
+      "role": "Support DPS",
+      "mode": "AS",
+      "tier": "T5",
+      "condition": "Eidolon 0"
+    },
+    {
+      "role": "Support DPS",
+      "mode": "MoC",
+      "tier": "T4",
+      "condition": "Eidolon 6"
+    },
+    {
+      "role": "Support DPS",
+      "mode": "PF",
+      "tier": "T4",
+      "condition": "Eidolon 6"
+    },
+    {
+      "role": "Support DPS",
+      "mode": "AS",
+      "tier": "T4",
+      "condition": "Eidolon 6"
+    }
+  ],
+  "eidolons": [
+    {
+      "kind": "Eidolon",
+      "name": "Echo Chamber",
+      "trace_level": "E1",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110301.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110301.webp",
+        "local_name": "110301.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110301.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Encore!",
+      "trace_level": "E2",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110302.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110302.webp",
+        "local_name": "110302.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110302.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Listen, the Heartbeat of the Gears",
+      "trace_level": "E3",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110303.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110303.webp",
+        "local_name": "110303.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110303.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Make Some Noise!",
+      "trace_level": "E4",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110304.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110304.webp",
+        "local_name": "110304.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110304.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "Belobog's Loudest Roar!",
+      "trace_level": "E5",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110305.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110305.webp",
+        "local_name": "110305.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110305.webp"
+      }
+    },
+    {
+      "kind": "Eidolon",
+      "name": "This Song Rocks to Heaven!",
+      "trace_level": "E6",
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/110306.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/110306.webp",
+        "local_name": "110306.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/110306.webp"
+      }
+    }
+  ],
+  "calculations": [],
+  "source_meta": {
+    "url": "https://www.prydwen.gg/star-rail/characters/serval",
+    "fetched_at": "2026-12-06T07:37:40.738521Z",
+    "last_updated": "May 31, 2026",
+    "last_review_update": null,
+    "last_major_build_update": null,
+    "primary_mode": "moc",
+    "html_sha256": "c4eb7135c93a1419d45d3f5f5107f2219f5b472ecd1dbb15fd9fd07f3d420dcd",
+    "raw_file": null,
+    "parser_version": "3",
+    "website_updates": {}
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_at": null,
+    "note": null
+  },
+  "character": {
+    "name": "Serval",
+    "slug": "serval",
+    "title": null,
+    "rarity": 4,
+    "element": "Lightning",
+    "path": "Erudition",
+    "version": null,
+    "last_updated": "May 31, 2026",
+    "description": null,
+    "source_url": "https://www.prydwen.gg/star-rail/characters/serval",
+    "nanoka_id": 1103,
+    "alternate_ids": [],
+    "source_id": "cmoxpr7he00cpoako1bvqufys",
+    "source_unit_id": "14",
+    "aliases": [
+      "serval",
+      "Serval"
+    ],
+    "icon": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+      "local_name": "serval_icon.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+    },
+    "round_icon": {
+      "ref": "character_round:1103",
+      "provider": "nanoka",
+      "relative_path": "avatarroundicon/1103.webp",
+      "local_name": "1103.webp",
+      "source_url": "https://static.nanoka.cc/assets/hsr/avatarroundicon/1103.webp"
+    },
+    "drawcard": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_full.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_full.webp",
+      "local_name": "serval_full.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_full.webp"
+    },
+    "element_icon": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/ele_lightning.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/ele_lightning.webp",
+      "local_name": "ele_lightning.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/ele_lightning.webp"
+    },
+    "path_icon": {
+      "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/path_erudition.webp",
+      "provider": "prydwen",
+      "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/path_erudition.webp",
+      "local_name": "path_erudition.webp",
+      "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/path_erudition.webp"
+    }
+  },
+  "build_name": null,
+  "stats": {
+    "hp": 917,
+    "atk": 652,
+    "defence": 374,
+    "speed": 104
+  },
+  "light_cones": [
+    {
+      "name": "Night on the Milky Way",
+      "official_id": 23000,
+      "heading": "Serval Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 1,
+      "rarity": 5,
+      "rank": 1,
+      "score": 109.4,
+      "score_text": "109.40%",
+      "weight": "best",
+      "reason": "For Pure Fiction only.",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/night-on-the-milky-way.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/night-on-the-milky-way.webp",
+        "local_name": "night-on-the-milky-way.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/night-on-the-milky-way.webp"
+      }
+    },
+    {
+      "name": "Eternal Calculus",
+      "official_id": 24004,
+      "heading": "Serval Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 5,
+      "rank": 2,
+      "score": 106.85,
+      "score_text": "106.85%",
+      "weight": "alternative",
+      "reason": "For Pure Fiction only.",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/eternal-calculus.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/eternal-calculus.webp",
+        "local_name": "eternal-calculus.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/eternal-calculus.webp"
+      }
+    },
+    {
+      "name": "Geniuses' Repose",
+      "official_id": 21020,
+      "heading": "Serval Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 4,
+      "rank": 3,
+      "score": 106.16,
+      "score_text": "106.16%",
+      "weight": "alternative",
+      "reason": "—",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/geniuses-repose.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/geniuses-repose.webp",
+        "local_name": "geniuses-repose.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/geniuses-repose.webp"
+      }
+    },
+    {
+      "name": "Before Dawn",
+      "official_id": 23010,
+      "heading": "Serval Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 1,
+      "rarity": 5,
+      "rank": 4,
+      "score": 102.47,
+      "score_text": "102.47%",
+      "weight": "alternative",
+      "reason": "—",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/before-dawn.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/before-dawn.webp",
+        "local_name": "before-dawn.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/before-dawn.webp"
+      }
+    },
+    {
+      "name": "Today Is Another Peaceful Day",
+      "official_id": 21034,
+      "heading": "Serval Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 4,
+      "rank": 5,
+      "score": 101.06,
+      "score_text": "101.06%",
+      "weight": "alternative",
+      "reason": "—",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/today-is-another-peaceful-day.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/today-is-another-peaceful-day.webp",
+        "local_name": "today-is-another-peaceful-day.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/today-is-another-peaceful-day.webp"
+      }
+    },
+    {
+      "name": "The Seriousness of Breakfast",
+      "official_id": 21027,
+      "heading": "Serval Light Cone Ranking",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 4,
+      "rank": 6,
+      "score": 100.0,
+      "score_text": "100%",
+      "weight": "alternative",
+      "reason": "—",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-seriousness-of-breakfast.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-seriousness-of-breakfast.webp",
+        "local_name": "the-seriousness-of-breakfast.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-seriousness-of-breakfast.webp"
+      }
+    },
+    {
+      "name": "Passkey",
+      "official_id": 20013,
+      "heading": "Specialist Light Cones",
+      "build_type": null,
+      "superimposition": 5,
+      "rarity": 3,
+      "rank": null,
+      "score": null,
+      "score_text": null,
+      "weight": "specialist",
+      "reason": "A specialized Light Cone that you use in situations where you focus on getting the Ultimate as fast as possible. Used mostly when you play Serval with The Herta where she fill the role of stack generator for her.",
+      "usage": null,
+      "endgame_notes": {},
+      "asset": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/passkey.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/passkey.webp",
+        "local_name": "passkey.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/passkey.webp"
+      }
+    }
+  ],
+  "relic_sets": [
+    {
+      "heading": "Best Relic Sets",
+      "weight": "best",
+      "slot": "cavern",
+      "recommendations": [
+        {
+          "name": "Pioneer Diver of Dead Waters",
+          "official_id": 117,
+          "pieces": null,
+          "rank": 1,
+          "combination_id": null,
+          "slot": "cavern",
+          "score": 105.21,
+          "score_text": "105.21%",
+          "weight": "best",
+          "reason": "100% uptime | 3 Debuffs Required",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/pioneer-diver-of-dead-waters.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/pioneer-diver-of-dead-waters.webp",
+            "local_name": "pioneer-diver-of-dead-waters.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/pioneer-diver-of-dead-waters.webp"
+          }
+        },
+        {
+          "name": "Band of Sizzling Thunder",
+          "official_id": 109,
+          "pieces": null,
+          "rank": 2,
+          "combination_id": null,
+          "slot": "cavern",
+          "score": 100.0,
+          "score_text": "100%",
+          "weight": "best",
+          "reason": "—",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/band-of-sizzling-thunder.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/band-of-sizzling-thunder.webp",
+            "local_name": "band-of-sizzling-thunder.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/band-of-sizzling-thunder.webp"
+          }
+        },
+        {
+          "name": "Scholar Lost in Erudition",
+          "official_id": 122,
+          "pieces": null,
+          "rank": 3,
+          "combination_id": null,
+          "slot": "cavern",
+          "score": 97.9,
+          "score_text": "97.90%",
+          "weight": "best",
+          "reason": "—",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
+            "local_name": "scholar-lost-in-erudition.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp"
+          }
+        },
+        {
+          "name": "Pioneer Diver of Dead Waters",
+          "official_id": 117,
+          "pieces": null,
+          "rank": 4,
+          "combination_id": "0:3",
+          "slot": "cavern",
+          "score": 97.84,
+          "score_text": "97.84%",
+          "weight": "best",
+          "reason": "If you can't put together a top recommended 4-piece set with satisfactory sub and main stats, mix and match the 2-piece bonuses from the following instead: Scholar Lost in Erudition Musketeer of Wild Wheat Prisoner in Deep Confinement The Wind-Soaring Valorous Band of Sizzling Thunder",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/pioneer-diver-of-dead-waters.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/pioneer-diver-of-dead-waters.webp",
+            "local_name": "pioneer-diver-of-dead-waters.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/pioneer-diver-of-dead-waters.webp"
+          }
+        },
+        {
+          "name": "Flex",
+          "official_id": null,
+          "pieces": null,
+          "rank": 4,
+          "combination_id": "0:3",
+          "slot": "cavern",
+          "score": 97.84,
+          "score_text": "97.84%",
+          "weight": "best",
+          "reason": "If you can't put together a top recommended 4-piece set with satisfactory sub and main stats, mix and match the 2-piece bonuses from the following instead: Scholar Lost in Erudition Musketeer of Wild Wheat Prisoner in Deep Confinement The Wind-Soaring Valorous Band of Sizzling Thunder",
+          "usage": null,
+          "flex": false,
+          "asset": null
+        }
+      ]
+    },
+    {
+      "heading": "Specialist Relic Sets",
+      "weight": "specialist",
+      "slot": "cavern",
+      "recommendations": [
+        {
+          "name": "Eagle of Twilight Line",
+          "official_id": 110,
+          "pieces": null,
+          "rank": null,
+          "combination_id": null,
+          "slot": "cavern",
+          "score": null,
+          "score_text": null,
+          "weight": "specialist",
+          "reason": "Only used when you play Serval with The Herta where she acts as stack generator for her - it sacrifices her own damage to boost The Herta's damage output.",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/eagle-of-twilight-line.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/eagle-of-twilight-line.webp",
+            "local_name": "eagle-of-twilight-line.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/eagle-of-twilight-line.webp"
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Best Planetary Sets",
+      "weight": "best",
+      "slot": "planar",
+      "recommendations": [
+        {
+          "name": "Firmament Frontline: Glamoth",
+          "official_id": 311,
+          "pieces": null,
+          "rank": 1,
+          "combination_id": null,
+          "slot": "planar",
+          "score": 100.0,
+          "score_text": "100%",
+          "weight": "best",
+          "reason": "—",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/firmament-frontline-glamoth.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/firmament-frontline-glamoth.webp",
+            "local_name": "firmament-frontline-glamoth.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/firmament-frontline-glamoth.webp"
+          }
+        },
+        {
+          "name": "Space Sealing Station",
+          "official_id": 301,
+          "pieces": null,
+          "rank": 2,
+          "combination_id": null,
+          "slot": "planar",
+          "score": 98.75,
+          "score_text": "98.75%",
+          "weight": "best",
+          "reason": "—",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/space-sealing-station.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/space-sealing-station.webp",
+            "local_name": "space-sealing-station.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/space-sealing-station.webp"
+          }
+        },
+        {
+          "name": "Rutilant Arena",
+          "official_id": 309,
+          "pieces": null,
+          "rank": 3,
+          "combination_id": null,
+          "slot": "planar",
+          "score": 96.26,
+          "score_text": "96.26%",
+          "weight": "best",
+          "reason": "—",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/rutilant-arena.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/rutilant-arena.webp",
+            "local_name": "rutilant-arena.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/rutilant-arena.webp"
+          }
+        },
+        {
+          "name": "Inert Salsotto",
+          "official_id": 306,
+          "pieces": null,
+          "rank": 4,
+          "combination_id": null,
+          "slot": "planar",
+          "score": 95.69,
+          "score_text": "95.69%",
+          "weight": "best",
+          "reason": "—",
+          "usage": null,
+          "flex": false,
+          "asset": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/inert-salsotto.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/inert-salsotto.webp",
+            "local_name": "inert-salsotto.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/inert-salsotto.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "mixed_relic_sets": [],
+  "main_stats": [
+    {
+      "slot": "Body",
+      "values": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ],
+      "operators": [
+        ">="
+      ],
+      "raw_text": "Body CRIT Rate >= CRIT DMG",
+      "icons": [
+        {
+          "ref": "stat:IconCriticalChance",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconCriticalChance.webp",
+          "local_name": "IconCriticalChance.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconCriticalChance.webp"
+        },
+        {
+          "ref": "stat:IconCriticalDamage",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconCriticalDamage.webp",
+          "local_name": "IconCriticalDamage.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconCriticalDamage.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp",
+        "local_name": "relic_body.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp"
+      },
+      "note": null
+    },
+    {
+      "slot": "Feet",
+      "values": [
+        "Speed",
+        "ATK%"
+      ],
+      "operators": [
+        ">="
+      ],
+      "raw_text": "Feet Speed >= ATK%",
+      "icons": [
+        {
+          "ref": "stat:IconSpeed",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconSpeed.webp",
+          "local_name": "IconSpeed.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconSpeed.webp"
+        },
+        {
+          "ref": "stat:IconAttack",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconAttack.webp",
+          "local_name": "IconAttack.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconAttack.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp",
+        "local_name": "relic_feet.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp"
+      },
+      "note": null
+    },
+    {
+      "slot": "Planar Sphere",
+      "values": [
+        "Lightning DMG",
+        "ATK%"
+      ],
+      "operators": [
+        ">="
+      ],
+      "raw_text": "Planar Sphere Lightning DMG >= ATK%",
+      "icons": [
+        {
+          "ref": "stat:element:thunder",
+          "provider": "nanoka",
+          "relative_path": "element/thunder.webp",
+          "local_name": "thunder.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/element/thunder.webp"
+        },
+        {
+          "ref": "stat:IconAttack",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconAttack.webp",
+          "local_name": "IconAttack.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconAttack.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp",
+        "local_name": "relic_sphere.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp"
+      },
+      "note": null
+    },
+    {
+      "slot": "Link Rope",
+      "values": [
+        "ATK%"
+      ],
+      "operators": [],
+      "raw_text": "Link Rope ATK%",
+      "icons": [
+        {
+          "ref": "stat:IconAttack",
+          "provider": "nanoka",
+          "relative_path": "skillicons/IconAttack.webp",
+          "local_name": "IconAttack.webp",
+          "source_url": "https://static.nanoka.cc/assets/hsr/skillicons/IconAttack.webp"
+        }
+      ],
+      "slot_icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
+        "local_name": "relic_rope.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp"
+      },
+      "note": null
+    }
+  ],
+  "substats": [
+    "SPD",
+    "CRIT RATE",
+    "CRIT DMG",
+    "ATK%"
+  ],
+  "substats_raw": "SPD > CRIT RATE = CRIT DMG > ATK%",
+  "substat_priority": {
+    "steps": [
+      {
+        "label": "SPD",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+          "local_name": "stat_speed.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
+        }
+      },
+      {
+        "label": "CRIT RATE",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+          "local_name": "stat_critrate.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
+        }
+      },
+      {
+        "label": "CRIT DMG",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp",
+          "local_name": "stat_critdmg.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
+        }
+      },
+      {
+        "label": "ATK%",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+          "local_name": "stat_atk.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
+        }
+      }
+    ],
+    "operators": [
+      ">",
+      "=",
+      ">"
+    ],
+    "notes": [
+      "Serval now is built more like a generic DPS character that can also apply DoT, so focus on CRIT Rate, CRIT DMG and ATK%. SPD : breakpoint"
+    ]
+  },
+  "stat_targets": [
+    {
+      "stat": "HP",
+      "target": "2800 - 3000+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+        "local_name": "stat_hp.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
+      }
+    },
+    {
+      "stat": "DEF",
+      "target": "800+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+        "local_name": "stat_def.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
+      }
+    },
+    {
+      "stat": "ATK",
+      "target": "2200 - 2600+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+        "local_name": "stat_atk.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
+      }
+    },
+    {
+      "stat": "Crit Rate",
+      "target": "65% - 75%+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+        "local_name": "stat_critrate.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
+      }
+    },
+    {
+      "stat": "Crit DMG",
+      "target": "130% - 150%+",
+      "notes": [],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp",
+        "local_name": "stat_critdmg.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
+      }
+    },
+    {
+      "stat": "Speed",
+      "target": "134+ / 160+",
+      "notes": [
+        "(Eagle + Passkey The Herta team)"
+      ],
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+        "local_name": "stat_speed.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
+      }
+    }
+  ],
+  "stat_target_notes": [],
+  "trace_priority": {
+    "skills": "Skill > Talent > Ultimate > Basic",
+    "major_traces": null,
+    "raw_text": "Skill > Talent > Ultimate > Basic",
+    "skill_steps": [
+      {
+        "label": "Skill",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110302.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110302.webp",
+          "local_name": "110302.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110302.webp"
+        }
+      },
+      {
+        "label": "Talent",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110304.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110304.webp",
+          "local_name": "110304.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110304.webp"
+        }
+      },
+      {
+        "label": "Ultimate",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110303.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110303.webp",
+          "local_name": "110303.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110303.webp"
+        }
+      },
+      {
+        "label": "Basic",
+        "asset": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110301.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110301.webp",
+          "local_name": "110301.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110301.webp"
+        }
+      }
+    ],
+    "skill_operators": [
+      ">",
+      ">",
+      ">"
+    ]
+  },
+  "trace_bonuses": [
+    {
+      "stat": "Effect HIT Rate",
+      "value": "+18%",
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effecthit.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effecthit.webp",
+        "local_name": "stat_effecthit.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effecthit.webp"
+      }
+    },
+    {
+      "stat": "CRIT Rate",
+      "value": "+18.7%",
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+        "local_name": "stat_critrate.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
+      }
+    },
+    {
+      "stat": "Effect RES",
+      "value": "+10%",
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effectres.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effectres.webp",
+        "local_name": "stat_effectres.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effectres.webp"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "kind": "Basic ATK",
+      "name": "Roaring Thunderclap",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110301.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110301.webp",
+        "local_name": "110301.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110301.webp"
+      }
+    },
+    {
+      "kind": "Skill",
+      "name": "Lightning Flash",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110302.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110302.webp",
+        "local_name": "110302.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110302.webp"
+      }
+    },
+    {
+      "kind": "Ultimate",
+      "name": "Here Comes the Mechanical Fever",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110303.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110303.webp",
+        "local_name": "110303.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110303.webp"
+      }
+    },
+    {
+      "kind": "Talent",
+      "name": "Galvanic Chords",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110304.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110304.webp",
+        "local_name": "110304.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110304.webp"
+      }
+    },
+    {
+      "kind": "Technique",
+      "name": "Good Night, Belobog",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/skills/110307.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/skills/110307.webp",
+        "local_name": "110307.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/skills/110307.webp"
+      }
+    }
+  ],
+  "major_traces": [
+    {
+      "kind": "Major Trace",
+      "name": "Rock 'n' Roll",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1103101.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1103101.webp",
+        "local_name": "1103101.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1103101.webp"
+      }
+    },
+    {
+      "kind": "Major Trace",
+      "name": "String Vibration",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1103102.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1103102.webp",
+        "local_name": "1103102.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1103102.webp"
+      }
+    },
+    {
+      "kind": "Major Trace",
+      "name": "Mania",
+      "trace_level": null,
+      "description": null,
+      "icon": {
+        "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/traces/1103103.webp",
+        "provider": "prydwen",
+        "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/traces/1103103.webp",
+        "local_name": "1103103.webp",
+        "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/traces/1103103.webp"
+      }
+    }
+  ],
+  "investment": {
+    "order": [],
+    "notes": [
+      "Serval now is built more like a generic DPS character that can also apply DoT, so focus on CRIT Rate, CRIT DMG and ATK%.",
+      "SPD : breakpoint"
+    ]
+  },
+  "review_notes": [],
+  "editorial_teams": [],
+  "synergies": [
+    {
+      "characters": [
+        "The Herta"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+          "local_name": "the-herta_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Ice Erudition",
+      "snippet": null,
+      "members": [
+        {
+          "name": "The Herta",
+          "slug": "the-herta",
+          "official_id": 1401,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+            "local_name": "the-herta_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    },
+    {
+      "characters": [
+        "Bronya"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+          "local_name": "bronya_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Wind Harmony",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Bronya",
+          "slug": "bronya",
+          "official_id": 1101,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+            "local_name": "bronya_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    },
+    {
+      "characters": [
+        "Sparkle"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+          "local_name": "sparkle_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Quantum Harmony",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Sparkle",
+          "slug": "sparkle",
+          "official_id": 1306,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+            "local_name": "sparkle_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    },
+    {
+      "characters": [
+        "Sunday"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+          "local_name": "sunday_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Imaginary Harmony",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Sunday",
+          "slug": "sunday",
+          "official_id": 1313,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+            "local_name": "sunday_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    },
+    {
+      "characters": [
+        "Trailblazer • Harmony"
+      ],
+      "character_assets": [
+        {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-harmony_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-harmony_icon.webp",
+          "local_name": "trailblazer-harmony_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-harmony_icon.webp"
+        }
+      ],
+      "note": "",
+      "role": "Imaginary Harmony",
+      "snippet": null,
+      "members": [
+        {
+          "name": "Trailblazer • Harmony",
+          "slug": "trailblazer-harmony",
+          "official_id": 8005,
+          "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-harmony",
+          "icon": {
+            "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-harmony_icon.webp",
+            "provider": "prydwen",
+            "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-harmony_icon.webp",
+            "local_name": "trailblazer-harmony_icon.webp",
+            "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-harmony_icon.webp"
+          }
+        }
+      ],
+      "content": []
+    }
+  ],
+  "synergy_intro": null,
+  "teams": [
+    {
+      "mode": "moc",
+      "label": "Memory of Chaos",
+      "variants": [],
+      "source_file": null,
+      "source_path": "embedded.teams.moc",
+      "phase": null
+    },
+    {
+      "mode": "pf",
+      "label": "Pure Fiction",
+      "variants": [
+        {
+          "characters": [
+            "The Herta",
+            "Serval",
+            "Robin Summeretto",
+            "Tribbie"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "local_name": "serval_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            }
+          ],
+          "rank": 411,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "37520"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "serval",
+            "robin-summeretto",
+            "tribbie"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Serval",
+              "slug": "serval",
+              "official_id": 1103,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/serval",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "local_name": "serval_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "37520",
+                "value": 37520.0,
+                "unit": "score"
+              }
+            }
+          ]
+        }
+      ],
+      "source_file": null,
+      "source_path": "embedded.teams.pf",
+      "phase": null
+    },
+    {
+      "mode": "as",
+      "label": "Apocalyptic Shadow",
+      "variants": [
+        {
+          "characters": [
+            "The Herta",
+            "Serval",
+            "Tribbie",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "local_name": "serval_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 433,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3257"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "serval",
+            "tribbie",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Serval",
+              "slug": "serval",
+              "official_id": 1103,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/serval",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "local_name": "serval_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3257",
+                "value": 3257.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "The Herta",
+            "Serval",
+            "Tribbie",
+            "Dan Heng • Permansor Terrae"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "local_name": "serval_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "local_name": "dan-heng-permansor-terrae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+            }
+          ],
+          "rank": 433,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "2950"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "serval",
+            "tribbie",
+            "dan-heng-permansor-terrae"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Serval",
+              "slug": "serval",
+              "official_id": 1103,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/serval",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "local_name": "serval_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            },
+            {
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "2950",
+                "value": 2950.0,
+                "unit": "score"
+              }
+            }
+          ]
+        }
+      ],
+      "source_file": null,
+      "source_path": "embedded.teams.as",
+      "phase": null
+    },
+    {
+      "mode": "anomaly",
+      "label": "Anomaly Arbitration",
+      "variants": [
+        {
+          "characters": [
+            "The Herta",
+            "Serval",
+            "Robin Summeretto",
+            "Dan Heng • Permansor Terrae"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "local_name": "serval_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "local_name": "dan-heng-permansor-terrae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+            }
+          ],
+          "rank": 223,
+          "application_rate": "0.01%",
+          "performance": {
+            "Avg. score": "5",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "serval",
+            "robin-summeretto",
+            "dan-heng-permansor-terrae"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Serval",
+              "slug": "serval",
+              "official_id": 1103,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/serval",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "local_name": "serval_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            {
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "5",
+                "value": 5.0,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "The Herta",
+            "Serval",
+            "Robin Summeretto",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "local_name": "serval_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 403,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "1"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "serval",
+            "robin-summeretto",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Serval",
+              "slug": "serval",
+              "official_id": 1103,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/serval",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "local_name": "serval_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "1",
+                "value": 1.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "The Herta",
+            "Serval",
+            "Tribbie",
+            "Aventurine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+              "local_name": "serval_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+              "local_name": "aventurine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+            }
+          ],
+          "rank": 403,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "5"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "serval",
+            "tribbie",
+            "aventurine"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Serval",
+              "slug": "serval",
+              "official_id": 1103,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/serval",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp",
+                "local_name": "serval_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/serval_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            },
+            {
+              "name": "Aventurine",
+              "slug": "aventurine",
+              "official_id": 1304,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+                "local_name": "aventurine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "5",
+                "value": 5.0,
+                "unit": "score"
+              }
+            }
+          ]
+        }
+      ],
+      "source_file": null,
+      "source_path": "embedded.teams.aa",
+      "phase": null
+    }
+  ],
+  "team_comments": [],
+  "notes": [
+    "Relic Sets Serval Relic and Light Cone calculations are based on fighting against 3 targets.",
+    "Serval now is built more like a generic DPS character that can also apply DoT, so focus on CRIT Rate, CRIT DMG and ATK%. SPD : breakpoint"
+  ],
+  "warnings": [],
+  "sections": {
+    "has_build_section": true,
+    "has_light_cones": true,
+    "has_relics": true,
+    "has_main_stats": true,
+    "has_stat_targets": true,
+    "has_trace_priority": true,
+    "has_trace_bonuses": true,
+    "has_skills": true,
+    "has_teams": true,
+    "has_editorial_teams": false,
+    "has_synergies": true,
+    "has_source_updated": true,
+    "has_analytics": false
+  }
+}

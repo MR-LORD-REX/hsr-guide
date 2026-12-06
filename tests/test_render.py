@@ -279,3 +279,17 @@ def test_hero_moves_up_twenty_percent_inside_its_frame(build, assets):
     assert raised.crop((0, 0, width, height - offset)).tobytes() == original.crop((0, offset, width, height)).tobytes()
     assert raised.getpixel((width // 2, height - 1))[3] == 0
 
+
+def test_dense_relic_recommendations_reduce_to_the_available_rows(build, assets):
+    group = build.relic_sets[0]
+    dense = build.model_copy(update={"relic_sets": [group.model_copy(update={
+        "recommendations": group.recommendations * 12,
+    }), *build.relic_sets[1:]]})
+    token = surface._ASSET_STORE.set(assets)
+    try:
+        full = surface.s_relics(dense, 660, .58, surface.GOLD, 3)
+        compact = surface.s_relics(dense, 660, .58, surface.GOLD, 1)
+    finally:
+        surface._ASSET_STORE.reset(token)
+    assert compact.height < full.height
+

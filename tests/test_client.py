@@ -70,9 +70,21 @@ async def test_batch_publishes_successes_before_reporting_every_failure(tmp_path
     with pytest.raises(BuildRenderError) as caught:
         await guide.render_all_builds()
     assert caught.value.errors[0][0] == "Pending"
+    assert caught.value.rendered_paths == [tmp_path / "outputs/builds/acheron/guide/guide.png"]
     metadata = load_model(tmp_path / "outputs/builds/metadata.json", BuildMetadata)
     assert [character.slug for character in metadata.characters] == ["acheron"]
     assert metadata.characters[0].images["guide"].raw_git_url is None
+
+
+async def test_identifier_object_uses_official_id_for_ambiguous_forms(tmp_path, build, assets, monkeypatch):
+    from prydwen.games.star_rail.models.common import Identifier
+
+    source = Source()
+    source.character_build = AsyncMock(return_value=build)
+    guide = HSR_Guide(tmp_path, assets=assets)
+    monkeypatch.setattr(guide, "_source", lambda: source)
+    await guide.render_build_card(Identifier(name="March 7th", identifier="march-7th", official_id=1001))
+    source.character_build.assert_awaited_once_with(1001, detailed=False, force_new=False)
 
 
 async def test_cached_source_still_prepares_runtime_images(tmp_path, build, assets, monkeypatch):

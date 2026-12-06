@@ -10,8 +10,12 @@ Use Python 3.12 or newer:
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -e C:\VS-code\prydwen -e ".[dev]"
+.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
 ```
+
+The package depends on `prydwen-py` directly from GitHub. Workflow runs explicitly
+upgrade to its latest default-branch commit before installing the renderer; they
+do not look for `prydwen-py` on PyPI. Git must be available.
 
 ## Fetch and render
 
@@ -89,6 +93,7 @@ source groups, empty tiers, role columns, tags, movement markers, and eidolons.
 .\.venv\Scripts\python.exe -m tools.render_build acheron --cached-data
 .\.venv\Scripts\python.exe -m tools.render_build acheron --height 1080
 .\.venv\Scripts\python.exe -m tools.render_all_builds
+.\.venv\Scripts\python.exe -m tools.refresh
 .\.venv\Scripts\python.exe -m tools.render_tierlists --mode MOC
 .\.venv\Scripts\python.exe -m tools.render_tierlists --mode PF --cached-data
 .\.venv\Scripts\python.exe -m pytest -q
@@ -99,6 +104,47 @@ SDK's existing `.prywen_cache/star-rail/character_builds/` cache. Successful onl
 renders save modeled source snapshots under `data/`. `--cached-data` reuses those
 source records while fetching dynamic artwork at runtime. Source timestamps and SHA-256 revisions
 are retained in metadata; the image footer uses the source editorial update date.
+
+## Website and scheduled publishing
+
+The Star Rail archive includes character search, element/path/rarity filters,
+full-size guide previews and PNG downloads, mode-specific tier lists, and a
+Python-library quick start. Every character and tier list also has a crawlable
+standalone page. The site uses remote artwork URLs at runtime; only shared assets
+and completed card images are copied into the deployment artifact.
+
+Build and preview the complete website from the repository root:
+
+```powershell
+.\.venv\Scripts\python.exe -m tools.build_gallery --stage _site
+.\.venv\Scripts\python.exe -m http.server 8765 --directory _site
+```
+
+Open `http://localhost:8765`. Author the UI under `site/`; `docs/` is generated.
+Serve `_site/` for local previews and deployment because it includes the rendered
+cards. Set `SITE_URL` when publishing at a different origin or repository path.
+
+`.github/workflows/render-builds.yml` follows the Endfield publishing pipeline.
+It checks daily at **03:00 UTC** and refreshes after three UTC calendar days
+since the last successful run, including across month boundaries. Manual
+**Run workflow** always refreshes immediately. Each refresh installs the latest
+`prydwen-py` Git commit, tests the library, renders every available concise guide
+and the three tier lists, verifies images, regenerates the website, commits the
+generated snapshots/cards/pages, and deploys a self-contained Pages artifact.
+Only SDK source data is cached between workflow runs; downloaded artwork remains
+in process memory. The workflow requires Actions write access to repository contents.
+
+In GitHub repository **Settings → Pages**, choose **GitHub Actions** as the build
+source, then run **Refresh Star Rail archive** from the Actions tab for the initial
+deployment. The default site address is `https://mr-lord-rex.github.io/hsr-guide/`.
+The configured workflow publishes there; creating these files alone does not
+enable Pages or deploy a public site.
+
+`outputs/render-report.json` distinguishes unpublished guides from actual render
+failures. Successful cards are retained on partial failure, but a failed refresh
+does not advance the three-day checkpoint or deploy a partial update. The report
+is uploaded as a workflow artifact. The other three character-card types stay
+reserved until their designs are supplied.
 
 ## Structure and assets
 
