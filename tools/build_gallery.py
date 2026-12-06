@@ -8,10 +8,10 @@ import json
 import os
 import shutil
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 from hsr_guide.data import ReferenceData, atomic_bytes, load_model
-from hsr_guide.model import BuildMetadata, TierListMetadata
+from hsr_guide.model import BuildCardImage, BuildMetadata, TierListMetadata
 
 REPOSITORY = "https://github.com/MR-LORD-REX/hsr-guide"
 MODE_NAMES = {"MOC": "Memory of Chaos", "PF": "Pure Fiction", "AS": "Apocalyptic Shadow"}
@@ -29,13 +29,21 @@ def write_text(path: Path, text: str) -> None:
     atomic_bytes(path, text.encode("utf-8"))
 
 
+def raw_card_url(image: BuildCardImage) -> str:
+    if image.raw_git_url:
+        return image.raw_git_url
+    repository = REPOSITORY.removeprefix("https://github.com/")
+    return f"https://raw.githubusercontent.com/{repository}/main/{quote(image.path, safe='/')}"
+
+
 def page(title: str, description: str, content: str, canonical: str) -> str:
     escape = html.escape
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · HSR Guide</title><meta name="description" content="{escape(description, quote=True)}">
 <meta name="theme-color" content="#10121e"><link rel="canonical" href="{escape(canonical, quote=True)}">
-<link rel="icon" href="../../favicon.svg"><link rel="stylesheet" href="../../styles.css"></head>
+<link rel="icon" href="../../favicon.svg"><link rel="stylesheet" href="../../styles.css">
+<script src="../../downloads.js" defer></script></head>
 <body class="detail-page"><a class="back-link" href="../../index.html">← Return to the archive</a>
 <main class="detail-content"><p class="eyebrow">ASTRAL ARCHIVE / HSR GUIDE</p><h1>{escape(title)}</h1>
 <p class="lede">{escape(description)}</p>{content}</main>
@@ -56,7 +64,6 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
     metadata = load_model(root / "outputs/builds/metadata.json", BuildMetadata)
     reference = ReferenceData(root)
     characters = []
-    public_cards: list[tuple[Path, str]] = []
     urls = [site_url()]
     for record in sorted(metadata.characters, key=lambda item: item.name.casefold()):
         if "guide" not in record.images:
@@ -67,8 +74,7 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
         source = root / image.path
         if not source.is_file():
             raise FileNotFoundError(source)
-        destination = f"cards/builds/{record.slug}/guide.png"
-        public_cards.append((source, destination))
+        destination = raw_card_url(image)
         portrait = character.icon or character.round_icon or character.drawcard
         entry = {
             "name": record.name, "slug": record.slug, "rarity": character.rarity,
@@ -82,9 +88,9 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
         }
         characters.append(entry)
         description = f"{character.rarity or '★'}-star {character.element or ''} / {character.path or ''}. Light cones, relics, stat goals and teams in one concise guide."
-        content = f'''<div class="detail-actions"><a class="button primary" href="../../{destination}" download="{record.slug}-guide.png">Download guide ↓</a>
+        content = f'''<div class="detail-actions"><a class="button primary" href="{html.escape(destination, quote=True)}" download="{record.slug}-guide.png">Download guide ↓</a>
 <a class="button" href="{html.escape(str(character.source_url), quote=True)}" target="_blank" rel="noopener">Read Prydwen ↗</a></div>
-<a href="../../{destination}"><img class="full-card" src="../../{destination}" alt="{html.escape(record.name, quote=True)} concise build guide" width="{image.width}" height="{image.height}"></a>
+<a href="{html.escape(destination, quote=True)}"><img class="full-card" src="{html.escape(destination, quote=True)}" alt="{html.escape(record.name, quote=True)} concise build guide" width="{image.width}" height="{image.height}"></a>
 <p class="fine-print">Rendered {image.rendered_at.strftime('%d %b %Y')} · Guide card 01 / 04. Materials, analytics and detailed cards are in development.</p>'''
         canonical = site_url() + entry["page"]
         write_text(docs / entry["page"] / "index.html", page(record.name, description, content, canonical))
@@ -95,8 +101,9 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
         if not path.exists():
             continue
         tier = load_model(path, TierListMetadata)
-        destination = f"cards/tierlist/{mode.lower()}/tierlist.png"
-        public_cards.append((root / tier.image.path, destination))
+        if not (root / tier.image.path).is_file():
+            raise FileNotFoundError(root / tier.image.path)
+        destination = raw_card_url(tier.image)
         entry = {
             "mode": mode, "name": label, "image": destination,
             "page": f"tier-lists/{mode.lower()}/", "source": tier.source_url,
@@ -105,9 +112,9 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
             "placements": len(tier.placements),
         }
         tiers.append(entry)
-        content = f'''<div class="detail-actions"><a class="button primary" href="../../{destination}" download="{mode.lower()}-tierlist.png">Download tier list ↓</a>
+        content = f'''<div class="detail-actions"><a class="button primary" href="{html.escape(destination, quote=True)}" download="{mode.lower()}-tierlist.png">Download tier list ↓</a>
 <a class="button" href="{html.escape(tier.source_url, quote=True)}" target="_blank" rel="noopener">Methodology on Prydwen ↗</a></div>
-<img class="full-card" src="../../{destination}" alt="{label} tier list" width="{tier.image.width}" height="{tier.image.height}">'''
+<img class="full-card" src="{html.escape(destination, quote=True)}" alt="{label} tier list" width="{tier.image.width}" height="{tier.image.height}">'''
         canonical = site_url() + entry["page"]
         write_text(docs / entry["page"] / "index.html", page(label, "Role-based Star Rail character rankings from Prydwen.", content, canonical))
         urls.append(canonical)
@@ -124,17 +131,13 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
     write_text(docs / ".nojekyll", "")
     if stage is not None:
         shutil.copytree(docs, stage, dirs_exist_ok=True)
-        for source, destination in public_cards:
-            target = stage / destination
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(source, target)
     return catalog
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path.cwd())
-    parser.add_argument("--stage", type=Path, help="Assemble a self-contained Pages artifact, including rendered cards")
+    parser.add_argument("--stage", type=Path, help="Assemble Pages files; card images use raw GitHub URLs")
     args = parser.parse_args()
     catalog = build_gallery(args.root, args.stage)
     print(f"Published {len(catalog['characters'])} guides and {len(catalog['tier_lists'])} tier lists")

@@ -110,8 +110,10 @@ are retained in metadata; the image footer uses the source editorial update date
 The Star Rail archive includes character search, element/path/rarity filters,
 full-size guide previews and PNG downloads, mode-specific tier lists, and a
 Python-library quick start. Every character and tier list also has a crawlable
-standalone page. The site uses remote artwork URLs at runtime; only shared assets
-and completed card images are copied into the deployment artifact.
+standalone page. Artwork loads from source URLs at runtime. Generated card previews
+and downloads use the metadata's raw GitHub URLs, with the main-branch repository
+path as a fallback. Card PNGs stay under `outputs/` and are not duplicated into
+the website artifact.
 
 Build and preview the complete website from the repository root:
 
@@ -121,8 +123,11 @@ Build and preview the complete website from the repository root:
 ```
 
 Open `http://localhost:8765`. Author the UI under `site/`; `docs/` is generated.
-Serve `_site/` for local previews and deployment because it includes the rendered
-cards. Set `SITE_URL` when publishing at a different origin or repository path.
+Serve `docs/` or its staged copy `_site/` for local previews and deployment. Card
+images load directly from the GitHub repository, so commit and push newly rendered
+cards before expecting them to appear online. Downloads fetch the remote PNG into
+memory to preserve the save-file behavior across origins. Set `SITE_URL` when
+publishing at a different origin or repository path.
 
 `.github/workflows/render-builds.yml` follows the Endfield publishing pipeline.
 It checks daily at **03:00 UTC** and refreshes after three UTC calendar days
@@ -130,7 +135,7 @@ since the last successful run, including across month boundaries. Manual
 **Run workflow** always refreshes immediately. Each refresh installs the latest
 `prydwen-py` Git commit, tests the library, renders every available concise guide
 and the three tier lists, verifies images, regenerates the website, commits the
-generated snapshots/cards/pages, and deploys a self-contained Pages artifact.
+generated snapshots/cards/pages, and deploys the Pages artifact with raw card links.
 Only SDK source data is cached between workflow runs; downloaded artwork remains
 in process memory. The workflow requires Actions write access to repository contents.
 

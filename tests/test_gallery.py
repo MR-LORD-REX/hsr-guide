@@ -6,24 +6,38 @@ from pathlib import Path
 
 import pytest
 
-from hsr_guide import HSR_Guide
-from hsr_guide.data import atomic_bytes
-from tools.build_gallery import build_gallery, site_url
+from hsr_guide import BuildCardImage, HSR_Guide
+from hsr_guide.data import atomic_bytes, save_model
+from tools.build_gallery import build_gallery, raw_card_url, site_url
 from tools.refresh import is_due
 
 
-async def test_site_contains_indexable_pages_and_self_contained_cards(tmp_path, build, tiers, assets, monkeypatch):
+async def test_site_uses_raw_urls_for_guides_tiers_and_downloads(tmp_path, build, tiers, assets, monkeypatch):
     monkeypatch.delenv("SITE_URL", raising=False)
     project = Path(__file__).resolve().parents[1]
     shutil.copytree(project / "site", tmp_path / "site")
     shutil.copytree(project / "src/hsr_guide/assets", tmp_path / "src/hsr_guide/assets")
-    guide = HSR_Guide(tmp_path, assets=assets)
+    guide = HSR_Guide(tmp_path, assets=assets, repository="owner/repository")
     card = await guide.render_build_card(build)
+    save_model(tmp_path / "data/tierlists/moc.json", tiers)
+    await guide.tierlist("MOC", cached_data=True)
     stage = tmp_path / "_site"
     catalog = build_gallery(tmp_path, stage)
     character = catalog["characters"][0]
     assert character["name"] == build.character.name
-    assert (stage / character["image"]).read_bytes() == card.read_bytes()
+    assert card.is_file()
+    assert character["image"] == "https://raw.githubusercontent.com/owner/repository/main/outputs/builds/acheron/guide/guide.png"
+    assert not (stage / "cards").exists()
+    character_page = (stage / character["page"] / "index.html").read_text(encoding="utf-8")
+    assert f'src="{character["image"]}"' in character_page
+    assert f'href="{character["image"]}" download=' in character_page
+    assert 'src="../../downloads.js"' in character_page
+    tier = catalog["tier_lists"][0]
+    assert tier["image"] == "https://raw.githubusercontent.com/owner/repository/main/outputs/tierlist/moc/tierlist.png"
+    tier_page = (stage / tier["page"] / "index.html").read_text(encoding="utf-8")
+    assert f'src="{tier["image"]}"' in tier_page
+    assert f'href="{tier["image"]}" download=' in tier_page
+    assert (stage / "downloads.js").is_file()
     assert character["splash"] == str(build.character.drawcard.source_url)
     assert (stage / character["page"] / "index.html").is_file()
     assert "<!-- CHARACTER_LINKS -->" not in (stage / "index.html").read_text(encoding="utf-8")
@@ -31,6 +45,14 @@ async def test_site_contains_indexable_pages_and_self_contained_cards(tmp_path, 
     assert not list((stage / "assets").rglob("*acheron*"))
     with pytest.raises(ValueError, match="separate"):
         build_gallery(tmp_path, tmp_path)
+
+
+def test_raw_card_url_falls_back_to_repository_path_with_url_encoding():
+    image = BuildCardImage(
+        path="outputs/builds/name with spaces/guide/guide.png", sha256="a" * 64,
+        source_sha256="b" * 64, rendered_at=datetime(2026, 12, 6, tzinfo=UTC), width=1920, height=1200,
+    )
+    assert raw_card_url(image) == "https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/outputs/builds/name%20with%20spaces/guide/guide.png"
 
 
 def test_three_day_checkpoint_works_across_month_boundaries(tmp_path):
