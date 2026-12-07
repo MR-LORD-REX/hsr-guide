@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import quote, urlparse
 
 from hsr_guide.data import ReferenceData, atomic_bytes, load_model
-from hsr_guide.model import BuildCardImage, BuildMetadata, TierListMetadata
+from hsr_guide.model import BuildCardImage, BuildMetadata, TierListImage, TierListMetadata
 
 REPOSITORY = "https://github.com/MR-LORD-REX/hsr-guide"
 MODE_NAMES = {"MOC": "Memory of Chaos", "PF": "Pure Fiction", "AS": "Apocalyptic Shadow"}
@@ -29,7 +29,7 @@ def write_text(path: Path, text: str) -> None:
     atomic_bytes(path, text.encode("utf-8"))
 
 
-def raw_card_url(image: BuildCardImage) -> str:
+def raw_card_url(image: BuildCardImage | TierListImage) -> str:
     if image.raw_git_url:
         return image.raw_git_url
     repository = REPOSITORY.removeprefix("https://github.com/")

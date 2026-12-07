@@ -37,6 +37,9 @@ from .model import (
     BuildCharacter,
     BuildMetadata,
     CardKind,
+    TierListEntry,
+    TierListImage,
+    TierListIndex,
     TierListMetadata,
     TierListPlacement,
 )
@@ -285,13 +288,18 @@ class HSR_Guide:
         self._save_image(image, path)
         return path
 
-    def _image_link(self, path: Path, source_sha256: str) -> BuildCardImage:
+    def _file_urls(self, path: Path) -> tuple[str | None, str | None]:
         relative = path.relative_to(self.root).as_posix()
         raw_url = blob_url = None
         if self.repository:
             location = quote(f"{self.branch}/{relative}", safe="/")
             raw_url = f"https://raw.githubusercontent.com/{self.repository}/{location}"
             blob_url = f"https://github.com/{self.repository}/blob/{location}"
+        return raw_url, blob_url
+
+    def _image_link(self, path: Path, source_sha256: str) -> BuildCardImage:
+        relative = path.relative_to(self.root).as_posix()
+        raw_url, blob_url = self._file_urls(path)
         with Image.open(path) as image:
             width, height = image.size
         return BuildCardImage(
@@ -335,7 +343,33 @@ class HSR_Guide:
             source_fetched_at=data.source.fetched_at, source_updated=data.updated,
             source_sha256=data.source.content_sha256, roles=[role.key for role in data.roles],
             tiers=[tier.name for tier in data.tiers], placements=placements,
-            image=self._image_link(path, data.source.content_sha256),
+            image=TierListImage.model_validate(self._image_link(path, data.source.content_sha256).model_dump()),
         )
-        save_model(path.with_name("metadata.json"), metadata)
+        with self._metadata_lock:
+            save_model(path.with_name("metadata.json"), metadata)
+            self.publish_tierlist_index()
+
+    def publish_tierlist_index(self) -> Path:
+        """Rebuild tier-list discovery metadata from the available published cards."""
+        directory = self.root / "outputs" / "tierlist"
+        with self._metadata_lock:
+            entries = []
+            for mode, name in (("MOC", "Memory of Chaos"), ("PF", "Pure Fiction"), ("AS", "Apocalyptic Shadow")):
+                path = directory / mode.lower() / "metadata.json"
+                if not path.is_file():
+                    continue
+                metadata = load_model(path, TierListMetadata)
+                image_path = path.with_name("tierlist.png")
+                if metadata.mode != mode or metadata.image.path != image_path.relative_to(self.root).as_posix():
+                    raise ValueError(f"Tier-list metadata does not match its mode directory: {path}")
+                if not image_path.is_file():
+                    continue
+                raw_url, blob_url = self._file_urls(path)
+                entries.append(TierListEntry(
+                    mode=metadata.mode, name=name, metadata_path=path.relative_to(self.root).as_posix(),
+                    metadata_raw_git_url=raw_url, metadata_blob_url=blob_url, image=metadata.image,
+                ))
+            index = directory / "metadata.json"
+            save_model(index, TierListIndex(updated_at=datetime.now(UTC), tierlists=entries))
+            return index
 

@@ -12,6 +12,7 @@ from hsr_guide import (
     BuildMetadata,
     BuildRenderError,
     HSR_Guide,
+    TierListIndex,
     TierListMetadata,
 )
 from hsr_guide.data import load_model, save_model
@@ -209,6 +210,9 @@ async def test_tier_metadata_preserves_role_duplicates_and_markers(tmp_path, tie
     assert {placement.role for placement in metadata.placements} == {"dps", "support"}
     assert all(placement.eidolon == "E2" for placement in metadata.placements)
     assert metadata.placements[0].marks == ["new", "up", "watchlist"]
+    index = load_model(tmp_path / "outputs/tierlist/metadata.json", TierListIndex)
+    assert [entry.mode for entry in index.tierlists] == [mode]
+    assert index.tierlists[0].image == metadata.image
 
 
 def test_invalid_configuration_is_rejected(tmp_path):

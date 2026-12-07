@@ -9,6 +9,9 @@ from .model import (
     BuildMetadata,
     CardKind,
     GameMode,
+    TierListEntry,
+    TierListImage,
+    TierListIndex,
     TierListMetadata,
     TierListPlacement,
 )
@@ -19,7 +22,7 @@ __version__ = "0.1.0"
 __all__ = [
     "CARD_KINDS", "AnalyticsCardRenderer", "AssetStore", "BuildCardImage", "BuildCardRenderer", "BuildCharacter",
     "BuildDataUnavailable", "BuildMetadata", "BuildRenderError", "CardKind", "GameMode",
-    "HSR_Guide", "ImageCache", "ReferenceData", "TeamsCardRenderer", "TierListCardRenderer", "TierListMetadata",
-    "TierListPlacement", "__version__",
+    "HSR_Guide", "ImageCache", "ReferenceData", "TeamsCardRenderer", "TierListCardRenderer", "TierListEntry",
+    "TierListImage", "TierListIndex", "TierListMetadata", "TierListPlacement", "__version__",
 ]
 

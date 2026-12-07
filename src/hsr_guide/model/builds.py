@@ -1,4 +1,4 @@
-"""Standalone metadata contracts for the three character card kinds."""
+"""Copyable Pydantic contracts for the build index and per-character metadata."""
 
 from datetime import datetime
 from typing import Literal
@@ -23,6 +23,8 @@ class BuildCardImage(BaseModel):
 
 
 class BuildCharacter(BaseModel):
+    """A build-index entry, also published as outputs/builds/<slug>/metadata.json."""
+
     model_config = ConfigDict(extra="forbid")
 
     identifier: str
@@ -33,6 +35,8 @@ class BuildCharacter(BaseModel):
 
 
 class BuildMetadata(BaseModel):
+    """The discovery document at outputs/builds/metadata.json."""
+
     model_config = ConfigDict(extra="forbid")
 
     model_version: str = "1.0.0"

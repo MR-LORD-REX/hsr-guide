@@ -1,13 +1,45 @@
-"""Standalone consumer metadata preserving role-specific tier placements."""
+"""Copyable Pydantic contracts for the tier-list index and per-mode metadata."""
 
 from datetime import datetime
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
-from .builds import BuildCardImage
-
 GameMode = Literal["MOC", "PF", "AS"]
+
+
+class TierListImage(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    path: str
+    raw_git_url: str | None = None
+    blob_url: str | None = None
+    sha256: str
+    source_sha256: str
+    rendered_at: datetime
+    width: int = Field(gt=0)
+    height: int = Field(gt=0)
+
+
+class TierListEntry(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    mode: GameMode
+    name: str
+    metadata_path: str
+    metadata_raw_git_url: str | None = None
+    metadata_blob_url: str | None = None
+    image: TierListImage
+
+
+class TierListIndex(BaseModel):
+    """The discovery document at outputs/tierlist/metadata.json."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    model_version: str = "1.0.0"
+    updated_at: datetime
+    tierlists: list[TierListEntry] = Field(default_factory=list)
 
 
 class TierListPlacement(BaseModel):
@@ -25,6 +57,8 @@ class TierListPlacement(BaseModel):
 
 
 class TierListMetadata(BaseModel):
+    """One mode's image, source revision, and role-specific placements."""
+
     model_config = ConfigDict(extra="forbid")
 
     model_version: str = "1.0.0"
@@ -37,5 +71,5 @@ class TierListMetadata(BaseModel):
     roles: list[str]
     tiers: list[str]
     placements: list[TierListPlacement] = Field(default_factory=list)
-    image: BuildCardImage
+    image: TierListImage
 
