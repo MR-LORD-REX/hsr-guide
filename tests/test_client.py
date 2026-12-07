@@ -147,7 +147,12 @@ async def test_removed_cards_are_rejected(tmp_path, card):
     assert list(tmp_path.iterdir()) == []
 
 
-async def test_batch_publishes_successes_before_reporting_every_failure(tmp_path, build, assets, monkeypatch):
+@pytest.mark.parametrize("repository", [None, "owner/repository"])
+async def test_batch_publishes_successes_before_reporting_every_failure(tmp_path, build, assets, monkeypatch, repository):
+    if repository is None:
+        monkeypatch.delenv("GITHUB_REPOSITORY", raising=False)
+    else:
+        monkeypatch.setenv("GITHUB_REPOSITORY", repository)
     source = Source()
     source.list_characters = AsyncMock(return_value=[
         SimpleNamespace(name="Acheron", identifier="acheron"), SimpleNamespace(name="Pending", identifier="pending"),
@@ -168,7 +173,11 @@ async def test_batch_publishes_successes_before_reporting_every_failure(tmp_path
     assert caught.value.rendered_paths == [tmp_path / "outputs/builds/acheron/guide/guide.png"]
     metadata = load_model(tmp_path / "outputs/builds/metadata.json", BuildMetadata)
     assert [character.slug for character in metadata.characters] == ["acheron"]
-    assert metadata.characters[0].images["guide"].raw_git_url is None
+    expected_url = (
+        f"https://raw.githubusercontent.com/{repository}/main/outputs/builds/acheron/guide/guide.png"
+        if repository else None
+    )
+    assert metadata.characters[0].images["guide"].raw_git_url == expected_url
 
 
 async def test_identifier_object_uses_official_id_for_ambiguous_forms(tmp_path, build, assets, monkeypatch):
