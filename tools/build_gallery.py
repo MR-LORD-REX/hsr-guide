@@ -99,14 +99,16 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
         content = f'''<div class="detail-actions"><a class="button primary" href="{html.escape(destination, quote=True)}" download="{record.slug}-guide.png">Download guide ↓</a>
 <a class="button" href="{html.escape(str(character.source_url), quote=True)}" target="_blank" rel="noopener">Read Prydwen ↗</a></div>
 <a href="{html.escape(destination, quote=True)}"><img class="full-card" src="{html.escape(destination, quote=True)}" alt="{html.escape(record.name, quote=True)} concise build guide" width="{image.width}" height="{image.height}"></a>
-<p class="fine-print">Rendered {image.rendered_at.strftime('%d %b %Y')} · Guide card 01 / 03. Analytics is in development.</p>'''
+<p class="fine-print">Rendered {image.rendered_at.strftime('%d %b %Y')} · Guide card 01 / 03.</p>'''
         canonical = site_url() + entry["page"]
-        if "teams" in record.images:
-            team = record.images["teams"]
-            team_url = html.escape(raw_card_url(team), quote=True)
-            content += f'''<section id="teams-card"><h2>Teams</h2>
-<div class="detail-actions"><a class="button primary" href="{team_url}" download="{record.slug}-teams.png">Download teams</a></div>
-<a href="{team_url}"><img class="full-card" src="{team_url}" alt="{html.escape(record.name, quote=True)} endgame teams" loading="lazy" width="{team.width}" height="{team.height}"></a></section>'''
+        for kind, label, card_description in (("analytics", "Analytics", "usage analytics"), ("teams", "Teams", "endgame teams")):
+            if kind not in record.images:
+                continue
+            card = record.images[kind]
+            card_url = html.escape(raw_card_url(card), quote=True)
+            content += f'''<section id="{kind}-card"><h2>{label}</h2>
+<div class="detail-actions"><a class="button primary" href="{card_url}" download="{record.slug}-{kind}.png">Download {kind}</a></div>
+<a href="{card_url}"><img class="full-card" src="{card_url}" alt="{html.escape(record.name, quote=True)} {card_description}" loading="lazy" width="{card.width}" height="{card.height}"></a></section>'''
         write_text(docs / entry["page"] / "index.html", page(record.name, description, content, canonical))
         urls.append(canonical)
     tiers = []
@@ -154,7 +156,10 @@ def main() -> None:
     parser.add_argument("--stage", type=Path, help="Assemble Pages files; card images use raw GitHub URLs")
     args = parser.parse_args()
     catalog = build_gallery(args.root, args.stage)
-    print(f"Published {len(catalog['characters'])} guides and {len(catalog['tier_lists'])} tier lists")
+    counts = {kind: sum(kind in character["cards"] for character in catalog["characters"])
+              for kind in ("guide", "analytics", "teams")}
+    print(f"Published {counts['guide']} guides, {counts['analytics']} analytics, {counts['teams']} teams "
+          f"and {len(catalog['tier_lists'])} tier lists")
 
 
 if __name__ == "__main__":

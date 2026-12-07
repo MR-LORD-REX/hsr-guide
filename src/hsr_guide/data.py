@@ -20,11 +20,12 @@ import aiohttp
 from PIL import Image
 from prydwen.games.star_rail.models.builds import CharacterBuild, TeamMode, TeamVariant
 from prydwen.games.star_rail.models.common import AssetRef
-from prydwen.games.star_rail.models.sections import MaterialRequirement
+from prydwen.games.star_rail.models.sections import EquipmentUsage, MaterialRequirement
 from prydwen.games.star_rail.models.tiers import ModeTierList, TierLists
 from pydantic import BaseModel
 
 PACKAGE_ASSETS = Path(__file__).resolve().parent / "assets"
+ANALYTICS_LIMITS = {"light_cones": 6, "relic_sets": 5, "planar_sets": 5}
 MAX_IMAGE_BYTES = 16_000_000
 IMAGE_HOSTS = {"cdn.prydwen.gg", "static.nanoka.cc"}
 LOGGER = logging.getLogger(__name__)
@@ -164,8 +165,22 @@ def ranked_teams(mode: TeamMode, limit: int = 8) -> list[TeamVariant]:
     )[:limit]
 
 
+def analytics_icon(entry: EquipmentUsage) -> AssetRef | None:
+    return next((part.item.icon for part in entry.items if part.item is not None and part.item.icon is not None), None)
+
+
 def render_assets(data: CharacterBuild | ModeTierList, *, card: str = "guide") -> list[AssetRef]:
-    if isinstance(data, CharacterBuild) and card == "teams":
+    if isinstance(data, CharacterBuild) and card == "analytics":
+        analytics = data.analytics
+        values = (data.character.drawcard, data.character.icon)
+        if analytics.available:
+            values += (
+                [analytics_icon(entry) for key, limit in ANALYTICS_LIMITS.items()
+                 for entry in getattr(analytics, key)[:limit]],
+                [(slot.icon, [stat.icon for stat in slot.stats[:3]]) for slot in analytics.main_stats if slot.stats],
+                [entry.icon for entry in analytics.eidolons],
+            )
+    elif isinstance(data, CharacterBuild) and card == "teams":
         modes = team_modes(data)
         keys = {canonical_team_mode(mode.mode) for mode in modes}
         values = (
@@ -296,6 +311,7 @@ class AssetStore:
         self.static_root = Path(static_root) if static_root else PACKAGE_ASSETS
         self.cache = cache if cache is not None else SHARED_IMAGES
         self.missing: set[str] = set()
+        self._unavailable_urls: set[str] = set()
 
     @staticmethod
     def key(asset: AssetRef) -> str:
@@ -371,6 +387,8 @@ class AssetStore:
                 continue
             if not refresh and self.cache.get(self.key(asset)) is not None:
                 continue
+            if not refresh and str(asset.source_url) in self._unavailable_urls:
+                continue
             if asset.source_url:
                 needed.append(asset)
             else:
@@ -399,6 +417,8 @@ class AssetStore:
                     async with semaphore, session.get(
                         url, allow_redirects=False, timeout=aiohttp.ClientTimeout(total=60),
                     ) as response:
+                        if response.status in {404, 410}:
+                            self._unavailable_urls.add(url)
                         response.raise_for_status()
                         if response.status != 200:
                             raise ValueError(f"Unexpected image status: {response.status}")
@@ -418,6 +438,7 @@ class AssetStore:
                 self.missing.add(asset.ref)
             else:
                 self.missing.discard(asset.ref)
+                self._unavailable_urls.discard(url)
 
         await asyncio.gather(*(download(asset) for asset in assets))
 

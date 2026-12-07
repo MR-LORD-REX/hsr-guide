@@ -15,7 +15,18 @@ from prydwen.games.star_rail.models.builds import (
     TeamVariant,
 )
 from prydwen.games.star_rail.models.common import AssetRef, CharacterIdentity, CharacterStats
-from prydwen.games.star_rail.models.sections import MaterialGroup, MaterialRequirement
+from prydwen.games.star_rail.models.sections import (
+    CharacterAnalytics,
+    EidolonUsage,
+    EquipmentUsage,
+    EquipmentUsagePart,
+    GuideEntity,
+    MaterialGroup,
+    MaterialRequirement,
+    ObservedValue,
+    SlotUsage,
+    StatUsage,
+)
 from prydwen.games.star_rail.models.tiers import (
     ModeTierList,
     RoleHeader,
@@ -97,6 +108,29 @@ def analytics_build(build: CharacterBuild) -> CharacterBuild:
             ),
         ]))
     return build.model_copy(update={"teams": modes})
+
+
+@pytest.fixture
+def usage_build(build: CharacterBuild) -> CharacterBuild:
+    def equipment(key, count):
+        return [EquipmentUsage(items=[EquipmentUsagePart(
+            item=GuideEntity(name=f"{key} option {index}", icon=asset(f"usage/{key}-{index}.webp")), pieces=4,
+        )], usage=ObservedValue(display=f"{90 - index * 10}%", value=90 - index * 10, unit="percent"))
+                for index in range(count)]
+
+    analytics = CharacterAnalytics(
+        available=True, sample_size=12345,
+        light_cones=equipment("cone", 8), relic_sets=equipment("relic", 6), planar_sets=equipment("planar", 6),
+        main_stats=[SlotUsage(slot=slot, icon=asset(f"usage/slot-{index}.webp"), stats=[
+            StatUsage(stat=name, icon=asset(f"usage/stat-{stat_index}.webp"),
+                      usage=ObservedValue(display=f"{90 - stat_index * 40}%", value=90 - stat_index * 40))
+            for stat_index, name in enumerate(("CRIT DMG", "CRIT Rate", "ATK%"))
+        ]) for index, slot in enumerate(("Body", "Feet", "Planar Sphere", "Link Rope"))],
+        eidolons=[EidolonUsage(level=level, icon=asset(f"usage/eidolon-{level}.webp"),
+                              usage=ObservedValue(display=f"{70 - level * 10}%", value=70 - level * 10))
+                  for level in range(7)],
+    )
+    return build.model_copy(update={"analytics": analytics})
 
 
 @pytest.fixture

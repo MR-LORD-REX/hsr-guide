@@ -6,6 +6,7 @@ from PIL import Image
 from prydwen.games.star_rail.models.builds import CharacterBuild
 from prydwen.games.star_rail.models.tiers import ModeTierList
 
+from .analytics_surface import render_analytics
 from .data import AssetStore
 from .surface import render_guide
 from .teams_surface import render_teams
@@ -20,6 +21,16 @@ class BuildCardRenderer:
 
     def render(self, build: CharacterBuild, *, height: int = 1200) -> Image.Image:
         return render_guide(build, H=height, assets=self.assets).convert("RGB")
+
+
+class AnalyticsCardRenderer:
+    """Render observed equipment, main-stat, and Eidolon usage from source models."""
+
+    def __init__(self, assets: AssetStore) -> None:
+        self.assets = assets
+
+    def render(self, build: CharacterBuild, *, height: int = 1080) -> Image.Image:
+        return render_analytics(build, height=height, assets=self.assets).convert("RGB")
 
 
 class TeamsCardRenderer:

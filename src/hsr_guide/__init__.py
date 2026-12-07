@@ -12,12 +12,12 @@ from .model import (
     TierListMetadata,
     TierListPlacement,
 )
-from .render import BuildCardRenderer, TeamsCardRenderer, TierListCardRenderer
+from .render import AnalyticsCardRenderer, BuildCardRenderer, TeamsCardRenderer, TierListCardRenderer
 
 __version__ = "0.1.0"
 
 __all__ = [
-    "CARD_KINDS", "AssetStore", "BuildCardImage", "BuildCardRenderer", "BuildCharacter",
+    "CARD_KINDS", "AnalyticsCardRenderer", "AssetStore", "BuildCardImage", "BuildCardRenderer", "BuildCharacter",
     "BuildDataUnavailable", "BuildMetadata", "BuildRenderError", "CardKind", "GameMode",
     "HSR_Guide", "ImageCache", "ReferenceData", "TeamsCardRenderer", "TierListCardRenderer", "TierListMetadata",
     "TierListPlacement", "__version__",

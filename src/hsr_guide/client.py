@@ -40,7 +40,7 @@ from .model import (
     TierListMetadata,
     TierListPlacement,
 )
-from .render import BuildCardRenderer, TeamsCardRenderer, TierListCardRenderer
+from .render import AnalyticsCardRenderer, BuildCardRenderer, TeamsCardRenderer, TierListCardRenderer
 
 _METADATA_LOCKS: dict[Path, Any] = {}
 _LOCKS_GUARD = threading.Lock()
@@ -119,8 +119,6 @@ class HSR_Guide:
     def _validate_card(card: str, height: int) -> None:
         if card not in CARD_KINDS:
             raise ValueError(f"card must be one of {', '.join(CARD_KINDS)}")
-        if card == "analytics":
-            raise NotImplementedError("The analytics card is reserved; guide and teams cards are implemented")
         if isinstance(height, bool) or not isinstance(height, int) or height < 1080:
             raise ValueError("height must be an integer of at least 1080 pixels")
 
@@ -154,6 +152,15 @@ class HSR_Guide:
         await asyncio.to_thread(save_model, self.root / "data" / "builds" / f"{build.character.slug}.json", build)
         return path
 
+    async def analytics(
+        self, character: str | int | Identifier | CharacterBuild, *, height: int = 1080,
+        refresh: bool = False, cached_data: bool = False,
+    ) -> Path:
+        """Render the supplied analytics UI from combined observed usage data."""
+        return await self.render_build_card(
+            character, card="analytics", height=height, refresh=refresh, cached_data=cached_data,
+        )
+
     async def teams(
         self, character: str | int | Identifier | CharacterBuild, *, height: int = 1080,
         refresh: bool = False, cached_data: bool = False,
@@ -164,14 +171,15 @@ class HSR_Guide:
         )
 
     async def render_all_builds(
-        self, *, height: int = 1200, teams_height: int = 1080, refresh: bool = False,
-        cards: tuple[CardKind, ...] = ("guide", "teams"),
+        self, *, height: int = 1200, teams_height: int = 1080, analytics_height: int = 1080,
+        refresh: bool = False, cards: tuple[CardKind, ...] = CARD_KINDS,
     ) -> list[Path]:
         cards = tuple(dict.fromkeys(cards))
         if not cards:
             raise ValueError("cards must contain at least one implemented card kind")
+        heights = {"guide": height, "analytics": analytics_height, "teams": teams_height}
         for card in cards:
-            self._validate_card(card, height if card == "guide" else teams_height)
+            self._validate_card(card, heights.get(card, height))
         errors: list[tuple[str, str]] = []
         completed = 0
         async with self._source() as source, aiohttp.ClientSession(
@@ -192,7 +200,7 @@ class HSR_Guide:
                                 _validate_build_data(build, card)
                                 await self._cache_build_assets(session, [build], refresh=refresh, card=card)
                                 path = await asyncio.to_thread(
-                                    self._render_image, build, height if card == "guide" else teams_height, card,
+                                    self._render_image, build, heights[card], card,
                                 )
                                 records.append((build, path))
                             except Exception as exc:
@@ -256,7 +264,7 @@ class HSR_Guide:
         atomic_bytes(path, buffer.getvalue())
 
     def _render_image(self, build: CharacterBuild, height: int, card: CardKind = "guide") -> Path:
-        renderer = {"guide": BuildCardRenderer, "teams": TeamsCardRenderer}[card]
+        renderer = {"guide": BuildCardRenderer, "analytics": AnalyticsCardRenderer, "teams": TeamsCardRenderer}[card]
         image = renderer(self.assets).render(build, height=height)
         directory = self.output / safe_slug(build.character.slug)
         for obsolete in ("materials", "detailed"):

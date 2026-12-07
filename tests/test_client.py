@@ -91,12 +91,12 @@ async def test_missing_team_data_still_publishes_a_teams_card(tmp_path, build, a
 
     monkeypatch.setattr(guide, "_render_image", render)
     paths = await guide.render_all_builds()
-    assert len(paths) == 2
+    assert len(paths) == 3
     metadata = load_model(tmp_path / "outputs/builds/metadata.json", BuildMetadata)
-    assert set(metadata.characters[0].images) == {"guide", "teams"}
+    assert set(metadata.characters[0].images) == {"guide", "analytics", "teams"}
 
 
-async def test_default_batch_renders_guide_and_teams_from_one_source_fetch(tmp_path, analytics_build, assets, monkeypatch):
+async def test_default_batch_renders_three_cards_from_one_source_fetch(tmp_path, analytics_build, assets, monkeypatch):
     source = Source()
     source.list_characters = AsyncMock(return_value=[SimpleNamespace(name="Acheron", identifier="acheron")])
     source.character_build = AsyncMock(return_value=analytics_build)
@@ -113,18 +113,30 @@ async def test_default_batch_renders_guide_and_teams_from_one_source_fetch(tmp_p
 
     monkeypatch.setattr(guide, "_render_image", render)
     paths = await guide.render_all_builds()
-    assert seen == [("guide", 1200), ("teams", 1080)]
-    assert [path.parent.name for path in paths] == ["guide", "teams"]
+    assert seen == [("guide", 1200), ("analytics", 1080), ("teams", 1080)]
+    assert [path.parent.name for path in paths] == ["guide", "analytics", "teams"]
     source.character_build.assert_awaited_once_with("acheron", detailed=False, force_new=False)
-    assert [call.kwargs["card"] for call in assets.prepare.await_args_list] == ["guide", "teams"]
+    assert [call.kwargs["card"] for call in assets.prepare.await_args_list] == ["guide", "analytics", "teams"]
     metadata = load_model(tmp_path / "outputs/builds/metadata.json", BuildMetadata)
-    assert set(metadata.characters[0].images) == {"guide", "teams"}
+    assert set(metadata.characters[0].images) == {"guide", "analytics", "teams"}
 
 
-async def test_analytics_card_is_explicitly_unimplemented(tmp_path):
-    with pytest.raises(NotImplementedError, match="reserved"):
-        await HSR_Guide(tmp_path).render_build_card("acheron", card="analytics")
-    assert list(tmp_path.iterdir()) == []
+async def test_analytics_method_preserves_other_cards_and_publishes_metadata(tmp_path, usage_build, assets, monkeypatch):
+    guide = HSR_Guide(tmp_path, assets=assets, repository="owner/repository")
+    monkeypatch.setattr(assets, "prepare", AsyncMock())
+    original = await guide.render_build_card(usage_build)
+    teams = await guide.teams(usage_build)
+    build = usage_build.model_copy(update={"light_cones": [], "relic_sets": []})
+    result = await guide.analytics(build, height=1200)
+    assert result == tmp_path / "outputs/builds/acheron/analytics/analytics.png"
+    assert assets.prepare.await_args.kwargs["card"] == "analytics"
+    character = load_model(result.parents[1] / "metadata.json", BuildCharacter)
+    assert set(character.images) == {"guide", "analytics", "teams"}
+    assert character.images["guide"].path == original.relative_to(tmp_path).as_posix()
+    assert character.images["teams"].path == teams.relative_to(tmp_path).as_posix()
+    assert character.images["analytics"].raw_git_url.endswith("/outputs/builds/acheron/analytics/analytics.png")
+    assert (character.images["analytics"].width, character.images["analytics"].height) == (1920, 1200)
+    assert verify(tmp_path) == 3
 
 
 @pytest.mark.parametrize("card", ["materials", "detailed"])

@@ -1,8 +1,8 @@
 # HSR Guide
 
-Async Star Rail guide, teams-card and tier-list rendering backed by **prydwen-py**.
+Async Star Rail guide, analytics, teams-card and tier-list rendering backed by **prydwen-py**.
 Renderers accept typed Prydwen models directly. The concise guide preserves the supplied
-`render.py` design; teams cards use the supplied `render_teams.py` layout and tier lists
+`render.py` design; analytics and teams cards use the supplied `render_analytic.py` and `render_teams.py` layouts, and tier lists
 preserve the `hsr_cards` four-role grid.
 
 ## Development
@@ -29,8 +29,9 @@ async def main():
     characters = await guide.list_characters()
     card = await guide.render_build_card("acheron")
     teams = await guide.teams("acheron")
+    analytics = await guide.analytics("acheron")
     tier = await guide.tierlist("MOC")
-    print(len(characters), card, teams, tier)
+    print(len(characters), card, analytics, teams, tier)
 
 asyncio.run(main())
 ```
@@ -54,7 +55,8 @@ image.save("guide.png")
 takes a `ModeTierList`. Neither renderer converts models to dictionaries or reads JSON.
 JSON is used only for the SDK cache, optional source snapshots, and publication metadata.
 
-`TeamsCardRenderer.render` also takes a `CharacterBuild`. Prepare its artwork with
+`AnalyticsCardRenderer.render` and `TeamsCardRenderer.render` also take a `CharacterBuild`.
+Prepare their artwork with `await assets.prepare(build, card="analytics")` or
 `await assets.prepare(build, card="teams")` before rendering.
 
 The concise guide combines ascension and trace materials into one icon grid. Shared items
@@ -75,7 +77,7 @@ outputs/
     acheron/
       metadata.json
       guide/guide.png
-      analytics/
+      analytics/analytics.png
       teams/teams.png
   tierlist/
     moc/tierlist.png
@@ -86,10 +88,9 @@ outputs/
     as/metadata.json
 ```
 
-Guide and teams cards are implemented. Analytics is reserved and receives no placeholder
-image or metadata entry; requesting it raises `NotImplementedError`. Materials and
-detailed card kinds are removed, and renders remove their obsolete output folders.
-Both cards are 1920 pixels wide. Guides default to 1200 pixels high; teams default to 1080.
+Guide, analytics and teams cards are implemented. Materials and detailed card kinds
+are removed, and renders remove their obsolete output folders.
+All cards are 1920 pixels wide. Guides default to 1200 pixels high; analytics and teams default to 1080.
 The supplied UI has one appearance, so there is no invented light/dark theme option.
 
 `teams(character)` and `render_build_card(character, card="teams")` render the same
@@ -100,12 +101,22 @@ missing modes and synergy-only sources. A source with neither teams nor synergie
 receives a clearly labeled "No Published Teams" card, so every character has an output
 without inventing team recommendations.
 
-`HSR_Guide.render_all_builds()` renders guides and teams together with bounded concurrency and
+`analytics(character)` and `render_build_card(character, card="analytics")` render the
+supplied usage dashboard: top six light cones, top five relic and planar options,
+top three main stats per relic slot, and observed E0–E6 usage. Equipment statistics
+retain the SDK's combined scope; per-mode partner statistics are not substituted.
+Mixed relic combinations retain every set and piece count. Missing percentages remain
+distinct from measured zeroes, and empty sections give their space to the remaining
+panels. A source without published statistics receives a clearly labeled
+"No Published Analytics" card using its source reason when available.
+
+`HSR_Guide.render_all_builds()` renders guides, analytics and teams together with bounded concurrency and
 raises `BuildRenderError` containing every failed character/card after publishing successful
 cards. A guide without published light cones or relic recommendations raises
 `BuildDataUnavailable` and leaves existing output intact. `refresh=True` asks the
 SDK to refresh source data and the asset store to refresh downloaded artwork.
-Use `cards=("guide",)` or `cards=("teams",)` to render only one implemented type.
+Use `cards=("guide",)`, `cards=("analytics",)` or `cards=("teams",)` to render only one type.
+`analytics_height` and `teams_height` independently control the dashboard card heights.
 
 `tierlist(mode)` accepts `MOC`, `PF`, or `AS` (case-insensitive). It keeps the
 source groups, empty tiers, role columns, tags, movement markers, and eidolons.
@@ -115,6 +126,7 @@ source groups, empty tiers, role columns, tags, movement markers, and eidolons.
 ```powershell
 .\.venv\Scripts\python.exe -m tools.render_build acheron --cached-data
 .\.venv\Scripts\python.exe -m tools.render_build acheron --card teams --cached-data
+.\.venv\Scripts\python.exe -m tools.render_build acheron --card analytics --cached-data
 .\.venv\Scripts\python.exe -m tools.render_build acheron --height 1080
 .\.venv\Scripts\python.exe -m tools.render_all_builds --allow-errors
 .\.venv\Scripts\python.exe -m tools.refresh
@@ -132,7 +144,7 @@ are retained in metadata; the image footer uses the source editorial update date
 ## Website and scheduled publishing
 
 The Star Rail archive includes character search, element/path/rarity filters,
-full-size guide/teams previews and PNG downloads, mode-specific tier lists, and a
+full-size guide/analytics/teams previews and PNG downloads, mode-specific tier lists, and a
 Python-library quick start. Every character and tier list also has a crawlable
 standalone page. Artwork loads from source URLs at runtime. Generated card previews
 and downloads use the metadata's raw GitHub URLs, with the main-branch repository
@@ -157,7 +169,7 @@ publishing at a different origin or repository path.
 It checks daily at **03:00 UTC** and refreshes after three UTC calendar days
 since the last successful run, including across month boundaries. Manual
 **Run workflow** always refreshes immediately. Each refresh installs the latest
-`prydwen-py` Git commit, tests the library, renders every available guide and teams card
+`prydwen-py` Git commit, tests the library, renders every guide, analytics and teams card
 along with the three tier lists, verifies images, regenerates the website, commits the
 generated snapshots/cards/pages, and deploys the Pages artifact with raw card links.
 Only SDK source data is cached between workflow runs; downloaded artwork remains
@@ -172,13 +184,14 @@ enable Pages or deploy a public site.
 `outputs/render-report.json` distinguishes unavailable character/card data from actual render
 failures. Successful cards are retained on partial failure, but a failed refresh
 does not advance the three-day checkpoint or deploy a partial update. The report
-is uploaded as a workflow artifact. Only the analytics card remains reserved.
+is uploaded as a workflow artifact. All three character card types are implemented.
 
 ## Structure and assets
 
 The Endfield-style package contains `client.py` (pipeline), `data.py` (asset store and
 cached source data), `render.py` (typed renderers), `surface.py` (approved guide drawing),
-`teams_surface.py` (supplied teams drawing), `tier_surface.py` (copied tier drawing),
+`analytics_surface.py` (supplied analytics drawing), `teams_surface.py` (supplied teams drawing),
+`tier_surface.py` (copied tier drawing),
 and standalone consumer models under `model/`.
 
 Fonts and element/stat icons are copied from `hsr_cards`; panel icons and slot icons
@@ -188,6 +201,9 @@ are fetched from modeled URLs at runtime and kept in a bounded in-memory LRU cac
 Concurrent requests for the same URL share one fetch; dynamic images are never saved
 to an asset folder or disk cache. Asset identity uses full references and URLs. Optional missing artwork
 uses the existing UI placeholders; missing hero art is an explicit render error.
+Analytics uses shared fallback glyphs when optional equipment or Eidolon artwork is
+missing. HTTP 404/410 artwork failures are remembered in memory for the asset-store
+lifetime; `refresh=True` retries them. Transient network failures remain retryable.
 See `src/hsr_guide/assets/SOURCES.md` for provenance.
 
 `AssetStore` instances share a process cache by default. Pass `cache=ImageCache(...)`

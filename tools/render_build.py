@@ -1,4 +1,4 @@
-"""Render one guide or teams card from live or cached source models."""
+"""Render one guide, analytics, or teams card from live or cached source models."""
 
 import argparse
 import asyncio
@@ -11,8 +11,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("character", nargs="?", default="acheron")
     parser.add_argument("--root", type=Path, default=Path.cwd())
-    parser.add_argument("--card", choices=("guide", "teams"), default="guide")
-    parser.add_argument("--height", type=int, help="Defaults to 1200 for guides and 1080 for teams")
+    parser.add_argument("--card", choices=("guide", "analytics", "teams"), default="guide")
+    parser.add_argument("--height", type=int, help="Defaults to 1200 for guides and 1080 for analytics/teams")
     parser.add_argument("--cached-data", action="store_true", help="Reuse source data; artwork is fetched at runtime")
     parser.add_argument("--refresh", action="store_true")
     parser.add_argument("--repository")

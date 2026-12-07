@@ -3,6 +3,7 @@
 import asyncio
 from io import BytesIO
 
+import aiohttp
 import pytest
 from PIL import Image
 
@@ -193,4 +194,48 @@ def test_snapshots_restore_models_and_reject_traversal(tmp_path, build):
     assert load_model(path, type(build)) == build
     with pytest.raises(ValueError, match="Invalid character slug"):
         ReferenceData(tmp_path).build("../acheron")
+
+
+async def test_analytics_fetches_only_visible_usage_art_into_memory(tmp_path, usage_build):
+    store, session = AssetStore(tmp_path, cache=ImageCache()), ImageSession()
+    await store.prepare(usage_build, session=session, card="analytics")
+    expected = {str(reference.source_url) for reference in render_assets(usage_build, card="analytics")}
+    assert set(session.calls) == expected
+    assert not any("cone-6.webp" in url or "cone-7.webp" in url for url in session.calls)
+    assert not any("relic-5.webp" in url or "planar-5.webp" in url for url in session.calls)
+    assert str(usage_build.light_cones[0].asset.source_url) not in session.calls
+    assert list(tmp_path.iterdir()) == []
+
+
+def test_unavailable_analytics_fetches_no_stale_usage_assets(usage_build):
+    model = usage_build.model_copy(update={"analytics": usage_build.analytics.model_copy(update={"available": False})})
+    references = render_assets(model, card="analytics")
+    assert references == [model.character.drawcard]
+
+
+async def test_missing_artwork_is_cached_in_memory_and_explicit_refresh_retries(tmp_path, usage_build):
+    class MissingResponse(ImageResponse):
+        status = 404
+
+        def raise_for_status(self):
+            raise aiohttp.ClientError("404 Not Found")
+
+    class MissingSession(ImageSession):
+        missing = True
+
+        def get(self, url, **kwargs):
+            self.calls.append(url)
+            return MissingResponse(self.content) if self.missing else ImageResponse(self.content)
+
+    model = usage_build.model_copy(update={"analytics": usage_build.analytics.model_copy(update={"available": False})})
+    store, session = AssetStore(tmp_path, cache=ImageCache()), MissingSession()
+    await store.prepare(model, session=session, card="analytics")
+    await store.prepare(model, session=session, card="analytics")
+    assert len(session.calls) == 1
+    session.missing = False
+    await store.prepare(model, session=session, card="analytics", refresh=True)
+    await store.prepare(model, session=session, card="analytics")
+    assert len(session.calls) == 2
+    assert store.image(model.character.drawcard) is not None
+    assert not store.missing and list(tmp_path.iterdir()) == []
 

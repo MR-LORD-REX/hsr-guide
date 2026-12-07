@@ -51,6 +51,7 @@ def main() -> None:
     parser.add_argument("--repository")
     parser.add_argument("--height", type=int, default=1200)
     parser.add_argument("--teams-height", type=int, default=1080)
+    parser.add_argument("--analytics-height", type=int, default=1080)
     parser.add_argument("--concurrency", type=int, default=2)
     parser.add_argument("--force", action="store_true", help="Ignore the three-day checkpoint")
     parser.add_argument("--check-due", action="store_true", help="Only report whether a refresh is due")

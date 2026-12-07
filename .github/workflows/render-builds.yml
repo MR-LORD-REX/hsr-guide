@@ -47,7 +47,7 @@ jobs:
         run: |
           python -m pytest -q
           ruff check src tools tests
-      - name: Refresh guide cards, teams cards and tier lists
+      - name: Refresh guide, analytics, teams cards and tier lists
         if: steps.due.outputs.due == 'true'
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
