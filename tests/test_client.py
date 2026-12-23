@@ -80,7 +80,9 @@ async def test_teams_method_keeps_guide_metadata_and_does_not_require_equipment(
 
 async def test_missing_team_data_still_publishes_a_teams_card(tmp_path, build, assets, monkeypatch):
     source = Source()
-    source.list_characters = AsyncMock(return_value=[SimpleNamespace(name="Acheron", identifier="acheron")])
+    source.characters = AsyncMock(return_value=SimpleNamespace(
+        characters=[SimpleNamespace(name="Acheron", identifier="acheron", is_released=None)],
+    ))
     source.character_build = AsyncMock(return_value=build)
     guide = HSR_Guide(tmp_path, assets=assets)
     monkeypatch.setattr(guide, "_source", lambda: source)
@@ -99,7 +101,9 @@ async def test_missing_team_data_still_publishes_a_teams_card(tmp_path, build, a
 
 async def test_default_batch_renders_three_cards_from_one_source_fetch(tmp_path, analytics_build, assets, monkeypatch):
     source = Source()
-    source.list_characters = AsyncMock(return_value=[SimpleNamespace(name="Acheron", identifier="acheron")])
+    source.characters = AsyncMock(return_value=SimpleNamespace(
+        characters=[SimpleNamespace(name="Acheron", identifier="acheron", is_released=None)],
+    ))
     source.character_build = AsyncMock(return_value=analytics_build)
     guide = HSR_Guide(tmp_path, assets=assets)
     monkeypatch.setattr(guide, "_source", lambda: source)
@@ -154,9 +158,10 @@ async def test_batch_publishes_successes_before_reporting_every_failure(tmp_path
     else:
         monkeypatch.setenv("GITHUB_REPOSITORY", repository)
     source = Source()
-    source.list_characters = AsyncMock(return_value=[
-        SimpleNamespace(name="Acheron", identifier="acheron"), SimpleNamespace(name="Pending", identifier="pending"),
-    ])
+    source.characters = AsyncMock(return_value=SimpleNamespace(characters=[
+        SimpleNamespace(name="Acheron", identifier="acheron", is_released=None),
+        SimpleNamespace(name="Pending", identifier="pending", is_released=None),
+    ]))
     source.character_build = AsyncMock(side_effect=[build, build.model_copy(update={"light_cones": []})])
     guide = HSR_Guide(tmp_path, assets=assets, concurrency=1)
     monkeypatch.setattr(guide, "_source", lambda: source)
@@ -178,6 +183,30 @@ async def test_batch_publishes_successes_before_reporting_every_failure(tmp_path
         if repository else None
     )
     assert metadata.characters[0].images["guide"].raw_git_url == expected_url
+
+
+async def test_batch_skips_explicitly_unreleased_characters(tmp_path, build, assets, monkeypatch):
+    source = Source()
+    source.characters = AsyncMock(return_value=SimpleNamespace(characters=[
+        SimpleNamespace(name="Acheron", identifier="acheron", is_released=None),
+        SimpleNamespace(name="Obsidian", identifier="obsidian", is_released=False),
+    ]))
+    source.character_build = AsyncMock(return_value=build)
+    guide = HSR_Guide(tmp_path, assets=assets, concurrency=1)
+    monkeypatch.setattr(guide, "_source", lambda: source)
+
+    def render(model, height, card="guide"):
+        path = tmp_path / f"outputs/builds/{model.character.slug}/{card}/{card}.png"
+        guide._save_image(Image.new("RGB", (24, 24)), path)
+        return path
+
+    monkeypatch.setattr(guide, "_render_image", render)
+    with pytest.raises(BuildRenderError) as caught:
+        await guide.render_all_builds(cards=("guide",))
+
+    assert caught.value.errors == [("Obsidian", "BuildDataUnavailable: Obsidian is not released")]
+    assert len(caught.value.rendered_paths) == 1
+    assert source.character_build.await_count == 1
 
 
 async def test_identifier_object_uses_official_id_for_ambiguous_forms(tmp_path, build, assets, monkeypatch):

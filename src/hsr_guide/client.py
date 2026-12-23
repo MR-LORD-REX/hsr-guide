@@ -19,6 +19,7 @@ import aiohttp
 from PIL import Image
 from prydwen import Prydwen
 from prydwen.games.star_rail.models.builds import CharacterBuild
+from prydwen.games.star_rail.models.catalogs import Character
 from prydwen.games.star_rail.models.common import Identifier
 from prydwen.games.star_rail.models.tiers import ModeTierList
 
@@ -188,12 +189,18 @@ class HSR_Guide:
         async with self._source() as source, aiohttp.ClientSession(
             timeout=aiohttp.ClientTimeout(total=60),
         ) as session:
-            characters = await source.list_characters(force_new=refresh)
+            catalog = await source.characters(force_new=refresh)
+            characters = catalog.characters
             semaphore = asyncio.Semaphore(self.concurrency)
 
-            async def render_one(entry: Identifier) -> list[tuple[CharacterBuild, Path]]:
+            async def render_one(entry: Character) -> list[tuple[CharacterBuild, Path]]:
                 nonlocal completed
                 try:
+                    if entry.is_released is False:
+                        completed += 1
+                        errors.append((entry.name, f"BuildDataUnavailable: {entry.name} is not released"))
+                        _LOGGER.info("[%s/%s] Skipped unreleased character %s", completed, len(characters), entry.name)
+                        return []
                     async with semaphore:
                         identifier = getattr(entry, "official_id", None) or entry.identifier
                         build = await source.character_build(identifier, detailed=False, force_new=refresh)
