@@ -1,52 +1,52 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/xueyi",
-    "fetched_at": "2026-12-16T14:00:59.416793Z",
+    "fetched_at": "2026-12-23T16:07:27.836178Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "387c4ea9ce48c06af38f4202d47f7bb364ef0f88c1131d03dbc55fa3415b0764",
+    "content_sha256": "e8ff7be87ed74f3236fdc249490cb4e88fdbd0a24001c8ac3b3fd7e6fd6be13e",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
   "diagnostics": [],
   "nanoka": {
-    "version": "4.7",
+    "version": "4.8",
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-16T14:00:59.436537Z",
+        "fetched_at": "2026-12-23T16:07:27.871476Z",
         "updated_on": null,
-        "content_sha256": "dfdd0e5922167ec99c92c6cd249eac7f7508fd9ac482f5b46331b81e20d4eaa6",
+        "content_sha256": "8b2dd431bfee0be300a9032eaa57a86473ef45544547f02fa4677f2cb9c1a05a",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/character.json",
-        "fetched_at": "2026-12-16T14:00:59.939985Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/character.json",
+        "fetched_at": "2026-12-23T16:07:28.372777Z",
         "updated_on": null,
-        "content_sha256": "cbfdf3e5cee794e0ca9549d98dc9a8e35164dd8ab9ae5fab424af7e8cb43a976",
+        "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/lightcone.json",
-        "fetched_at": "2026-12-16T14:01:00.445555Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
+        "fetched_at": "2026-12-23T16:07:28.881506Z",
         "updated_on": null,
-        "content_sha256": "7cb7aefe5743ef07b994d4e7d7597dcb634b0205c5aa8c6338a2289bc154d845",
+        "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/relicset.json",
-        "fetched_at": "2026-12-16T14:01:00.952050Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
+        "fetched_at": "2026-12-23T16:07:29.380138Z",
         "updated_on": null,
-        "content_sha256": "3addc93e5d779671b27d6f78468d04bc127cfd793b096ff2aaac2feada405f94",
+        "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
         "extraction": "json"
       }
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-16T14:00:59.416793Z",
+  "generated_at": "2026-12-23T16:07:27.836178Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1027,14 +1027,14 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 7,
+    "sample_size": 6,
     "sample_scope": "source_snapshot",
     "modes": [
       {
         "mode": "moc",
         "label": "Memory of Chaos",
-        "phase": "4.6.1 — Survival of the Fittest",
-        "sample_size": 2,
+        "phase": "4.7.1 — Echo of Darkness",
+        "sample_size": null,
         "partners": null
       },
       {
@@ -1048,7 +1048,7 @@
         "mode": "as",
         "label": "Apocalyptic Shadow",
         "phase": "4.7.1 — Navigator's Netherveil",
-        "sample_size": 2,
+        "sample_size": 3,
         "partners": null
       },
       {
@@ -1061,34 +1061,6 @@
     ],
     "equipment_scope": "combined",
     "light_cones": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Whereabouts Should Dreams Rest",
-              "slug": null,
-              "official_id": 23025,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/whereabouts-should-dreams-rest_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/whereabouts-should-dreams-rest_icon.webp",
-                "local_name": "whereabouts-should-dreams-rest_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/whereabouts-should-dreams-rest_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "81.25%",
-          "value": 81.25,
-          "unit": "percent"
-        },
-        "label": null
-      },
       {
         "items": [
           {
@@ -1111,42 +1083,14 @@
           }
         ],
         "usage": {
-          "display": "18.75%",
-          "value": 18.75,
+          "display": "100%",
+          "value": 100.0,
           "unit": "percent"
         },
         "label": null
       }
     ],
     "relic_sets": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Iron Cavalry Against the Scourge",
-              "slug": null,
-              "official_id": 119,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/iron-cavalry-against-the-scourge.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/iron-cavalry-against-the-scourge.webp",
-                "local_name": "iron-cavalry-against-the-scourge.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/iron-cavalry-against-the-scourge.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "81.25%",
-          "value": 81.25,
-          "unit": "percent"
-        },
-        "label": null
-      },
       {
         "items": [
           {
@@ -1169,42 +1113,14 @@
           }
         ],
         "usage": {
-          "display": "18.75%",
-          "value": 18.75,
+          "display": "100%",
+          "value": 100.0,
           "unit": "percent"
         },
         "label": null
       }
     ],
     "planar_sets": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Forge of the Kalpagni Lantern",
-              "slug": null,
-              "official_id": 316,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/forge-of-the-kalpagni-lantern.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/forge-of-the-kalpagni-lantern.webp",
-                "local_name": "forge-of-the-kalpagni-lantern.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/forge-of-the-kalpagni-lantern.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "68.75%",
-          "value": 68.75,
-          "unit": "percent"
-        },
-        "label": null
-      },
       {
         "items": [
           {
@@ -1227,36 +1143,8 @@
           }
         ],
         "usage": {
-          "display": "18.75%",
-          "value": 18.75,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Talia: Kingdom of Banditry",
-              "slug": null,
-              "official_id": 307,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/talia-kingdom-of-banditry.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/talia-kingdom-of-banditry.webp",
-                "local_name": "talia-kingdom-of-banditry.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/talia-kingdom-of-banditry.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "12.5%",
-          "value": 12.5,
+          "display": "100%",
+          "value": 100.0,
           "unit": "percent"
         },
         "label": null
@@ -1283,23 +1171,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
             },
             "usage": {
-              "display": "96.88%",
-              "value": 96.88,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "ATK",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "local_name": "stat_atk.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
-            },
-            "usage": {
-              "display": "3.12%",
-              "value": 3.12,
+              "display": "100%",
+              "value": 100.0,
               "unit": "percent"
             }
           }
@@ -1316,21 +1189,6 @@
         },
         "stats": [
           {
-            "stat": "Speed",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
-              "local_name": "stat_speed.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
-            },
-            "usage": {
-              "display": "62.5%",
-              "value": 62.5,
-              "unit": "percent"
-            }
-          },
-          {
             "stat": "ATK",
             "icon": {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
@@ -1340,8 +1198,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "37.5%",
-              "value": 37.5,
+              "display": "100%",
+              "value": 100.0,
               "unit": "percent"
             }
           }
@@ -1367,38 +1225,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "90.62%",
-              "value": 90.62,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "Quantum DMG",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_quantumdmg.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_quantumdmg.webp",
-              "local_name": "stat_quantumdmg.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_quantumdmg.webp"
-            },
-            "usage": {
-              "display": "3.12%",
-              "value": 3.12,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "HP",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "local_name": "stat_hp.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
-            },
-            "usage": {
-              "display": "3.12%",
-              "value": 3.12,
+              "display": "100%",
+              "value": 100.0,
               "unit": "percent"
             }
           }
@@ -1424,23 +1252,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_break.webp"
             },
             "usage": {
-              "display": "96.88%",
-              "value": 96.88,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "ATK",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "local_name": "stat_atk.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
-            },
-            "usage": {
-              "display": "3.12%",
-              "value": 3.12,
+              "display": "100%",
+              "value": 100.0,
               "unit": "percent"
             }
           }
@@ -1678,12 +1491,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/xueyi",
-    "fetched_at": "2026-12-16T14:00:59.416793Z",
+    "fetched_at": "2026-12-23T16:07:27.836178Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "387c4ea9ce48c06af38f4202d47f7bb364ef0f88c1131d03dbc55fa3415b0764",
+    "html_sha256": "e8ff7be87ed74f3236fdc249490cb4e88fdbd0a24001c8ac3b3fd7e6fd6be13e",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -2638,257 +2451,10 @@
     {
       "mode": "moc",
       "label": "Memory of Chaos",
-      "variants": [
-        {
-          "characters": [
-            "Xueyi",
-            "Tingyun • Fugue",
-            "The Dahlia",
-            "Lingsha"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
-              "local_name": "xueyi_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
-              "local_name": "tingyun-fugue_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
-              "local_name": "the-dahlia_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
-              "local_name": "lingsha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
-            }
-          ],
-          "rank": 274,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "10"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "xueyi",
-            "tingyun-fugue",
-            "the-dahlia",
-            "lingsha"
-          ],
-          "members": [
-            {
-              "name": "Xueyi",
-              "slug": "xueyi",
-              "official_id": 1214,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/xueyi",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
-                "local_name": "xueyi_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp"
-              }
-            },
-            {
-              "name": "Tingyun • Fugue",
-              "slug": "tingyun-fugue",
-              "official_id": 1225,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun-fugue",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
-                "local_name": "tingyun-fugue_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
-              }
-            },
-            {
-              "name": "The Dahlia",
-              "slug": "the-dahlia",
-              "official_id": 1321,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/the-dahlia",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
-                "local_name": "the-dahlia_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
-              }
-            },
-            {
-              "name": "Lingsha",
-              "slug": "lingsha",
-              "official_id": 1222,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/lingsha",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
-                "local_name": "lingsha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "10",
-                "value": 10.0,
-                "unit": "cycles"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Xueyi",
-            "Tingyun • Fugue",
-            "Ruan Mei",
-            "The Dahlia"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
-              "local_name": "xueyi_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
-              "local_name": "tingyun-fugue_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
-              "local_name": "ruan-mei_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
-              "local_name": "the-dahlia_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
-            }
-          ],
-          "rank": 274,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "xueyi",
-            "tingyun-fugue",
-            "ruan-mei",
-            "the-dahlia"
-          ],
-          "members": [
-            {
-              "name": "Xueyi",
-              "slug": "xueyi",
-              "official_id": 1214,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/xueyi",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
-                "local_name": "xueyi_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp"
-              }
-            },
-            {
-              "name": "Tingyun • Fugue",
-              "slug": "tingyun-fugue",
-              "official_id": 1225,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun-fugue",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
-                "local_name": "tingyun-fugue_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
-              }
-            },
-            {
-              "name": "Ruan Mei",
-              "slug": "ruan-mei",
-              "official_id": 1303,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/ruan-mei",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
-                "local_name": "ruan-mei_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp"
-              }
-            },
-            {
-              "name": "The Dahlia",
-              "slug": "the-dahlia",
-              "official_id": 1321,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/the-dahlia",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
-                "local_name": "the-dahlia_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            }
-          ]
-        }
-      ],
+      "variants": [],
       "source_file": null,
       "source_path": "embedded.teams.moc",
-      "phase": "4.6.1 — Survival of the Fittest"
+      "phase": "4.7.1 — Echo of Darkness"
     },
     {
       "mode": "pf",
@@ -2931,7 +2497,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
             }
           ],
-          "rank": 411,
+          "rank": 587,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -3054,7 +2620,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 411,
+          "rank": 587,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -3153,6 +2719,129 @@
           "characters": [
             "Xueyi",
             "Tingyun • Fugue",
+            "The Dahlia",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
+              "local_name": "xueyi_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+              "local_name": "tingyun-fugue_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+              "local_name": "the-dahlia_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 237,
+          "application_rate": "0.01%",
+          "performance": {
+            "Avg. score": "2878",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "xueyi",
+            "tingyun-fugue",
+            "the-dahlia",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "Xueyi",
+              "slug": "xueyi",
+              "official_id": 1214,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/xueyi",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp",
+                "local_name": "xueyi_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/xueyi_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun • Fugue",
+              "slug": "tingyun-fugue",
+              "official_id": 1225,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun-fugue",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+                "local_name": "tingyun-fugue_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
+              }
+            },
+            {
+              "name": "The Dahlia",
+              "slug": "the-dahlia",
+              "official_id": 1321,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-dahlia",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+                "local_name": "the-dahlia_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "2878",
+                "value": 2878.0,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Xueyi",
+            "Tingyun • Fugue",
             "Ruan Mei",
             "The Dahlia"
           ],
@@ -3186,7 +2875,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
             }
           ],
-          "rank": 433,
+          "rank": 576,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -3309,7 +2998,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
             }
           ],
-          "rank": 433,
+          "rank": 576,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -3441,7 +3130,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
             }
           ],
-          "rank": 403,
+          "rank": 544,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
