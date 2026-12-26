@@ -1,52 +1,52 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/aha",
-    "fetched_at": "2026-12-16T13:54:30.787952Z",
-    "updated_on": "2026-11-11",
-    "content_sha256": "04bfc766ad64b478a10e69e58226df3146a7ce3e34278499cd856375f514ef38",
+    "fetched_at": "2026-12-26T09:19:40.657138Z",
+    "updated_on": "2026-12-23",
+    "content_sha256": "db0b6c3d6595be87c429b8acc155035bd9249b58faae6f7cf89d6d2e42456b3c",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
   "diagnostics": [],
   "nanoka": {
-    "version": "4.7",
+    "version": "4.8",
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-16T13:54:30.817023Z",
+        "fetched_at": "2026-12-26T09:19:40.669722Z",
         "updated_on": null,
-        "content_sha256": "dfdd0e5922167ec99c92c6cd249eac7f7508fd9ac482f5b46331b81e20d4eaa6",
+        "content_sha256": "a35e67efca979e80201ec64f236d8361049ed46bbe2ee56ce51726f098421ddf",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/character.json",
-        "fetched_at": "2026-12-16T13:54:31.318198Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/character.json",
+        "fetched_at": "2026-12-26T09:19:41.179558Z",
         "updated_on": null,
-        "content_sha256": "cbfdf3e5cee794e0ca9549d98dc9a8e35164dd8ab9ae5fab424af7e8cb43a976",
+        "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/lightcone.json",
-        "fetched_at": "2026-12-16T13:54:31.821344Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
+        "fetched_at": "2026-12-26T09:19:41.679130Z",
         "updated_on": null,
-        "content_sha256": "7cb7aefe5743ef07b994d4e7d7597dcb634b0205c5aa8c6338a2289bc154d845",
+        "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/relicset.json",
-        "fetched_at": "2026-12-16T13:54:32.358244Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
+        "fetched_at": "2026-12-26T09:19:42.200644Z",
         "updated_on": null,
-        "content_sha256": "3addc93e5d779671b27d6f78468d04bc127cfd793b096ff2aaac2feada405f94",
+        "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
         "extraction": "json"
       }
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-16T13:54:30.787952Z",
+  "generated_at": "2026-12-26T09:19:40.657138Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1487,35 +1487,15 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 20148,
+    "sample_size": 42020,
     "sample_scope": "source_snapshot",
     "modes": [
       {
         "mode": "moc",
         "label": "Memory of Chaos",
-        "phase": "4.6.1 — Survival of the Fittest",
-        "sample_size": 2510,
+        "phase": "4.7.1 — Echo of Darkness",
+        "sample_size": 9683,
         "partners": [
-          {
-            "character": {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "75.64%",
-              "value": 75.64,
-              "unit": "percent"
-            }
-          },
           {
             "character": {
               "name": "Pearl",
@@ -1531,8 +1511,28 @@
               }
             },
             "usage": {
-              "display": "72.76%",
-              "value": 72.76,
+              "display": "92.35%",
+              "value": 92.35,
+              "unit": "percent"
+            }
+          },
+          {
+            "character": {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            "usage": {
+              "display": "82.95%",
+              "value": 82.95,
               "unit": "percent"
             }
           },
@@ -1551,8 +1551,8 @@
               }
             },
             "usage": {
-              "display": "57.05%",
-              "value": 57.05,
+              "display": "79.06%",
+              "value": 79.06,
               "unit": "percent"
             }
           },
@@ -1571,8 +1571,8 @@
               }
             },
             "usage": {
-              "display": "28.85%",
-              "value": 28.85,
+              "display": "19.87%",
+              "value": 19.87,
               "unit": "percent"
             }
           },
@@ -1591,8 +1591,8 @@
               }
             },
             "usage": {
-              "display": "13.46%",
-              "value": 13.46,
+              "display": "9.26%",
+              "value": 9.26,
               "unit": "percent"
             }
           },
@@ -1611,28 +1611,8 @@
               }
             },
             "usage": {
-              "display": "9.94%",
-              "value": 9.94,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "8.97%",
-              "value": 8.97,
+              "display": "4.3%",
+              "value": 4.3,
               "unit": "percent"
             }
           },
@@ -1651,8 +1631,8 @@
               }
             },
             "usage": {
-              "display": "8.65%",
-              "value": 8.65,
+              "display": "4.16%",
+              "value": 4.16,
               "unit": "percent"
             }
           },
@@ -1671,48 +1651,28 @@
               }
             },
             "usage": {
-              "display": "8.33%",
-              "value": 8.33,
+              "display": "2.68%",
+              "value": 2.68,
               "unit": "percent"
             }
           },
           {
             "character": {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
               }
             },
             "usage": {
-              "display": "6.41%",
-              "value": 6.41,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Aventurine",
-              "slug": "aventurine",
-              "official_id": 1304,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
-                "local_name": "aventurine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "2.24%",
-              "value": 2.24,
+              "display": "1.88%",
+              "value": 1.88,
               "unit": "percent"
             }
           },
@@ -1731,28 +1691,48 @@
               }
             },
             "usage": {
-              "display": "1.92%",
-              "value": 1.92,
+              "display": "1.34%",
+              "value": 1.34,
               "unit": "percent"
             }
           },
           {
             "character": {
-              "name": "Mortenax Blade",
-              "slug": "blade-mortenax",
-              "official_id": 1507,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "local_name": "blade-mortenax_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
               }
             },
             "usage": {
-              "display": "1.92%",
-              "value": 1.92,
+              "display": "0.81%",
+              "value": 0.81,
+              "unit": "percent"
+            }
+          },
+          {
+            "character": {
+              "name": "Aventurine",
+              "slug": "aventurine",
+              "official_id": 1304,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+                "local_name": "aventurine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+              }
+            },
+            "usage": {
+              "display": "0.67%",
+              "value": 0.67,
               "unit": "percent"
             }
           },
@@ -1771,28 +1751,8 @@
               }
             },
             "usage": {
-              "display": "0.96%",
-              "value": 0.96,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "0.96%",
-              "value": 0.96,
+              "display": "0.4%",
+              "value": 0.4,
               "unit": "percent"
             }
           },
@@ -1811,8 +1771,28 @@
               }
             },
             "usage": {
-              "display": "0.64%",
-              "value": 0.64,
+              "display": "0.13%",
+              "value": 0.13,
+              "unit": "percent"
+            }
+          },
+          {
+            "character": {
+              "name": "Luocha",
+              "slug": "luocha",
+              "official_id": 1203,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/luocha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+                "local_name": "luocha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp"
+              }
+            },
+            "usage": {
+              "display": "0.13%",
+              "value": 0.13,
               "unit": "percent"
             }
           }
@@ -1822,7 +1802,7 @@
         "mode": "pf",
         "label": "Pure Fiction",
         "phase": "4.7.1 — Fiction Made Truth",
-        "sample_size": 5892,
+        "sample_size": 11412,
         "partners": [
           {
             "character": {
@@ -1839,28 +1819,8 @@
               }
             },
             "usage": {
-              "display": "86.8%",
-              "value": 86.8,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "75.22%",
-              "value": 75.22,
+              "display": "85.3%",
+              "value": 85.3,
               "unit": "percent"
             }
           },
@@ -1879,8 +1839,28 @@
               }
             },
             "usage": {
-              "display": "73.54%",
-              "value": 73.54,
+              "display": "73.88%",
+              "value": 73.88,
+              "unit": "percent"
+            }
+          },
+          {
+            "character": {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            "usage": {
+              "display": "73.88%",
+              "value": 73.88,
               "unit": "percent"
             }
           },
@@ -1899,8 +1879,8 @@
               }
             },
             "usage": {
-              "display": "23.41%",
-              "value": 23.41,
+              "display": "23.59%",
+              "value": 23.59,
               "unit": "percent"
             }
           },
@@ -1919,8 +1899,8 @@
               }
             },
             "usage": {
-              "display": "15.82%",
-              "value": 15.82,
+              "display": "17.01%",
+              "value": 17.01,
               "unit": "percent"
             }
           },
@@ -1939,8 +1919,8 @@
               }
             },
             "usage": {
-              "display": "6.54%",
-              "value": 6.54,
+              "display": "6.95%",
+              "value": 6.95,
               "unit": "percent"
             }
           },
@@ -1959,8 +1939,8 @@
               }
             },
             "usage": {
-              "display": "4.55%",
-              "value": 4.55,
+              "display": "4.71%",
+              "value": 4.71,
               "unit": "percent"
             }
           },
@@ -1979,8 +1959,8 @@
               }
             },
             "usage": {
-              "display": "4.42%",
-              "value": 4.42,
+              "display": "4.52%",
+              "value": 4.52,
               "unit": "percent"
             }
           },
@@ -1999,8 +1979,8 @@
               }
             },
             "usage": {
-              "display": "3.42%",
-              "value": 3.42,
+              "display": "3.6%",
+              "value": 3.6,
               "unit": "percent"
             }
           },
@@ -2019,8 +1999,8 @@
               }
             },
             "usage": {
-              "display": "1.99%",
-              "value": 1.99,
+              "display": "2%",
+              "value": 2.0,
               "unit": "percent"
             }
           },
@@ -2039,8 +2019,8 @@
               }
             },
             "usage": {
-              "display": "1.25%",
-              "value": 1.25,
+              "display": "1.41%",
+              "value": 1.41,
               "unit": "percent"
             }
           },
@@ -2059,8 +2039,8 @@
               }
             },
             "usage": {
-              "display": "0.62%",
-              "value": 0.62,
+              "display": "0.52%",
+              "value": 0.52,
               "unit": "percent"
             }
           },
@@ -2079,8 +2059,8 @@
               }
             },
             "usage": {
-              "display": "0.56%",
-              "value": 0.56,
+              "display": "0.52%",
+              "value": 0.52,
               "unit": "percent"
             }
           },
@@ -2099,8 +2079,8 @@
               }
             },
             "usage": {
-              "display": "0.5%",
-              "value": 0.5,
+              "display": "0.49%",
+              "value": 0.49,
               "unit": "percent"
             }
           },
@@ -2119,8 +2099,8 @@
               }
             },
             "usage": {
-              "display": "0.44%",
-              "value": 0.44,
+              "display": "0.43%",
+              "value": 0.43,
               "unit": "percent"
             }
           },
@@ -2139,8 +2119,8 @@
               }
             },
             "usage": {
-              "display": "0.37%",
-              "value": 0.37,
+              "display": "0.31%",
+              "value": 0.31,
               "unit": "percent"
             }
           }
@@ -2150,7 +2130,7 @@
         "mode": "as",
         "label": "Apocalyptic Shadow",
         "phase": "4.7.1 — Navigator's Netherveil",
-        "sample_size": 6378,
+        "sample_size": 11219,
         "partners": [
           {
             "character": {
@@ -2167,8 +2147,8 @@
               }
             },
             "usage": {
-              "display": "85.63%",
-              "value": 85.63,
+              "display": "84.48%",
+              "value": 84.48,
               "unit": "percent"
             }
           },
@@ -2187,8 +2167,8 @@
               }
             },
             "usage": {
-              "display": "76.16%",
-              "value": 76.16,
+              "display": "75.75%",
+              "value": 75.75,
               "unit": "percent"
             }
           },
@@ -2207,8 +2187,8 @@
               }
             },
             "usage": {
-              "display": "73.09%",
-              "value": 73.09,
+              "display": "72.85%",
+              "value": 72.85,
               "unit": "percent"
             }
           },
@@ -2227,8 +2207,8 @@
               }
             },
             "usage": {
-              "display": "23.95%",
-              "value": 23.95,
+              "display": "23.61%",
+              "value": 23.61,
               "unit": "percent"
             }
           },
@@ -2247,8 +2227,8 @@
               }
             },
             "usage": {
-              "display": "14.58%",
-              "value": 14.58,
+              "display": "14.73%",
+              "value": 14.73,
               "unit": "percent"
             }
           },
@@ -2267,28 +2247,8 @@
               }
             },
             "usage": {
-              "display": "5.99%",
-              "value": 5.99,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "5.52%",
-              "value": 5.52,
+              "display": "6.8%",
+              "value": 6.8,
               "unit": "percent"
             }
           },
@@ -2307,8 +2267,28 @@
               }
             },
             "usage": {
-              "display": "5.31%",
-              "value": 5.31,
+              "display": "5.83%",
+              "value": 5.83,
+              "unit": "percent"
+            }
+          },
+          {
+            "character": {
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              }
+            },
+            "usage": {
+              "display": "5.71%",
+              "value": 5.71,
               "unit": "percent"
             }
           },
@@ -2327,8 +2307,8 @@
               }
             },
             "usage": {
-              "display": "3.85%",
-              "value": 3.85,
+              "display": "4.22%",
+              "value": 4.22,
               "unit": "percent"
             }
           },
@@ -2347,8 +2327,8 @@
               }
             },
             "usage": {
-              "display": "1.46%",
-              "value": 1.46,
+              "display": "1.58%",
+              "value": 1.58,
               "unit": "percent"
             }
           },
@@ -2374,26 +2354,6 @@
           },
           {
             "character": {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "0.94%",
-              "value": 0.94,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
               "name": "Hyacine",
               "slug": "hyacine",
               "official_id": 1409,
@@ -2407,8 +2367,28 @@
               }
             },
             "usage": {
-              "display": "0.73%",
-              "value": 0.73,
+              "display": "0.7%",
+              "value": 0.7,
+              "unit": "percent"
+            }
+          },
+          {
+            "character": {
+              "name": "Sparkle",
+              "slug": "sparkle",
+              "official_id": 1306,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "local_name": "sparkle_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              }
+            },
+            "usage": {
+              "display": "0.67%",
+              "value": 0.67,
               "unit": "percent"
             }
           },
@@ -2427,8 +2407,8 @@
               }
             },
             "usage": {
-              "display": "0.57%",
-              "value": 0.57,
+              "display": "0.59%",
+              "value": 0.59,
               "unit": "percent"
             }
           },
@@ -2447,28 +2427,28 @@
               }
             },
             "usage": {
-              "display": "0.26%",
-              "value": 0.26,
+              "display": "0.35%",
+              "value": 0.35,
               "unit": "percent"
             }
           },
           {
             "character": {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "name": "Luocha",
+              "slug": "luocha",
+              "official_id": 1203,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/luocha",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+                "local_name": "luocha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp"
               }
             },
             "usage": {
-              "display": "0.21%",
-              "value": 0.21,
+              "display": "0.26%",
+              "value": 0.26,
               "unit": "percent"
             }
           }
@@ -2478,7 +2458,7 @@
         "mode": "aa",
         "label": "Anomaly Arbitration",
         "phase": "4.7.1 — Hidden Stage",
-        "sample_size": 5368,
+        "sample_size": 9706,
         "partners": [
           {
             "character": {
@@ -2495,8 +2475,8 @@
               }
             },
             "usage": {
-              "display": "89.1%",
-              "value": 89.1,
+              "display": "89.19%",
+              "value": 89.19,
               "unit": "percent"
             }
           },
@@ -2515,8 +2495,8 @@
               }
             },
             "usage": {
-              "display": "78.43%",
-              "value": 78.43,
+              "display": "78.67%",
+              "value": 78.67,
               "unit": "percent"
             }
           },
@@ -2535,8 +2515,8 @@
               }
             },
             "usage": {
-              "display": "75.37%",
-              "value": 75.37,
+              "display": "76.2%",
+              "value": 76.2,
               "unit": "percent"
             }
           },
@@ -2555,8 +2535,8 @@
               }
             },
             "usage": {
-              "display": "24.27%",
-              "value": 24.27,
+              "display": "23.12%",
+              "value": 23.12,
               "unit": "percent"
             }
           },
@@ -2575,8 +2555,8 @@
               }
             },
             "usage": {
-              "display": "8.99%",
-              "value": 8.99,
+              "display": "9.45%",
+              "value": 9.45,
               "unit": "percent"
             }
           },
@@ -2595,8 +2575,8 @@
               }
             },
             "usage": {
-              "display": "4.67%",
-              "value": 4.67,
+              "display": "4.71%",
+              "value": 4.71,
               "unit": "percent"
             }
           },
@@ -2615,8 +2595,8 @@
               }
             },
             "usage": {
-              "display": "4.49%",
-              "value": 4.49,
+              "display": "4.25%",
+              "value": 4.25,
               "unit": "percent"
             }
           },
@@ -2635,8 +2615,8 @@
               }
             },
             "usage": {
-              "display": "3.77%",
-              "value": 3.77,
+              "display": "3.6%",
+              "value": 3.6,
               "unit": "percent"
             }
           },
@@ -2655,8 +2635,8 @@
               }
             },
             "usage": {
-              "display": "3.42%",
-              "value": 3.42,
+              "display": "3.38%",
+              "value": 3.38,
               "unit": "percent"
             }
           },
@@ -2675,8 +2655,8 @@
               }
             },
             "usage": {
-              "display": "2.16%",
-              "value": 2.16,
+              "display": "2.01%",
+              "value": 2.01,
               "unit": "percent"
             }
           },
@@ -2702,26 +2682,6 @@
           },
           {
             "character": {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "1.26%",
-              "value": 1.26,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
               "name": "Aventurine",
               "slug": "aventurine",
               "official_id": 1304,
@@ -2735,8 +2695,28 @@
               }
             },
             "usage": {
-              "display": "0.9%",
-              "value": 0.9,
+              "display": "1.07%",
+              "value": 1.07,
+              "unit": "percent"
+            }
+          },
+          {
+            "character": {
+              "name": "Sparkle",
+              "slug": "sparkle",
+              "official_id": 1306,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "local_name": "sparkle_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              }
+            },
+            "usage": {
+              "display": "1.01%",
+              "value": 1.01,
               "unit": "percent"
             }
           },
@@ -2755,8 +2735,28 @@
               }
             },
             "usage": {
-              "display": "0.72%",
-              "value": 0.72,
+              "display": "0.75%",
+              "value": 0.75,
+              "unit": "percent"
+            }
+          },
+          {
+            "character": {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            "usage": {
+              "display": "0.29%",
+              "value": 0.29,
               "unit": "percent"
             }
           },
@@ -2775,28 +2775,8 @@
               }
             },
             "usage": {
-              "display": "0.24%",
-              "value": 0.24,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Gallagher",
-              "slug": "gallagher",
-              "official_id": 1301,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/gallagher",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-                "local_name": "gallagher_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "0.24%",
-              "value": 0.24,
+              "display": "0.26%",
+              "value": 0.26,
               "unit": "percent"
             }
           }
@@ -2827,8 +2807,8 @@
           }
         ],
         "usage": {
-          "display": "48.37%",
-          "value": 48.37,
+          "display": "51.59%",
+          "value": 51.59,
           "unit": "percent"
         },
         "label": null
@@ -2855,8 +2835,8 @@
           }
         ],
         "usage": {
-          "display": "40.89%",
-          "value": 40.89,
+          "display": "38.84%",
+          "value": 38.84,
           "unit": "percent"
         },
         "label": null
@@ -2883,8 +2863,8 @@
           }
         ],
         "usage": {
-          "display": "4.18%",
-          "value": 4.18,
+          "display": "3.59%",
+          "value": 3.59,
           "unit": "percent"
         },
         "label": null
@@ -2911,8 +2891,8 @@
           }
         ],
         "usage": {
-          "display": "2.67%",
-          "value": 2.67,
+          "display": "2.58%",
+          "value": 2.58,
           "unit": "percent"
         },
         "label": null
@@ -2939,8 +2919,8 @@
           }
         ],
         "usage": {
-          "display": "2.34%",
-          "value": 2.34,
+          "display": "1.99%",
+          "value": 1.99,
           "unit": "percent"
         },
         "label": null
@@ -2967,36 +2947,8 @@
           }
         ],
         "usage": {
-          "display": "0.72%",
-          "value": 0.72,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Welcome to the Cosmic City",
-              "slug": null,
-              "official_id": 23057,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/welcome-to-the-cosmic-city_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/welcome-to-the-cosmic-city_icon.webp",
-                "local_name": "welcome-to-the-cosmic-city_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/welcome-to-the-cosmic-city_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "0.22%",
-          "value": 0.22,
+          "display": "0.63%",
+          "value": 0.63,
           "unit": "percent"
         },
         "label": null
@@ -3023,8 +2975,8 @@
           }
         ],
         "usage": {
-          "display": "0.2%",
-          "value": 0.2,
+          "display": "0.21%",
+          "value": 0.21,
           "unit": "percent"
         },
         "label": null
@@ -3033,16 +2985,16 @@
         "items": [
           {
             "item": {
-              "name": "A Little Getaway",
+              "name": "Welcome to the Cosmic City",
               "slug": null,
-              "official_id": 21066,
+              "official_id": 23057,
               "page_url": null,
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-little-getaway_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/welcome-to-the-cosmic-city_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-little-getaway_icon.webp",
-                "local_name": "a-little-getaway_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-little-getaway_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/welcome-to-the-cosmic-city_icon.webp",
+                "local_name": "welcome-to-the-cosmic-city_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/welcome-to-the-cosmic-city_icon.webp"
               }
             },
             "pieces": null,
@@ -3051,8 +3003,8 @@
           }
         ],
         "usage": {
-          "display": "0.19%",
-          "value": 0.19,
+          "display": "0.21%",
+          "value": 0.21,
           "unit": "percent"
         },
         "label": null
@@ -3084,6 +3036,34 @@
           "unit": "percent"
         },
         "label": null
+      },
+      {
+        "items": [
+          {
+            "item": {
+              "name": "A Little Getaway",
+              "slug": null,
+              "official_id": 21066,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-little-getaway_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-little-getaway_icon.webp",
+                "local_name": "a-little-getaway_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-little-getaway_icon.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "0.14%",
+          "value": 0.14,
+          "unit": "percent"
+        },
+        "label": null
       }
     ],
     "relic_sets": [
@@ -3109,8 +3089,8 @@
           }
         ],
         "usage": {
-          "display": "97.08%",
-          "value": 97.08,
+          "display": "97.44%",
+          "value": 97.44,
           "unit": "percent"
         },
         "label": null
@@ -3137,8 +3117,8 @@
           }
         ],
         "usage": {
-          "display": "1.32%",
-          "value": 1.32,
+          "display": "1.03%",
+          "value": 1.03,
           "unit": "percent"
         },
         "label": null
@@ -3165,8 +3145,8 @@
           }
         ],
         "usage": {
-          "display": "0.63%",
-          "value": 0.63,
+          "display": "0.64%",
+          "value": 0.64,
           "unit": "percent"
         },
         "label": null
@@ -3193,8 +3173,8 @@
           }
         ],
         "usage": {
-          "display": "0.31%",
-          "value": 0.31,
+          "display": "0.3%",
+          "value": 0.3,
           "unit": "percent"
         },
         "label": null
@@ -3203,29 +3183,35 @@
         "items": [
           {
             "item": {
-              "name": "Sacerdos' Relived Ordeal",
+              "name": "Dreamlit Actor",
               "slug": null,
-              "official_id": 121,
+              "official_id": 133,
               "page_url": null,
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/sacerdos-relived-ordeal.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/dreamlit-actor.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/sacerdos-relived-ordeal.webp",
-                "local_name": "sacerdos-relived-ordeal.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/sacerdos-relived-ordeal.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/dreamlit-actor.webp",
+                "local_name": "dreamlit-actor.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/dreamlit-actor.webp"
               }
             },
-            "pieces": null,
-            "label": null,
+            "pieces": 2,
+            "label": "[2PC]",
             "flex": false
+          },
+          {
+            "item": null,
+            "pieces": null,
+            "label": "Flex",
+            "flex": true
           }
         ],
         "usage": {
-          "display": "0.18%",
-          "value": 0.18,
+          "display": "0.14%",
+          "value": 0.14,
           "unit": "percent"
         },
-        "label": null
+        "label": "Flex"
       }
     ],
     "planar_sets": [
@@ -3251,8 +3237,8 @@
           }
         ],
         "usage": {
-          "display": "97.96%",
-          "value": 97.96,
+          "display": "98.05%",
+          "value": 98.05,
           "unit": "percent"
         },
         "label": null
@@ -3279,8 +3265,8 @@
           }
         ],
         "usage": {
-          "display": "0.84%",
-          "value": 0.84,
+          "display": "0.8%",
+          "value": 0.8,
           "unit": "percent"
         },
         "label": null
@@ -3307,8 +3293,8 @@
           }
         ],
         "usage": {
-          "display": "0.49%",
-          "value": 0.49,
+          "display": "0.43%",
+          "value": 0.43,
           "unit": "percent"
         },
         "label": null
@@ -3335,8 +3321,8 @@
           }
         ],
         "usage": {
-          "display": "0.29%",
-          "value": 0.29,
+          "display": "0.33%",
+          "value": 0.33,
           "unit": "percent"
         },
         "label": null
@@ -3345,16 +3331,16 @@
         "items": [
           {
             "item": {
-              "name": "City of Converging Stars",
+              "name": "Lushaka, the Sunken Seas",
               "slug": null,
-              "official_id": 326,
+              "official_id": 317,
               "page_url": null,
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/city-of-converging-stars.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/city-of-converging-stars.webp",
-                "local_name": "city-of-converging-stars.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/city-of-converging-stars.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
+                "local_name": "lushaka-the-sunken-seas.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp"
               }
             },
             "pieces": null,
@@ -3363,8 +3349,8 @@
           }
         ],
         "usage": {
-          "display": "0.06%",
-          "value": 0.06,
+          "display": "0.07%",
+          "value": 0.07,
           "unit": "percent"
         },
         "label": null
@@ -3391,8 +3377,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
             },
             "usage": {
-              "display": "83.34%",
-              "value": 83.34,
+              "display": "83.69%",
+              "value": 83.69,
               "unit": "percent"
             }
           },
@@ -3406,8 +3392,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
             },
             "usage": {
-              "display": "16.1%",
-              "value": 16.1,
+              "display": "15.87%",
+              "value": 15.87,
               "unit": "percent"
             }
           },
@@ -3421,8 +3407,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
             },
             "usage": {
-              "display": "0.27%",
-              "value": 0.27,
+              "display": "0.14%",
+              "value": 0.14,
               "unit": "percent"
             }
           }
@@ -3448,23 +3434,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
             },
             "usage": {
-              "display": "99.89%",
-              "value": 99.89,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "ATK",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "local_name": "stat_atk.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
-            },
-            "usage": {
-              "display": "0.06%",
-              "value": 0.06,
+              "display": "99.86%",
+              "value": 99.86,
               "unit": "percent"
             }
           },
@@ -3482,6 +3453,21 @@
               "value": 0.05,
               "unit": "percent"
             }
+          },
+          {
+            "stat": "DEF",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+              "local_name": "stat_def.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
+            },
+            "usage": {
+              "display": "0.04%",
+              "value": 0.04,
+              "unit": "percent"
+            }
           }
         ]
       },
@@ -3493,6 +3479,63 @@
           "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp",
           "local_name": "relic_sphere.webp",
           "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp"
+        },
+        "stats": [
+          {
+            "stat": "HP",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+              "local_name": "stat_hp.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
+            },
+            "usage": {
+              "display": "52.05%",
+              "value": 52.05,
+              "unit": "percent"
+            }
+          },
+          {
+            "stat": "DEF",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
+              "local_name": "stat_def.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
+            },
+            "usage": {
+              "display": "34.98%",
+              "value": 34.98,
+              "unit": "percent"
+            }
+          },
+          {
+            "stat": "ATK",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
+              "local_name": "stat_atk.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
+            },
+            "usage": {
+              "display": "4.25%",
+              "value": 4.25,
+              "unit": "percent"
+            }
+          }
+        ]
+      },
+      {
+        "slot": "Link Rope",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
+          "local_name": "relic_rope.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp"
         },
         "stats": [
           {
@@ -3520,8 +3563,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
             },
             "usage": {
-              "display": "35.6%",
-              "value": 35.6,
+              "display": "40.34%",
+              "value": 40.34,
               "unit": "percent"
             }
           },
@@ -3535,65 +3578,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "4.16%",
-              "value": 4.16,
-              "unit": "percent"
-            }
-          }
-        ]
-      },
-      {
-        "slot": "Link Rope",
-        "icon": {
-          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
-          "provider": "prydwen",
-          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
-          "local_name": "relic_rope.webp",
-          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp"
-        },
-        "stats": [
-          {
-            "stat": "HP",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "local_name": "stat_hp.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
-            },
-            "usage": {
-              "display": "50.9%",
-              "value": 50.9,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "DEF",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp",
-              "local_name": "stat_def.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
-            },
-            "usage": {
-              "display": "41.76%",
-              "value": 41.76,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "ATK",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "local_name": "stat_atk.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
-            },
-            "usage": {
-              "display": "4.99%",
-              "value": 4.99,
+              "display": "5.15%",
+              "value": 5.15,
               "unit": "percent"
             }
           }
@@ -3604,8 +3590,8 @@
       {
         "level": 0,
         "usage": {
-          "display": "74.52%",
-          "value": 74.52,
+          "display": "71.65%",
+          "value": 71.65,
           "unit": "percent"
         },
         "icon": {
@@ -3619,8 +3605,8 @@
       {
         "level": 1,
         "usage": {
-          "display": "9.54%",
-          "value": 9.54,
+          "display": "10.2%",
+          "value": 10.2,
           "unit": "percent"
         },
         "icon": {
@@ -3634,8 +3620,8 @@
       {
         "level": 2,
         "usage": {
-          "display": "13.67%",
-          "value": 13.67,
+          "display": "15.55%",
+          "value": 15.55,
           "unit": "percent"
         },
         "icon": {
@@ -3649,8 +3635,8 @@
       {
         "level": 3,
         "usage": {
-          "display": "0.42%",
-          "value": 0.42,
+          "display": "0.47%",
+          "value": 0.47,
           "unit": "percent"
         },
         "icon": {
@@ -3664,8 +3650,8 @@
       {
         "level": 4,
         "usage": {
-          "display": "0.17%",
-          "value": 0.17,
+          "display": "0.19%",
+          "value": 0.19,
           "unit": "percent"
         },
         "icon": {
@@ -3694,8 +3680,8 @@
       {
         "level": 6,
         "usage": {
-          "display": "1.62%",
-          "value": 1.62,
+          "display": "1.88%",
+          "value": 1.88,
           "unit": "percent"
         },
         "icon": {
@@ -3813,12 +3799,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/aha",
-    "fetched_at": "2026-12-16T13:54:30.787952Z",
-    "last_updated": "November 11, 2026",
+    "fetched_at": "2026-12-26T09:19:40.657138Z",
+    "last_updated": "December 23, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "04bfc766ad64b478a10e69e58226df3146a7ce3e34278499cd856375f514ef38",
+    "html_sha256": "db0b6c3d6595be87c429b8acc155035bd9249b58faae6f7cf89d6d2e42456b3c",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -3837,7 +3823,7 @@
     "element": "Quantum",
     "path": "Elation",
     "version": null,
-    "last_updated": "November 11, 2026",
+    "last_updated": "December 23, 2026",
     "description": null,
     "source_url": "https://www.prydwen.gg/star-rail/characters/aha",
     "nanoka_id": 1511,
@@ -6258,11 +6244,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 3,
-          "application_rate": "1.43%",
+          "rank": 1,
+          "application_rate": "3.78%",
           "performance": {
-            "Avg. cycles": "10.41",
-            "Avg. cycles (E2)": "6.95"
+            "Avg. cycles": "8.9",
+            "Avg. cycles (E2)": "5.37"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -6329,16 +6315,16 @@
             {
               "label": "Avg. cycles",
               "value": {
-                "display": "10.41",
-                "value": 10.41,
+                "display": "8.9",
+                "value": 8.9,
                 "unit": "cycles"
               }
             },
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "6.95",
-                "value": 6.95,
+                "display": "5.37",
+                "value": 5.37,
                 "unit": "cycles"
               }
             }
@@ -6381,11 +6367,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 8,
-          "application_rate": "0.68%",
+          "rank": 3,
+          "application_rate": "0.89%",
           "performance": {
-            "Avg. cycles": "9.6",
-            "Avg. cycles (E2)": "6.73"
+            "Avg. cycles": "9.59",
+            "Avg. cycles (E2)": "5"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -6452,16 +6438,16 @@
             {
               "label": "Avg. cycles",
               "value": {
-                "display": "9.6",
-                "value": 9.6,
+                "display": "9.59",
+                "value": 9.59,
                 "unit": "cycles"
               }
             },
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "6.73",
-                "value": 6.73,
+                "display": "5",
+                "value": 5.0,
                 "unit": "cycles"
               }
             }
@@ -6470,9 +6456,9 @@
         {
           "characters": [
             "Evanescia",
-            "Trailblazer • Elation",
             "Aha",
-            "Huohuo"
+            "Yao Guang",
+            "Pearl"
           ],
           "character_assets": [
             {
@@ -6483,13 +6469,6 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-              "local_name": "trailblazer-elation_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
-            },
-            {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
               "provider": "prydwen",
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
@@ -6497,25 +6476,32 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "local_name": "huohuo_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "local_name": "yao-guang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 18,
-          "application_rate": "0.18%",
+          "rank": 7,
+          "application_rate": "0.41%",
           "performance": {
-            "Avg. cycles": "10.25",
-            "Avg. cycles (E2)": "8.79"
+            "Avg. cycles": "9.51",
+            "Avg. cycles (E2)": "4.93"
           },
           "raw_metrics": {},
           "character_slugs": [
             "evanescia",
-            "trailblazer-elation",
             "aha",
-            "huohuo"
+            "yao-guang",
+            "pearl"
           ],
           "members": [
             {
@@ -6532,16 +6518,126 @@
               }
             },
             {
-              "name": "Trailblazer • Elation",
-              "slug": "trailblazer-elation",
-              "official_id": 8009,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-                "local_name": "trailblazer-elation_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Yao Guang",
+              "slug": "yao-guang",
+              "official_id": 1502,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "local_name": "yao-guang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+              }
+            },
+            {
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "9.51",
+                "value": 9.51,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "4.93",
+                "value": 4.93,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Sparxie",
+            "Aha",
+            "Yao Guang",
+            "Pearl"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+              "local_name": "sparxie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "local_name": "yao-guang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+            }
+          ],
+          "rank": 13,
+          "application_rate": "0.2%",
+          "performance": {
+            "Avg. cycles": "8.95",
+            "Avg. cycles (E2)": "5.29"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "sparxie",
+            "aha",
+            "yao-guang",
+            "pearl"
+          ],
+          "members": [
+            {
+              "name": "Sparxie",
+              "slug": "sparxie",
+              "official_id": 1501,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparxie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+                "local_name": "sparxie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
               }
             },
             {
@@ -6555,6 +6651,142 @@
                 "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
                 "local_name": "aha_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Yao Guang",
+              "slug": "yao-guang",
+              "official_id": 1502,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "local_name": "yao-guang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+              }
+            },
+            {
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "8.95",
+                "value": 8.95,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "5.29",
+                "value": 5.29,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Aha",
+            "Yao Guang",
+            "Huohuo"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "local_name": "yao-guang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "local_name": "huohuo_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+            }
+          ],
+          "rank": 17,
+          "application_rate": "0.14%",
+          "performance": {
+            "Avg. cycles": "10.76",
+            "Avg. cycles (E2)": "8.95"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "aha",
+            "yao-guang",
+            "huohuo"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Yao Guang",
+              "slug": "yao-guang",
+              "official_id": 1502,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "local_name": "yao-guang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
               }
             },
             {
@@ -6575,16 +6807,16 @@
             {
               "label": "Avg. cycles",
               "value": {
-                "display": "10.25",
-                "value": 10.25,
+                "display": "10.76",
+                "value": 10.76,
                 "unit": "cycles"
               }
             },
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "8.79",
-                "value": 8.79,
+                "display": "8.95",
+                "value": 8.95,
                 "unit": "cycles"
               }
             }
@@ -6593,8 +6825,8 @@
         {
           "characters": [
             "Evanescia",
+            "Trailblazer • Elation",
             "Aha",
-            "Yao Guang",
             "Pearl"
           ],
           "character_assets": [
@@ -6606,18 +6838,18 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
             },
             {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "local_name": "trailblazer-elation_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+            },
+            {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
               "provider": "prydwen",
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
               "local_name": "aha_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "local_name": "yao-guang_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
@@ -6627,17 +6859,17 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 26,
-          "application_rate": "0.13%",
+          "rank": 32,
+          "application_rate": "0.08%",
           "performance": {
-            "Avg. cycles": "10.1",
-            "Avg. cycles (E2)": "5.66"
+            "Avg. cycles": "9.62",
+            "Avg. cycles (E2)": "6"
           },
           "raw_metrics": {},
           "character_slugs": [
             "evanescia",
+            "trailblazer-elation",
             "aha",
-            "yao-guang",
             "pearl"
           ],
           "members": [
@@ -6655,6 +6887,19 @@
               }
             },
             {
+              "name": "Trailblazer • Elation",
+              "slug": "trailblazer-elation",
+              "official_id": 8009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "local_name": "trailblazer-elation_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+              }
+            },
+            {
               "name": "Aha",
               "slug": "aha",
               "official_id": 1511,
@@ -6665,19 +6910,6 @@
                 "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
                 "local_name": "aha_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-              }
-            },
-            {
-              "name": "Yao Guang",
-              "slug": "yao-guang",
-              "official_id": 1502,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "local_name": "yao-guang_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
               }
             },
             {
@@ -6698,16 +6930,16 @@
             {
               "label": "Avg. cycles",
               "value": {
-                "display": "10.1",
-                "value": 10.1,
+                "display": "9.62",
+                "value": 9.62,
                 "unit": "cycles"
               }
             },
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "5.66",
-                "value": 5.66,
+                "display": "6",
+                "value": 6.0,
                 "unit": "cycles"
               }
             }
@@ -6750,11 +6982,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 47,
+          "rank": 38,
           "application_rate": "0.07%",
           "performance": {
-            "Avg. cycles": "11.5",
-            "Avg. cycles (E2)": "8.81"
+            "Avg. cycles": "10.78",
+            "Avg. cycles (E2)": "6.71"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -6821,16 +7053,16 @@
             {
               "label": "Avg. cycles",
               "value": {
-                "display": "11.5",
-                "value": 11.5,
+                "display": "10.78",
+                "value": 10.78,
                 "unit": "cycles"
               }
             },
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "8.81",
-                "value": 8.81,
+                "display": "6.71",
+                "value": 6.71,
                 "unit": "cycles"
               }
             }
@@ -6838,141 +7070,25 @@
         },
         {
           "characters": [
-            "Silver Wolf • Lv. 999",
-            "Sparxie",
+            "Aventurine Waveflair",
+            "Ashveil",
             "Aha",
-            "Hyacine"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "local_name": "silver-wolf-lv-999_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "local_name": "sparxie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "local_name": "aha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "local_name": "hyacine_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-            }
-          ],
-          "rank": 47,
-          "application_rate": "0.07%",
-          "performance": {
-            "Avg. cycles": "10.67",
-            "Avg. cycles (E2)": "10.22"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "silver-wolf-lv-999",
-            "sparxie",
-            "aha",
-            "hyacine"
-          ],
-          "members": [
-            {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-              }
-            },
-            {
-              "name": "Sparxie",
-              "slug": "sparxie",
-              "official_id": 1501,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparxie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "local_name": "sparxie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-              }
-            },
-            {
-              "name": "Aha",
-              "slug": "aha",
-              "official_id": 1511,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "local_name": "aha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-              }
-            },
-            {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "10.67",
-                "value": 10.67,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "10.22",
-                "value": 10.22,
-                "unit": "cycles"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Silver Wolf • Lv. 999",
-            "Aha",
-            "Yao Guang",
             "Dan Heng • Permansor Terrae"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "local_name": "silver-wolf-lv-999_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "local_name": "aventurine-waveflair_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "local_name": "ashveil_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
@@ -6980,13 +7096,6 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
               "local_name": "aha_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "local_name": "yao-guang_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
@@ -6996,31 +7105,44 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 52,
-          "application_rate": "0.06%",
+          "rank": 48,
+          "application_rate": "0.04%",
           "performance": {
-            "Avg. cycles": "11.2",
-            "Avg. cycles (E2)": "10.79"
+            "Avg. cycles": "8.6",
+            "Avg. cycles (E2)": "5.05"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "silver-wolf-lv-999",
+            "aventurine-waveflair",
+            "ashveil",
             "aha",
-            "yao-guang",
             "dan-heng-permansor-terrae"
           ],
           "members": [
             {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "name": "Aventurine Waveflair",
+              "slug": "aventurine-waveflair",
+              "official_id": 1513,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine-waveflair",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "local_name": "aventurine-waveflair_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+              }
+            },
+            {
+              "name": "Ashveil",
+              "slug": "ashveil",
+              "official_id": 1504,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "local_name": "ashveil_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
               }
             },
             {
@@ -7034,19 +7156,6 @@
                 "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
                 "local_name": "aha_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-              }
-            },
-            {
-              "name": "Yao Guang",
-              "slug": "yao-guang",
-              "official_id": 1502,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "local_name": "yao-guang_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
               }
             },
             {
@@ -7067,16 +7176,16 @@
             {
               "label": "Avg. cycles",
               "value": {
-                "display": "11.2",
-                "value": 11.2,
+                "display": "8.6",
+                "value": 8.6,
                 "unit": "cycles"
               }
             },
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "10.79",
-                "value": 10.79,
+                "display": "5.05",
+                "value": 5.05,
                 "unit": "cycles"
               }
             }
@@ -7084,18 +7193,18 @@
         },
         {
           "characters": [
-            "Silver Wolf • Lv. 999",
+            "Trailblazer • Elation",
             "Aha",
             "Yao Guang",
-            "Huohuo"
+            "Pearl"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "local_name": "silver-wolf-lv-999_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "local_name": "trailblazer-elation_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
@@ -7112,38 +7221,38 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "local_name": "huohuo_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 60,
+          "rank": 48,
           "application_rate": "0.04%",
           "performance": {
-            "Avg. cycles": "10",
-            "Avg. cycles (E2)": "9.64"
+            "Avg. cycles": "8",
+            "Avg. cycles (E2)": "5.31"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "silver-wolf-lv-999",
+            "trailblazer-elation",
             "aha",
             "yao-guang",
-            "huohuo"
+            "pearl"
           ],
           "members": [
             {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "name": "Trailblazer • Elation",
+              "slug": "trailblazer-elation",
+              "official_id": 8009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "local_name": "trailblazer-elation_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
               }
             },
             {
@@ -7173,16 +7282,139 @@
               }
             },
             {
-              "name": "Huohuo",
-              "slug": "huohuo",
-              "official_id": 1217,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "local_name": "huohuo_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "8",
+                "value": 8.0,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "5.31",
+                "value": 5.31,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Aventurine Waveflair",
+            "Aha",
+            "Yao Guang",
+            "Pearl"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "local_name": "aventurine-waveflair_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "local_name": "yao-guang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+            }
+          ],
+          "rank": 55,
+          "application_rate": "0.03%",
+          "performance": {
+            "Avg. cycles": "10",
+            "Avg. cycles (E2)": "6.22"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "aventurine-waveflair",
+            "aha",
+            "yao-guang",
+            "pearl"
+          ],
+          "members": [
+            {
+              "name": "Aventurine Waveflair",
+              "slug": "aventurine-waveflair",
+              "official_id": 1513,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine-waveflair",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "local_name": "aventurine-waveflair_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+              }
+            },
+            {
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Yao Guang",
+              "slug": "yao-guang",
+              "official_id": 1502,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "local_name": "yao-guang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+              }
+            },
+            {
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
               }
             }
           ],
@@ -7198,254 +7430,8 @@
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "9.64",
-                "value": 9.64,
-                "unit": "cycles"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Sparxie",
-            "Aha",
-            "Yao Guang",
-            "Pearl"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "local_name": "sparxie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "local_name": "aha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "local_name": "yao-guang_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-              "local_name": "pearl_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
-            }
-          ],
-          "rank": 60,
-          "application_rate": "0.04%",
-          "performance": {
-            "Avg. cycles": "11.75",
-            "Avg. cycles (E2)": "5.47"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "sparxie",
-            "aha",
-            "yao-guang",
-            "pearl"
-          ],
-          "members": [
-            {
-              "name": "Sparxie",
-              "slug": "sparxie",
-              "official_id": 1501,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparxie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "local_name": "sparxie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-              }
-            },
-            {
-              "name": "Aha",
-              "slug": "aha",
-              "official_id": 1511,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "local_name": "aha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-              }
-            },
-            {
-              "name": "Yao Guang",
-              "slug": "yao-guang",
-              "official_id": 1502,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "local_name": "yao-guang_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-              }
-            },
-            {
-              "name": "Pearl",
-              "slug": "pearl",
-              "official_id": 1503,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-                "local_name": "pearl_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "11.75",
-                "value": 11.75,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "5.47",
-                "value": 5.47,
-                "unit": "cycles"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Silver Wolf • Lv. 999",
-            "Sparxie",
-            "Aha",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "local_name": "silver-wolf-lv-999_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "local_name": "sparxie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "local_name": "aha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 60,
-          "application_rate": "0.04%",
-          "performance": {
-            "Avg. cycles": "11.75",
-            "Avg. cycles (E2)": "7.83"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "silver-wolf-lv-999",
-            "sparxie",
-            "aha",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-              }
-            },
-            {
-              "name": "Sparxie",
-              "slug": "sparxie",
-              "official_id": 1501,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparxie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "local_name": "sparxie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-              }
-            },
-            {
-              "name": "Aha",
-              "slug": "aha",
-              "official_id": 1511,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "local_name": "aha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "11.75",
-                "value": 11.75,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "7.83",
-                "value": 7.83,
+                "display": "6.22",
+                "value": 6.22,
                 "unit": "cycles"
               }
             }
@@ -7454,7 +7440,7 @@
       ],
       "source_file": null,
       "source_path": "embedded.teams.moc",
-      "phase": "4.6.1 — Survival of the Fittest"
+      "phase": "4.7.1 — Echo of Darkness"
     },
     {
       "mode": "pf",
@@ -7500,8 +7486,8 @@
           "rank": 1,
           "application_rate": "10.68%",
           "performance": {
-            "Avg. score": "39416",
-            "Avg. score (E2)": "39981"
+            "Avg. score": "39456",
+            "Avg. score (E2)": "39970"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -7568,16 +7554,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "39416",
-                "value": 39416.0,
+                "display": "39456",
+                "value": 39456.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "39981",
-                "value": 39981.0,
+                "display": "39970",
+                "value": 39970.0,
                 "unit": "score"
               }
             }
@@ -7621,10 +7607,10 @@
             }
           ],
           "rank": 3,
-          "application_rate": "3.45%",
+          "application_rate": "3.52%",
           "performance": {
-            "Avg. score": "39199",
-            "Avg. score (E2)": "39954"
+            "Avg. score": "39177",
+            "Avg. score (E2)": "39966"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -7691,16 +7677,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "39199",
-                "value": 39199.0,
+                "display": "39177",
+                "value": 39177.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "39954",
-                "value": 39954.0,
+                "display": "39966",
+                "value": 39966.0,
                 "unit": "score"
               }
             }
@@ -7744,10 +7730,10 @@
             }
           ],
           "rank": 5,
-          "application_rate": "2.39%",
+          "application_rate": "2.62%",
           "performance": {
-            "Avg. score": "39828",
-            "Avg. score (E2)": "39997"
+            "Avg. score": "39728",
+            "Avg. score (E2)": "39996"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -7814,16 +7800,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "39828",
-                "value": 39828.0,
+                "display": "39728",
+                "value": 39728.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "39997",
-                "value": 39997.0,
+                "display": "39996",
+                "value": 39996.0,
                 "unit": "score"
               }
             }
@@ -7866,11 +7852,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 17,
-          "application_rate": "0.58%",
+          "rank": 14,
+          "application_rate": "0.59%",
           "performance": {
-            "Avg. score": "39848",
-            "Avg. score (E2)": "39922"
+            "Avg. score": "39898",
+            "Avg. score (E2)": "39955"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -7937,139 +7923,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "39848",
-                "value": 39848.0,
+                "display": "39898",
+                "value": 39898.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "39922",
-                "value": 39922.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Silver Wolf • Lv. 999",
-            "Trailblazer • Elation",
-            "Aha",
-            "Pearl"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "local_name": "silver-wolf-lv-999_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-              "local_name": "trailblazer-elation_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "local_name": "aha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-              "local_name": "pearl_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
-            }
-          ],
-          "rank": 24,
-          "application_rate": "0.3%",
-          "performance": {
-            "Avg. score": "33372",
-            "Avg. score (E2)": "39904"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "silver-wolf-lv-999",
-            "trailblazer-elation",
-            "aha",
-            "pearl"
-          ],
-          "members": [
-            {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Elation",
-              "slug": "trailblazer-elation",
-              "official_id": 8009,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-                "local_name": "trailblazer-elation_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
-              }
-            },
-            {
-              "name": "Aha",
-              "slug": "aha",
-              "official_id": 1511,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "local_name": "aha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-              }
-            },
-            {
-              "name": "Pearl",
-              "slug": "pearl",
-              "official_id": 1503,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-                "local_name": "pearl_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "33372",
-                "value": 33372.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "39904",
-                "value": 39904.0,
+                "display": "39955",
+                "value": 39955.0,
                 "unit": "score"
               }
             }
@@ -8112,10 +7975,10 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
             }
           ],
-          "rank": 27,
-          "application_rate": "0.26%",
+          "rank": 18,
+          "application_rate": "0.4%",
           "performance": {
-            "Avg. score": "40000",
+            "Avg. score": "39831",
             "Avg. score (E2)": "40000"
           },
           "raw_metrics": {},
@@ -8183,8 +8046,8 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "40000",
-                "value": 40000.0,
+                "display": "39831",
+                "value": 39831.0,
                 "unit": "score"
               }
             },
@@ -8193,6 +8056,129 @@
               "value": {
                 "display": "40000",
                 "value": 40000.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Trailblazer • Elation",
+            "Aha",
+            "Pearl"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "local_name": "trailblazer-elation_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+            }
+          ],
+          "rank": 26,
+          "application_rate": "0.3%",
+          "performance": {
+            "Avg. score": "33798",
+            "Avg. score (E2)": "39970"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "trailblazer-elation",
+            "aha",
+            "pearl"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Elation",
+              "slug": "trailblazer-elation",
+              "official_id": 8009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "local_name": "trailblazer-elation_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+              }
+            },
+            {
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "33798",
+                "value": 33798.0,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "39970",
+                "value": 39970.0,
                 "unit": "score"
               }
             }
@@ -8235,11 +8221,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 31,
-          "application_rate": "0.22%",
+          "rank": 30,
+          "application_rate": "0.26%",
           "performance": {
-            "Avg. score": "32016",
-            "Avg. score (E2)": "37669"
+            "Avg. score": "32222",
+            "Avg. score (E2)": "37856"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -8306,16 +8292,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "32016",
-                "value": 32016.0,
+                "display": "32222",
+                "value": 32222.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "37669",
-                "value": 37669.0,
+                "display": "37856",
+                "value": 37856.0,
                 "unit": "score"
               }
             }
@@ -8358,11 +8344,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 33,
-          "application_rate": "0.21%",
+          "rank": 32,
+          "application_rate": "0.23%",
           "performance": {
-            "Avg. score": "34658",
-            "Avg. score (E2)": "37929"
+            "Avg. score": "34519",
+            "Avg. score (E2)": "37139"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -8429,16 +8415,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "34658",
-                "value": 34658.0,
+                "display": "34519",
+                "value": 34519.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "37929",
-                "value": 37929.0,
+                "display": "37139",
+                "value": 37139.0,
                 "unit": "score"
               }
             }
@@ -8447,9 +8433,9 @@
         {
           "characters": [
             "Evanescia",
+            "Trailblazer • Elation",
             "Aha",
-            "Yao Guang",
-            "Huohuo"
+            "Pearl"
           ],
           "character_assets": [
             {
@@ -8460,6 +8446,13 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
             },
             {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "local_name": "trailblazer-elation_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+            },
+            {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
               "provider": "prydwen",
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
@@ -8467,32 +8460,25 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "local_name": "yao-guang_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "local_name": "huohuo_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 33,
-          "application_rate": "0.21%",
+          "rank": 32,
+          "application_rate": "0.23%",
           "performance": {
-            "Avg. score": "33245",
-            "Avg. score (E2)": "38546"
+            "Avg. score": "36459",
+            "Avg. score (E2)": "39919"
           },
           "raw_metrics": {},
           "character_slugs": [
             "evanescia",
+            "trailblazer-elation",
             "aha",
-            "yao-guang",
-            "huohuo"
+            "pearl"
           ],
           "members": [
             {
@@ -8509,6 +8495,19 @@
               }
             },
             {
+              "name": "Trailblazer • Elation",
+              "slug": "trailblazer-elation",
+              "official_id": 8009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "local_name": "trailblazer-elation_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+              }
+            },
+            {
               "name": "Aha",
               "slug": "aha",
               "official_id": 1511,
@@ -8522,29 +8521,16 @@
               }
             },
             {
-              "name": "Yao Guang",
-              "slug": "yao-guang",
-              "official_id": 1502,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "local_name": "yao-guang_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-              }
-            },
-            {
-              "name": "Huohuo",
-              "slug": "huohuo",
-              "official_id": 1217,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "local_name": "huohuo_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
               }
             }
           ],
@@ -8552,16 +8538,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "33245",
-                "value": 33245.0,
+                "display": "36459",
+                "value": 36459.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "38546",
-                "value": 38546.0,
+                "display": "39919",
+                "value": 39919.0,
                 "unit": "score"
               }
             }
@@ -8604,11 +8590,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 35,
-          "application_rate": "0.18%",
+          "rank": 34,
+          "application_rate": "0.21%",
           "performance": {
-            "Avg. score": "36826",
-            "Avg. score (E2)": "39985"
+            "Avg. score": "38062",
+            "Avg. score (E2)": "39784"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -8675,16 +8661,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "36826",
-                "value": 36826.0,
+                "display": "38062",
+                "value": 38062.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "39985",
-                "value": 39985.0,
+                "display": "39784",
+                "value": 39784.0,
                 "unit": "score"
               }
             }
@@ -8737,9 +8723,9 @@
             }
           ],
           "rank": 2,
-          "application_rate": "10.48%",
+          "application_rate": "10.39%",
           "performance": {
-            "Avg. score": "3766",
+            "Avg. score": "3765",
             "Avg. score (E2)": "3850"
           },
           "raw_metrics": {},
@@ -8807,8 +8793,8 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3766",
-                "value": 3766.0,
+                "display": "3765",
+                "value": 3765.0,
                 "unit": "score"
               }
             },
@@ -8862,8 +8848,8 @@
           "rank": 5,
           "application_rate": "3.41%",
           "performance": {
-            "Avg. score": "3715",
-            "Avg. score (E2)": "3840"
+            "Avg. score": "3712",
+            "Avg. score (E2)": "3838"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -8930,16 +8916,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3715",
-                "value": 3715.0,
+                "display": "3712",
+                "value": 3712.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3840",
-                "value": 3840.0,
+                "display": "3838",
+                "value": 3838.0,
                 "unit": "score"
               }
             }
@@ -8983,9 +8969,9 @@
             }
           ],
           "rank": 7,
-          "application_rate": "2.13%",
+          "application_rate": "2.08%",
           "performance": {
-            "Avg. score": "3784",
+            "Avg. score": "3782",
             "Avg. score (E2)": "3877"
           },
           "raw_metrics": {},
@@ -9053,8 +9039,8 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3784",
-                "value": 3784.0,
+                "display": "3782",
+                "value": 3782.0,
                 "unit": "score"
               }
             },
@@ -9105,11 +9091,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 16,
+          "rank": 17,
           "application_rate": "0.68%",
           "performance": {
-            "Avg. score": "3752",
-            "Avg. score (E2)": "3830"
+            "Avg. score": "3755",
+            "Avg. score (E2)": "3838"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -9176,16 +9162,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3752",
-                "value": 3752.0,
+                "display": "3755",
+                "value": 3755.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3830",
-                "value": 3830.0,
+                "display": "3838",
+                "value": 3838.0,
                 "unit": "score"
               }
             }
@@ -9228,11 +9214,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 19,
-          "application_rate": "0.57%",
+          "rank": 18,
+          "application_rate": "0.61%",
           "performance": {
-            "Avg. score": "3608",
-            "Avg. score (E2)": "3688"
+            "Avg. score": "3603",
+            "Avg. score (E2)": "3686"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -9299,16 +9285,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3608",
-                "value": 3608.0,
+                "display": "3603",
+                "value": 3603.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3688",
-                "value": 3688.0,
+                "display": "3686",
+                "value": 3686.0,
                 "unit": "score"
               }
             }
@@ -9351,11 +9337,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 32,
-          "application_rate": "0.34%",
+          "rank": 29,
+          "application_rate": "0.37%",
           "performance": {
-            "Avg. score": "3617",
-            "Avg. score (E2)": "3790"
+            "Avg. score": "3635",
+            "Avg. score (E2)": "3791"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -9422,16 +9408,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3617",
-                "value": 3617.0,
+                "display": "3635",
+                "value": 3635.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3790",
-                "value": 3790.0,
+                "display": "3791",
+                "value": 3791.0,
                 "unit": "score"
               }
             }
@@ -9474,11 +9460,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 35,
-          "application_rate": "0.3%",
+          "rank": 34,
+          "application_rate": "0.34%",
           "performance": {
-            "Avg. score": "3618",
-            "Avg. score (E2)": "3700"
+            "Avg. score": "3622",
+            "Avg. score (E2)": "3706"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -9545,16 +9531,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3618",
-                "value": 3618.0,
+                "display": "3622",
+                "value": 3622.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3700",
-                "value": 3700.0,
+                "display": "3706",
+                "value": 3706.0,
                 "unit": "score"
               }
             }
@@ -9597,11 +9583,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 43,
-          "application_rate": "0.23%",
+          "rank": 36,
+          "application_rate": "0.31%",
           "performance": {
-            "Avg. score": "3628",
-            "Avg. score (E2)": "3744"
+            "Avg. score": "3642",
+            "Avg. score (E2)": "3736"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -9668,16 +9654,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3628",
-                "value": 3628.0,
+                "display": "3642",
+                "value": 3642.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3744",
-                "value": 3744.0,
+                "display": "3736",
+                "value": 3736.0,
                 "unit": "score"
               }
             }
@@ -9720,11 +9706,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 43,
-          "application_rate": "0.23%",
+          "rank": 42,
+          "application_rate": "0.24%",
           "performance": {
-            "Avg. score": "3705",
-            "Avg. score (E2)": "3804"
+            "Avg. score": "3707",
+            "Avg. score (E2)": "3809"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -9791,16 +9777,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3705",
-                "value": 3705.0,
+                "display": "3707",
+                "value": 3707.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3804",
-                "value": 3804.0,
+                "display": "3809",
+                "value": 3809.0,
                 "unit": "score"
               }
             }
@@ -9843,11 +9829,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 48,
-          "application_rate": "0.2%",
+          "rank": 45,
+          "application_rate": "0.21%",
           "performance": {
-            "Avg. score": "3571",
-            "Avg. score (E2)": "3667"
+            "Avg. score": "3578",
+            "Avg. score (E2)": "3673"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -9914,16 +9900,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3571",
-                "value": 3571.0,
+                "display": "3578",
+                "value": 3578.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3667",
-                "value": 3667.0,
+                "display": "3673",
+                "value": 3673.0,
                 "unit": "score"
               }
             }
@@ -9976,10 +9962,10 @@
             }
           ],
           "rank": 1,
-          "application_rate": "11.15%",
+          "application_rate": "11.61%",
           "performance": {
             "Avg. score": "2.51",
-            "Avg. score (E2)": "0.2"
+            "Avg. score (E2)": "0.22"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -10054,8 +10040,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "0.2",
-                "value": 0.2,
+                "display": "0.22",
+                "value": 0.22,
                 "unit": "score"
               }
             }
@@ -10099,10 +10085,10 @@
             }
           ],
           "rank": 3,
-          "application_rate": "3.02%",
+          "application_rate": "3.04%",
           "performance": {
-            "Avg. score": "2.57",
-            "Avg. score (E2)": "0.12"
+            "Avg. score": "2.56",
+            "Avg. score (E2)": "0.13"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -10169,16 +10155,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "2.57",
-                "value": 2.57,
+                "display": "2.56",
+                "value": 2.56,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "0.12",
-                "value": 0.12,
+                "display": "0.13",
+                "value": 0.13,
                 "unit": "score"
               }
             }
@@ -10222,10 +10208,10 @@
             }
           ],
           "rank": 8,
-          "application_rate": "1.34%",
+          "application_rate": "1.5%",
           "performance": {
-            "Avg. score": "2.68",
-            "Avg. score (E2)": "0.22"
+            "Avg. score": "2.67",
+            "Avg. score (E2)": "0.26"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -10292,16 +10278,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "2.68",
-                "value": 2.68,
+                "display": "2.67",
+                "value": 2.67,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "0.22",
-                "value": 0.22,
+                "display": "0.26",
+                "value": 0.26,
                 "unit": "score"
               }
             }
@@ -10345,10 +10331,10 @@
             }
           ],
           "rank": 11,
-          "application_rate": "0.87%",
+          "application_rate": "0.83%",
           "performance": {
-            "Avg. score": "1.8",
-            "Avg. score (E2)": "0.22"
+            "Avg. score": "1.96",
+            "Avg. score (E2)": "0.12"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -10415,16 +10401,262 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "1.8",
-                "value": 1.8,
+                "display": "1.96",
+                "value": 1.96,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "0.22",
-                "value": 0.22,
+                "display": "0.12",
+                "value": 0.12,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Silver Wolf • Lv. 999",
+            "Trailblazer • Elation",
+            "Aha",
+            "Pearl"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+              "local_name": "trailblazer-elation_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+            }
+          ],
+          "rank": 25,
+          "application_rate": "0.31%",
+          "performance": {
+            "Avg. score": "4.19",
+            "Avg. score (E2)": "0.51"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "silver-wolf-lv-999",
+            "trailblazer-elation",
+            "aha",
+            "pearl"
+          ],
+          "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Elation",
+              "slug": "trailblazer-elation",
+              "official_id": 8009,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
+                "local_name": "trailblazer-elation_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
+              }
+            },
+            {
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "4.19",
+                "value": 4.19,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "0.51",
+                "value": 0.51,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Aventurine Waveflair",
+            "Aha",
+            "Yao Guang",
+            "Pearl"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "local_name": "aventurine-waveflair_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "local_name": "yao-guang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "local_name": "pearl_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+            }
+          ],
+          "rank": 28,
+          "application_rate": "0.29%",
+          "performance": {
+            "Avg. score": "2.68",
+            "Avg. score (E2)": "0.86"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "aventurine-waveflair",
+            "aha",
+            "yao-guang",
+            "pearl"
+          ],
+          "members": [
+            {
+              "name": "Aventurine Waveflair",
+              "slug": "aventurine-waveflair",
+              "official_id": 1513,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine-waveflair",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "local_name": "aventurine-waveflair_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+              }
+            },
+            {
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Yao Guang",
+              "slug": "yao-guang",
+              "official_id": 1502,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "local_name": "yao-guang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+              }
+            },
+            {
+              "name": "Pearl",
+              "slug": "pearl",
+              "official_id": 1503,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "local_name": "pearl_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "2.68",
+                "value": 2.68,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "0.86",
+                "value": 0.86,
                 "unit": "score"
               }
             }
@@ -10467,11 +10699,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 25,
-          "application_rate": "0.32%",
+          "rank": 31,
+          "application_rate": "0.26%",
           "performance": {
-            "Avg. score": "4.41",
-            "Avg. score (E2)": "3.06"
+            "Avg. score": "4.51",
+            "Avg. score (E2)": "2.86"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -10538,16 +10770,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "4.41",
-                "value": 4.41,
+                "display": "4.51",
+                "value": 4.51,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3.06",
-                "value": 3.06,
+                "display": "2.86",
+                "value": 2.86,
                 "unit": "score"
               }
             }
@@ -10556,9 +10788,9 @@
         {
           "characters": [
             "Silver Wolf • Lv. 999",
-            "Trailblazer • Elation",
             "Aha",
-            "Pearl"
+            "Yao Guang",
+            "Dan Heng • Permansor Terrae"
           ],
           "character_assets": [
             {
@@ -10567,129 +10799,6 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
               "local_name": "silver-wolf-lv-999_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-              "local_name": "trailblazer-elation_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "local_name": "aha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-              "local_name": "pearl_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
-            }
-          ],
-          "rank": 27,
-          "application_rate": "0.3%",
-          "performance": {
-            "Avg. score": "4.15",
-            "Avg. score (E2)": "0.55"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "silver-wolf-lv-999",
-            "trailblazer-elation",
-            "aha",
-            "pearl"
-          ],
-          "members": [
-            {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Elation",
-              "slug": "trailblazer-elation",
-              "official_id": 8009,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-                "local_name": "trailblazer-elation_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
-              }
-            },
-            {
-              "name": "Aha",
-              "slug": "aha",
-              "official_id": 1511,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "local_name": "aha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-              }
-            },
-            {
-              "name": "Pearl",
-              "slug": "pearl",
-              "official_id": 1503,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-                "local_name": "pearl_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "4.15",
-                "value": 4.15,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "0.55",
-                "value": 0.55,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Aventurine Waveflair",
-            "Aha",
-            "Yao Guang",
-            "Pearl"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
-              "local_name": "aventurine-waveflair_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
@@ -10706,38 +10815,38 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-              "local_name": "pearl_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "local_name": "dan-heng-permansor-terrae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 30,
-          "application_rate": "0.27%",
+          "rank": 38,
+          "application_rate": "0.21%",
           "performance": {
-            "Avg. score": "2.65",
-            "Avg. score (E2)": "1.14"
+            "Avg. score": "5.06",
+            "Avg. score (E2)": "2.43"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "aventurine-waveflair",
+            "silver-wolf-lv-999",
             "aha",
             "yao-guang",
-            "pearl"
+            "dan-heng-permansor-terrae"
           ],
           "members": [
             {
-              "name": "Aventurine Waveflair",
-              "slug": "aventurine-waveflair",
-              "official_id": 1513,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine-waveflair",
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
-                "local_name": "aventurine-waveflair_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
               }
             },
             {
@@ -10767,16 +10876,16 @@
               }
             },
             {
-              "name": "Pearl",
-              "slug": "pearl",
-              "official_id": 1503,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/pearl",
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp",
-                "local_name": "pearl_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
               }
             }
           ],
@@ -10784,16 +10893,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "2.65",
-                "value": 2.65,
+                "display": "5.06",
+                "value": 5.06,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "1.14",
-                "value": 1.14,
+                "display": "2.43",
+                "value": 2.43,
                 "unit": "score"
               }
             }
@@ -10836,11 +10945,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/pearl_icon.webp"
             }
           ],
-          "rank": 46,
-          "application_rate": "0.15%",
+          "rank": 52,
+          "application_rate": "0.14%",
           "performance": {
-            "Avg. score": "3.62",
-            "Avg. score (E2)": "1.19"
+            "Avg. score": "3.45",
+            "Avg. score (E2)": "0.91"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -10907,139 +11016,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3.62",
-                "value": 3.62,
+                "display": "3.45",
+                "value": 3.45,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "1.19",
-                "value": 1.19,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Sparxie",
-            "Aha",
-            "Yao Guang",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "local_name": "sparxie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "local_name": "aha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "local_name": "yao-guang_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 49,
-          "application_rate": "0.14%",
-          "performance": {
-            "Avg. score": "2.7",
-            "Avg. score (E2)": "1.5"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "sparxie",
-            "aha",
-            "yao-guang",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "Sparxie",
-              "slug": "sparxie",
-              "official_id": 1501,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparxie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "local_name": "sparxie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-              }
-            },
-            {
-              "name": "Aha",
-              "slug": "aha",
-              "official_id": 1511,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "local_name": "aha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-              }
-            },
-            {
-              "name": "Yao Guang",
-              "slug": "yao-guang",
-              "official_id": 1502,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "local_name": "yao-guang_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "2.7",
-                "value": 2.7,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "1.5",
-                "value": 1.5,
+                "display": "0.91",
+                "value": 0.91,
                 "unit": "score"
               }
             }
@@ -11050,7 +11036,7 @@
             "Aventurine Waveflair",
             "Ashveil",
             "Aha",
-            "Dan Heng • Permansor Terrae"
+            "Hyacine"
           ],
           "character_assets": [
             {
@@ -11075,25 +11061,25 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 49,
-          "application_rate": "0.14%",
+          "rank": 55,
+          "application_rate": "0.12%",
           "performance": {
-            "Avg. score": "2.83",
-            "Avg. score (E2)": "0.79"
+            "Avg. score": "2.47",
+            "Avg. score (E2)": "1.09"
           },
           "raw_metrics": {},
           "character_slugs": [
             "aventurine-waveflair",
             "ashveil",
             "aha",
-            "dan-heng-permansor-terrae"
+            "hyacine"
           ],
           "members": [
             {
@@ -11136,16 +11122,16 @@
               }
             },
             {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
               }
             }
           ],
@@ -11153,16 +11139,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "2.83",
-                "value": 2.83,
+                "display": "2.47",
+                "value": 2.47,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "0.79",
-                "value": 0.79,
+                "display": "1.09",
+                "value": 1.09,
                 "unit": "score"
               }
             }

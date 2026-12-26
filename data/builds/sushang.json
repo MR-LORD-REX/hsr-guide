@@ -1,52 +1,52 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/sushang",
-    "fetched_at": "2026-12-16T14:00:00.976657Z",
+    "fetched_at": "2026-12-26T09:23:56.099524Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "b498e6d64866d0a65137ce48d523b6f22f1204fc351e80681400fc36b519e50f",
+    "content_sha256": "396bcc9a78aa014da225202ddaf6f378ef34b3ed72cced9f83b9c2aa13d6edb8",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
   "diagnostics": [],
   "nanoka": {
-    "version": "4.7",
+    "version": "4.8",
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-16T14:00:02.561843Z",
+        "fetched_at": "2026-12-26T09:23:56.111592Z",
         "updated_on": null,
-        "content_sha256": "dfdd0e5922167ec99c92c6cd249eac7f7508fd9ac482f5b46331b81e20d4eaa6",
+        "content_sha256": "a35e67efca979e80201ec64f236d8361049ed46bbe2ee56ce51726f098421ddf",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/character.json",
-        "fetched_at": "2026-12-16T14:00:02.786946Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/character.json",
+        "fetched_at": "2026-12-26T09:23:56.613060Z",
         "updated_on": null,
-        "content_sha256": "cbfdf3e5cee794e0ca9549d98dc9a8e35164dd8ab9ae5fab424af7e8cb43a976",
+        "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/lightcone.json",
-        "fetched_at": "2026-12-16T14:00:03.278068Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
+        "fetched_at": "2026-12-26T09:23:57.119056Z",
         "updated_on": null,
-        "content_sha256": "7cb7aefe5743ef07b994d4e7d7597dcb634b0205c5aa8c6338a2289bc154d845",
+        "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/relicset.json",
-        "fetched_at": "2026-12-16T14:00:03.783797Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
+        "fetched_at": "2026-12-26T09:23:57.617879Z",
         "updated_on": null,
-        "content_sha256": "3addc93e5d779671b27d6f78468d04bc127cfd793b096ff2aaac2feada405f94",
+        "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
         "extraction": "json"
       }
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-16T14:00:00.976657Z",
+  "generated_at": "2026-12-26T09:23:56.099524Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1041,17 +1041,363 @@
     ]
   },
   "analytics": {
-    "available": false,
-    "unavailable_reason": "Sushang usage statistics aren't available yet.",
-    "sample_size": null,
+    "available": true,
+    "unavailable_reason": null,
+    "sample_size": 2,
     "sample_scope": "source_snapshot",
-    "modes": [],
+    "modes": [
+      {
+        "mode": "moc",
+        "label": "Memory of Chaos",
+        "phase": "4.7.1 — Echo of Darkness",
+        "sample_size": 1,
+        "partners": null
+      },
+      {
+        "mode": "pf",
+        "label": "Pure Fiction",
+        "phase": "4.7.1 — Fiction Made Truth",
+        "sample_size": 1,
+        "partners": null
+      },
+      {
+        "mode": "as",
+        "label": "Apocalyptic Shadow",
+        "phase": "4.7.1 — Navigator's Netherveil",
+        "sample_size": null,
+        "partners": null
+      },
+      {
+        "mode": "aa",
+        "label": "Anomaly Arbitration",
+        "phase": "4.7.1 — Hidden Stage",
+        "sample_size": null,
+        "partners": null
+      }
+    ],
     "equipment_scope": "combined",
-    "light_cones": [],
-    "relic_sets": [],
-    "planar_sets": [],
-    "main_stats": [],
-    "eidolons": []
+    "light_cones": [
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Sailing Towards A Second Life",
+              "slug": null,
+              "official_id": 23027,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/sailing-towards-a-second-life_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/sailing-towards-a-second-life_icon.webp",
+                "local_name": "sailing-towards-a-second-life_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/sailing-towards-a-second-life_icon.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "100%",
+          "value": 100.0,
+          "unit": "percent"
+        },
+        "label": null
+      }
+    ],
+    "relic_sets": [
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Iron Cavalry Against the Scourge",
+              "slug": null,
+              "official_id": 119,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/iron-cavalry-against-the-scourge.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/iron-cavalry-against-the-scourge.webp",
+                "local_name": "iron-cavalry-against-the-scourge.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/iron-cavalry-against-the-scourge.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "100%",
+          "value": 100.0,
+          "unit": "percent"
+        },
+        "label": null
+      }
+    ],
+    "planar_sets": [
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Forge of the Kalpagni Lantern",
+              "slug": null,
+              "official_id": 316,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/forge-of-the-kalpagni-lantern.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/forge-of-the-kalpagni-lantern.webp",
+                "local_name": "forge-of-the-kalpagni-lantern.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/forge-of-the-kalpagni-lantern.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "100%",
+          "value": 100.0,
+          "unit": "percent"
+        },
+        "label": null
+      }
+    ],
+    "main_stats": [
+      {
+        "slot": "Body",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp",
+          "local_name": "relic_body.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_body.webp"
+        },
+        "stats": [
+          {
+            "stat": "HP",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+              "local_name": "stat_hp.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
+            },
+            "usage": {
+              "display": "66.67%",
+              "value": 66.67,
+              "unit": "percent"
+            }
+          },
+          {
+            "stat": "CRIT Rate",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
+              "local_name": "stat_critrate.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
+            },
+            "usage": {
+              "display": "33.33%",
+              "value": 33.33,
+              "unit": "percent"
+            }
+          }
+        ]
+      },
+      {
+        "slot": "Feet",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp",
+          "local_name": "relic_feet.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_feet.webp"
+        },
+        "stats": [
+          {
+            "stat": "Speed",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+              "local_name": "stat_speed.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
+            },
+            "usage": {
+              "display": "100%",
+              "value": 100.0,
+              "unit": "percent"
+            }
+          }
+        ]
+      },
+      {
+        "slot": "Planar Sphere",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp",
+          "local_name": "relic_sphere.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_sphere.webp"
+        },
+        "stats": [
+          {
+            "stat": "Imaginary DMG",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_imaginarydmg.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_imaginarydmg.webp",
+              "local_name": "stat_imaginarydmg.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_imaginarydmg.webp"
+            },
+            "usage": {
+              "display": "66.67%",
+              "value": 66.67,
+              "unit": "percent"
+            }
+          }
+        ]
+      },
+      {
+        "slot": "Link Rope",
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp",
+          "local_name": "relic_rope.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/relic_rope.webp"
+        },
+        "stats": [
+          {
+            "stat": "Break Effect",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_break.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_break.webp",
+              "local_name": "stat_break.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_break.webp"
+            },
+            "usage": {
+              "display": "66.67%",
+              "value": 66.67,
+              "unit": "percent"
+            }
+          }
+        ]
+      }
+    ],
+    "eidolons": [
+      {
+        "level": 0,
+        "usage": {
+          "display": "0%",
+          "value": 0.0,
+          "unit": "percent"
+        },
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sushang_icon.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sushang_icon.webp",
+          "local_name": "sushang_icon.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sushang_icon.webp"
+        }
+      },
+      {
+        "level": 1,
+        "usage": {
+          "display": "0%",
+          "value": 0.0,
+          "unit": "percent"
+        },
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120601.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120601.webp",
+          "local_name": "120601.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120601.webp"
+        }
+      },
+      {
+        "level": 2,
+        "usage": {
+          "display": "0%",
+          "value": 0.0,
+          "unit": "percent"
+        },
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120602.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120602.webp",
+          "local_name": "120602.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120602.webp"
+        }
+      },
+      {
+        "level": 3,
+        "usage": {
+          "display": "0%",
+          "value": 0.0,
+          "unit": "percent"
+        },
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120603.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120603.webp",
+          "local_name": "120603.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120603.webp"
+        }
+      },
+      {
+        "level": 4,
+        "usage": {
+          "display": "0%",
+          "value": 0.0,
+          "unit": "percent"
+        },
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120604.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120604.webp",
+          "local_name": "120604.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120604.webp"
+        }
+      },
+      {
+        "level": 5,
+        "usage": {
+          "display": "0%",
+          "value": 0.0,
+          "unit": "percent"
+        },
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120605.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120605.webp",
+          "local_name": "120605.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120605.webp"
+        }
+      },
+      {
+        "level": 6,
+        "usage": {
+          "display": "100%",
+          "value": 100.0,
+          "unit": "percent"
+        },
+        "icon": {
+          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120606.webp",
+          "provider": "prydwen",
+          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120606.webp",
+          "local_name": "120606.webp",
+          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120606.webp"
+        }
+      }
+    ]
   },
   "page_sections": [],
   "review_sections": [],
@@ -1176,12 +1522,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/sushang",
-    "fetched_at": "2026-12-16T14:00:00.976657Z",
+    "fetched_at": "2026-12-26T09:23:56.099524Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "b498e6d64866d0a65137ce48d523b6f22f1204fc351e80681400fc36b519e50f",
+    "html_sha256": "396bcc9a78aa014da225202ddaf6f378ef34b3ed72cced9f83b9c2aa13d6edb8",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -2148,10 +2494,134 @@
     {
       "mode": "moc",
       "label": "Memory of Chaos",
-      "variants": [],
+      "variants": [
+        {
+          "characters": [
+            "Sushang",
+            "Tingyun • Fugue",
+            "The Dahlia",
+            "Lingsha"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sushang_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sushang_icon.webp",
+              "local_name": "sushang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sushang_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+              "local_name": "tingyun-fugue_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+              "local_name": "the-dahlia_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
+              "local_name": "lingsha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
+            }
+          ],
+          "rank": 211,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "9"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "sushang",
+            "tingyun-fugue",
+            "the-dahlia",
+            "lingsha"
+          ],
+          "members": [
+            {
+              "name": "Sushang",
+              "slug": "sushang",
+              "official_id": 1206,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sushang",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sushang_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sushang_icon.webp",
+                "local_name": "sushang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sushang_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun • Fugue",
+              "slug": "tingyun-fugue",
+              "official_id": 1225,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun-fugue",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+                "local_name": "tingyun-fugue_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
+              }
+            },
+            {
+              "name": "The Dahlia",
+              "slug": "the-dahlia",
+              "official_id": 1321,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-dahlia",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+                "local_name": "the-dahlia_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
+              }
+            },
+            {
+              "name": "Lingsha",
+              "slug": "lingsha",
+              "official_id": 1222,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/lingsha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
+                "local_name": "lingsha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "9",
+                "value": 9.0,
+                "unit": "cycles"
+              }
+            }
+          ]
+        }
+      ],
       "source_file": null,
       "source_path": "embedded.teams.moc",
-      "phase": null
+      "phase": "4.7.1 — Echo of Darkness"
     },
     {
       "mode": "pf",
@@ -2194,7 +2664,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
             }
           ],
-          "rank": 411,
+          "rank": 587,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -2283,7 +2753,7 @@
       ],
       "source_file": null,
       "source_path": "embedded.teams.pf",
-      "phase": null
+      "phase": "4.7.1 — Fiction Made Truth"
     },
     {
       "mode": "as",
@@ -2291,7 +2761,7 @@
       "variants": [],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": null
+      "phase": "4.7.1 — Navigator's Netherveil"
     },
     {
       "mode": "anomaly",
@@ -2299,7 +2769,7 @@
       "variants": [],
       "source_file": null,
       "source_path": "embedded.teams.aa",
-      "phase": null
+      "phase": "4.7.1 — Hidden Stage"
     }
   ],
   "team_comments": [],
@@ -2320,6 +2790,6 @@
     "has_editorial_teams": false,
     "has_synergies": true,
     "has_source_updated": true,
-    "has_analytics": false
+    "has_analytics": true
   }
 }

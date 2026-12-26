@@ -1,52 +1,52 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/natasha",
-    "fetched_at": "2026-12-16T13:58:35.133524Z",
+    "fetched_at": "2026-12-26T09:22:49.241010Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "3ef1aafa94be0ae83839e81b09bfe740b6beaddcfc902f3f5c8c44431fdff0a8",
+    "content_sha256": "4d582d5a91f81b2471e76e61c2c760d457f3ffa267329b884f8caa0b98079621",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
   "diagnostics": [],
   "nanoka": {
-    "version": "4.7",
+    "version": "4.8",
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-16T13:58:36.479892Z",
+        "fetched_at": "2026-12-26T09:22:50.783480Z",
         "updated_on": null,
-        "content_sha256": "dfdd0e5922167ec99c92c6cd249eac7f7508fd9ac482f5b46331b81e20d4eaa6",
+        "content_sha256": "a35e67efca979e80201ec64f236d8361049ed46bbe2ee56ce51726f098421ddf",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/character.json",
-        "fetched_at": "2026-12-16T13:58:36.976487Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/character.json",
+        "fetched_at": "2026-12-26T09:22:51.283545Z",
         "updated_on": null,
-        "content_sha256": "cbfdf3e5cee794e0ca9549d98dc9a8e35164dd8ab9ae5fab424af7e8cb43a976",
+        "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/lightcone.json",
-        "fetched_at": "2026-12-16T13:58:37.483340Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
+        "fetched_at": "2026-12-26T09:22:51.791388Z",
         "updated_on": null,
-        "content_sha256": "7cb7aefe5743ef07b994d4e7d7597dcb634b0205c5aa8c6338a2289bc154d845",
+        "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
         "extraction": "json"
       },
       {
-        "url": "https://static.nanoka.cc/hsr/4.7/relicset.json",
-        "fetched_at": "2026-12-16T13:58:37.983654Z",
+        "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
+        "fetched_at": "2026-12-26T09:22:52.288915Z",
         "updated_on": null,
-        "content_sha256": "3addc93e5d779671b27d6f78468d04bc127cfd793b096ff2aaac2feada405f94",
+        "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
         "extraction": "json"
       }
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-16T13:58:35.133524Z",
+  "generated_at": "2026-12-26T09:22:49.241010Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1042,13 +1042,13 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 2,
+    "sample_size": 3,
     "sample_scope": "source_snapshot",
     "modes": [
       {
         "mode": "moc",
         "label": "Memory of Chaos",
-        "phase": "4.6.1 — Survival of the Fittest",
+        "phase": "4.7.1 — Echo of Darkness",
         "sample_size": 1,
         "partners": null
       },
@@ -1056,7 +1056,7 @@
         "mode": "pf",
         "label": "Pure Fiction",
         "phase": "4.7.1 — Fiction Made Truth",
-        "sample_size": null,
+        "sample_size": 1,
         "partners": null
       },
       {
@@ -1080,6 +1080,34 @@
         "items": [
           {
             "item": {
+              "name": "Quid Pro Quo",
+              "slug": null,
+              "official_id": 21021,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/quid-pro-quo_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/quid-pro-quo_icon.webp",
+                "local_name": "quid-pro-quo_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/quid-pro-quo_icon.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "66.67%",
+          "value": 66.67,
+          "unit": "percent"
+        },
+        "label": null
+      },
+      {
+        "items": [
+          {
+            "item": {
               "name": "Post-Op Conversation",
               "slug": null,
               "official_id": 21000,
@@ -1098,14 +1126,60 @@
           }
         ],
         "usage": {
-          "display": "100%",
-          "value": 100.0,
+          "display": "33.33%",
+          "value": 33.33,
           "unit": "percent"
         },
         "label": null
       }
     ],
     "relic_sets": [
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Messenger Traversing Hackerspace",
+              "slug": null,
+              "official_id": 114,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/messenger-traversing-hackerspace.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/messenger-traversing-hackerspace.webp",
+                "local_name": "messenger-traversing-hackerspace.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/messenger-traversing-hackerspace.webp"
+              }
+            },
+            "pieces": 2,
+            "label": "[2PC]",
+            "flex": false
+          },
+          {
+            "item": {
+              "name": "Sacerdos' Relived Ordeal",
+              "slug": null,
+              "official_id": 121,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/sacerdos-relived-ordeal.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/sacerdos-relived-ordeal.webp",
+                "local_name": "sacerdos-relived-ordeal.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/sacerdos-relived-ordeal.webp"
+              }
+            },
+            "pieces": 2,
+            "label": "[2PC]",
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "66.67%",
+          "value": 66.67,
+          "unit": "percent"
+        },
+        "label": null
+      },
       {
         "items": [
           {
@@ -1128,14 +1202,42 @@
           }
         ],
         "usage": {
-          "display": "100%",
-          "value": 100.0,
+          "display": "33.33%",
+          "value": 33.33,
           "unit": "percent"
         },
         "label": null
       }
     ],
     "planar_sets": [
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Fleet of the Ageless",
+              "slug": null,
+              "official_id": 302,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/fleet-of-the-ageless.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/fleet-of-the-ageless.webp",
+                "local_name": "fleet-of-the-ageless.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/fleet-of-the-ageless.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "66.67%",
+          "value": 66.67,
+          "unit": "percent"
+        },
+        "label": null
+      },
       {
         "items": [
           {
@@ -1158,8 +1260,8 @@
           }
         ],
         "usage": {
-          "display": "100%",
-          "value": 100.0,
+          "display": "33.33%",
+          "value": 33.33,
           "unit": "percent"
         },
         "label": null
@@ -1506,12 +1608,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/natasha",
-    "fetched_at": "2026-12-16T13:58:35.133524Z",
+    "fetched_at": "2026-12-26T09:22:49.241010Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "3ef1aafa94be0ae83839e81b09bfe740b6beaddcfc902f3f5c8c44431fdff0a8",
+    "html_sha256": "4d582d5a91f81b2471e76e61c2c760d457f3ffa267329b884f8caa0b98079621",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -2387,32 +2489,32 @@
       "variants": [
         {
           "characters": [
-            "Seele",
-            "Robin Summeretto",
-            "Sparkle",
+            "Hysilens",
+            "Black Swan",
+            "Kafka",
             "Natasha"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/seele_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/seele_icon.webp",
-              "local_name": "seele_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/seele_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
+              "local_name": "hysilens_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+              "local_name": "black-swan_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "local_name": "sparkle_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+              "local_name": "kafka_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/natasha_icon.webp",
@@ -2422,57 +2524,57 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/natasha_icon.webp"
             }
           ],
-          "rank": 274,
+          "rank": 211,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
+            "Avg. cycles (E2)": "1"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "seele",
-            "robin-summeretto",
-            "sparkle",
+            "hysilens",
+            "black-swan",
+            "kafka",
             "natasha"
           ],
           "members": [
             {
-              "name": "Seele",
-              "slug": "seele",
-              "official_id": 1102,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/seele",
+              "name": "Hysilens",
+              "slug": "hysilens",
+              "official_id": 1410,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hysilens",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/seele_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/seele_icon.webp",
-                "local_name": "seele_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/seele_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
+                "local_name": "hysilens_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp"
               }
             },
             {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "name": "Black Swan",
+              "slug": "black-swan",
+              "official_id": 1307,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/black-swan",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+                "local_name": "black-swan_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp"
               }
             },
             {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "name": "Kafka",
+              "slug": "kafka",
+              "official_id": 1005,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/kafka",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+                "local_name": "kafka_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp"
               }
             },
             {
@@ -2501,8 +2603,8 @@
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "–",
-                "value": null,
+                "display": "1",
+                "value": 1.0,
                 "unit": "cycles"
               }
             }
@@ -2511,12 +2613,136 @@
       ],
       "source_file": null,
       "source_path": "embedded.teams.moc",
-      "phase": "4.6.1 — Survival of the Fittest"
+      "phase": "4.7.1 — Echo of Darkness"
     },
     {
       "mode": "pf",
       "label": "Pure Fiction",
-      "variants": [],
+      "variants": [
+        {
+          "characters": [
+            "Hysilens",
+            "Black Swan",
+            "Kafka",
+            "Natasha"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
+              "local_name": "hysilens_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+              "local_name": "black-swan_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+              "local_name": "kafka_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/natasha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/natasha_icon.webp",
+              "local_name": "natasha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/natasha_icon.webp"
+            }
+          ],
+          "rank": 587,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "40000"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "hysilens",
+            "black-swan",
+            "kafka",
+            "natasha"
+          ],
+          "members": [
+            {
+              "name": "Hysilens",
+              "slug": "hysilens",
+              "official_id": 1410,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hysilens",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
+                "local_name": "hysilens_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp"
+              }
+            },
+            {
+              "name": "Black Swan",
+              "slug": "black-swan",
+              "official_id": 1307,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/black-swan",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+                "local_name": "black-swan_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp"
+              }
+            },
+            {
+              "name": "Kafka",
+              "slug": "kafka",
+              "official_id": 1005,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/kafka",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+                "local_name": "kafka_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp"
+              }
+            },
+            {
+              "name": "Natasha",
+              "slug": "natasha",
+              "official_id": 1105,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/natasha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/natasha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/natasha_icon.webp",
+                "local_name": "natasha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/natasha_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "40000",
+                "value": 40000.0,
+                "unit": "score"
+              }
+            }
+          ]
+        }
+      ],
       "source_file": null,
       "source_path": "embedded.teams.pf",
       "phase": "4.7.1 — Fiction Made Truth"
@@ -2562,7 +2788,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/natasha_icon.webp"
             }
           ],
-          "rank": 230,
+          "rank": 237,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "3330",
