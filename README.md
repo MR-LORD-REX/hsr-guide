@@ -21,7 +21,7 @@ Requires Python 3.10+ and Pydantic v2.
 ```python
 import asyncio
 
-from hsr_guides import Client
+from hsr_guide import Client
 
 
 async def main() -> None:
@@ -44,7 +44,7 @@ A client can also be created once and used without a context manager.
 
 ### `Client(...)`
 
-- `cache_dir` — where metadata and image files are cached (default `~/.cache/hsr-guides`).
+- `cache_dir` — where metadata and image files are cached (default `~/.cache/hsr-guide`).
 - `base_url` — archive raw base URL (defaults to the `main` branch of this repository).
 - `timeout` — per-request timeout in seconds (default `30`).
 - `ttl` — metadata cache lifetime in seconds (default one day).

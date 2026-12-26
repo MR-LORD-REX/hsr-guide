@@ -16,7 +16,7 @@ from hsr_guide.model import BuildCardImage, BuildMetadata, TierListImage, TierLi
 from . import ARCHIVE_ROOT
 
 REPOSITORY = "https://github.com/MR-LORD-REX/hsr-guide"
-SDK_ALIASES = Path(__file__).resolve().parents[2] / "src" / "hsr_guides" / "assets" / "aliases.json"
+SDK_ALIASES = Path(__file__).resolve().parents[2] / "src" / "hsr_guide" / "assets" / "aliases.json"
 MODE_NAMES = {"MOC": "Memory of Chaos", "PF": "Pure Fiction", "AS": "Apocalyptic Shadow"}
 
 

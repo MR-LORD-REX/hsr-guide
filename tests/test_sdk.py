@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from hsr_guides import (
+from hsr_guide import (
     BuildCharacter,
     BuildMetadata,
     CardURL,

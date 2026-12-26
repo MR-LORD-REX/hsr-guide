@@ -2,7 +2,7 @@
 
 import asyncio
 
-from hsr_guides import Client
+from hsr_guide import Client
 
 
 async def main() -> None:

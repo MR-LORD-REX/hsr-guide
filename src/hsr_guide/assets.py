@@ -53,7 +53,7 @@ class AssetCache:
             raise ValueError("timeout must be positive")
         if ttl < 0:
             raise ValueError("ttl must be nonnegative")
-        self.root = Path(cache_dir or Path.home() / ".cache" / "hsr-guides").expanduser().resolve()
+        self.root = Path(cache_dir or Path.home() / ".cache" / "hsr-guide").expanduser().resolve()
         self.base_url = base_url.rstrip("/") + "/"
         self.timeout = timeout
         self.ttl = ttl
@@ -72,7 +72,7 @@ class AssetCache:
     def _fetch(self, url: str) -> bytes:
         request = Request(
             url,
-            headers={"Accept": "application/json", "User-Agent": "hsr-guides-sdk"},
+            headers={"Accept": "application/json", "User-Agent": "hsr-guide-sdk"},
         )
         with urlopen(request, timeout=self.timeout) as response:
             return response.read()

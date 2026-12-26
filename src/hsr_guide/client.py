@@ -41,7 +41,7 @@ class Client:
 
         Args:
             cache_dir: Directory used to cache downloaded metadata, aliases, and
-                images. The default is ``~/.cache/hsr-guides``.
+                images. The default is ``~/.cache/hsr-guide``.
             base_url: Base URL for published archive files.
             timeout: Maximum number of seconds for each HTTP request.
             ttl: Maximum cache age in seconds before new metadata is fetched.

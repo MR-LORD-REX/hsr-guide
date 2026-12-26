@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hsr-guides"
+name = "hsr-guide"
 version = "0.1.0"
 description = "Lightweight SDK for published Honkai: Star Rail guide cards and tier lists"
 readme = "README.md"
@@ -19,7 +19,7 @@ dev = ["pytest>=8,<10", "pytest-asyncio>=0.25,<2", "ruff>=0.9", "build>=1.2"]
 where = ["src"]
 
 [tool.setuptools.package-data]
-hsr_guides = ["py.typed", "assets/*.json"]
+hsr_guide = ["py.typed", "assets/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
