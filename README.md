@@ -1,148 +1,94 @@
-# HSR Guide
+# HSR Guides
 
-Generated Honkai: Star Rail guide, analytics, teams, and tier-list cards, published by
-GitHub Actions. Fetch the metadata you need, validate it with the supplied Pydantic
-models, and use the PNG's raw GitHub URL in your app, website, or bot.
+Lightweight async Python SDK for the published Honkai: Star Rail guide cards and tier
+lists from the [HSR Guide archive](https://mr-lord-rex.github.io/hsr-guide/). The cards
+are regenerated every three days; this package only pulls and validates the published
+metadata and serves the raw image URLs. It does not need Pillow, aiohttp, or Prydwen.
 
-[Browse the cards](https://mr-lord-rex.github.io/hsr-guide/) ·
-[Scheduled workflow](https://github.com/MR-LORD-REX/hsr-guide/actions/workflows/render-builds.yml)
+[Browse the archive](https://mr-lord-rex.github.io/hsr-guide/) ·
+[Workflow](https://github.com/MR-LORD-REX/hsr-guide/actions/workflows/render-builds.yml)
 
-## 1. Copy the metadata models
-
-You only need Python 3.10+ and Pydantic v2 to consume the published metadata:
+## Install
 
 ```sh
-pip install "pydantic>=2.8,<3"
+pip install git+https://github.com/MR-LORD-REX/hsr-guide.git
 ```
 
-Copy [builds.py](https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/src/hsr_guide/model/builds.py)
-and/or [tierlists.py](https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/src/hsr_guide/model/tierlists.py)
-into your project. Each file stands alone and imports only Pydantic and the Python
-standard library. Installing the renderer or `prydwen-py` is unnecessary for this workflow.
+Requires Python 3.10+ and Pydantic v2.
 
-The examples below assume these files sit beside your Python script. Pylance can infer
-character fields, card kinds, game modes, timestamps, and nested image fields from the
-validated objects.
-
-## 2. Choose your metadata
-
-All links below return JSON from the published `main` branch.
-
-| Metadata | Pydantic model | Model file |
-| --- | --- | --- |
-| [All character builds](https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/outputs/builds/metadata.json) | `BuildMetadata` | [builds.py](https://github.com/MR-LORD-REX/hsr-guide/blob/main/src/hsr_guide/model/builds.py) |
-| [One character: Acheron](https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/outputs/builds/acheron/metadata.json) | `BuildCharacter` | [builds.py](https://github.com/MR-LORD-REX/hsr-guide/blob/main/src/hsr_guide/model/builds.py) |
-| [Available tier lists](https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/outputs/tierlist/metadata.json) | `TierListIndex` | [tierlists.py](https://github.com/MR-LORD-REX/hsr-guide/blob/main/src/hsr_guide/model/tierlists.py) |
-| [Memory of Chaos](https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/outputs/tierlist/moc/metadata.json) | `TierListMetadata` | [tierlists.py](https://github.com/MR-LORD-REX/hsr-guide/blob/main/src/hsr_guide/model/tierlists.py) |
-| [Pure Fiction](https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/outputs/tierlist/pf/metadata.json) | `TierListMetadata` | [tierlists.py](https://github.com/MR-LORD-REX/hsr-guide/blob/main/src/hsr_guide/model/tierlists.py) |
-| [Apocalyptic Shadow](https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/outputs/tierlist/as/metadata.json) | `TierListMetadata` | [tierlists.py](https://github.com/MR-LORD-REX/hsr-guide/blob/main/src/hsr_guide/model/tierlists.py) |
-
-For another character, replace `acheron` with its `slug` from the build index in
-`outputs/builds/<slug>/metadata.json`. Each character's metadata is the same
-`BuildCharacter` object included in the build index.
-
-## 3. Load character cards
+## Quick start
 
 ```python
-from urllib.request import urlopen
+import asyncio
 
-from builds import BuildMetadata
+from hsr_guides import Client
 
-BUILDS_URL = (
-    "https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/"
-    "outputs/builds/metadata.json"
-)
 
-with urlopen(BUILDS_URL, timeout=30) as response:
-    builds = BuildMetadata.model_validate_json(response.read())
+async def main() -> None:
+    async with Client() as hsr:
+        guide = await hsr.fetch_guide("acheron")
+        print(guide.character.name, guide.url("guide"))
+        print(guide.url("analytics"), guide.url("teams"))
 
-character = next(item for item in builds.characters if item.slug == "acheron")
-card = character.images["guide"]
+        tier = await hsr.fetch_tier_list("MOC")
+        print(tier.metadata.mode, tier.image.raw_git_url)
+        print(len(tier.metadata.placements), "placements")
 
-print(character.name, character.official_id)
-print(card.raw_git_url)
-print(card.width, card.height, card.rendered_at)
+
+asyncio.run(main())
 ```
 
-Use `character.images["analytics"]` or `character.images["teams"]` to select the other
-cards. The `images` dictionary describes the cards currently published for that
-character; use `.get("analytics")` when your app should handle an absent card.
+A client can also be created once and used without a context manager.
 
-If you already know the character's slug, fetch just that character:
+## API
 
-```python
-from urllib.request import urlopen
+### `Client(...)`
 
-from builds import BuildCharacter
+- `cache_dir` — where metadata and image files are cached (default `~/.cache/hsr-guides`).
+- `base_url` — archive raw base URL (defaults to the `main` branch of this repository).
+- `timeout` — per-request timeout in seconds (default `30`).
+- `ttl` — metadata cache lifetime in seconds (default one day).
 
-CHARACTER_URL = (
-    "https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/"
-    "outputs/builds/acheron/metadata.json"
-)
+### `await hsr.fetch_guide(identifier, *, force_new=False, url_only=False)`
 
-with urlopen(CHARACTER_URL, timeout=30) as response:
-    character = BuildCharacter.model_validate_json(response.read())
+`identifier` accepts a character slug (`"acheron"`), display name (`"Acheron"`), an
+alias from `assets/aliases.json` (e.g. `"mei"`), an official id (`1308`), or a numeric
+string (`"1308"`).
 
-print(character.images["teams"].raw_git_url)
-```
+Returns a `CharacterGuide` with `character` (validated `BuildCharacter`), `cards`
+(`{"guide" | "analytics" | "teams": BuildCardImage}`), and `urls`. Passing
+`url_only=True` returns just the card URL dict.
 
-## 4. Discover tier lists
+Each URL entry is a `CardURL` with `url`, `path`, `width`, `height`, `sha256`, and
+`rendered_at`. `guide.url("guide")` is a shortcut for the raw image URL.
 
-The tier-list index lists available modes, their display names, per-mode metadata
-URLs, and image records. You can get a PNG URL directly from the index, then fetch
-per-mode metadata only when you need rankings or source details.
+### `await hsr.fetch_tier_list(game_mode, *, force_new=False, url_only=False)`
 
-```python
-from urllib.request import urlopen
+`game_mode` is `"MOC"`, `"PF"`, or `"AS"`. Returns a `TierListGuide` with the validated
+`TierListMetadata` (roles, tiers and placements) and the `TierListImage` record. Passing
+`url_only=True` returns a single `CardURL`.
 
-from tierlists import TierListIndex, TierListMetadata
+### `await hsr.fetch_builds(*, force_new=False)` / `await hsr.fetch_tier_lists(*, force_new=False)`
 
-TIERLISTS_URL = (
-    "https://raw.githubusercontent.com/MR-LORD-REX/hsr-guide/main/"
-    "outputs/tierlist/metadata.json"
-)
+Return the validated discovery indexes (`BuildMetadata` / `TierListIndex`).
 
-with urlopen(TIERLISTS_URL, timeout=30) as response:
-    tierlists = TierListIndex.model_validate_json(response.read())
+### Updating without a new release
 
-for entry in tierlists.tierlists:
-    print(entry.mode, entry.name, entry.image.raw_git_url)
+`hsr.update_assets()` brings metadata and aliases up to date on disk (fetching once a
+day is enough). `force_new=True` on any fetch ignores the local cache and pulls fresh
+metadata. `await hsr.download_image(card_or_url)` downloads a card PNG and caches it.
 
-entry = next(item for item in tierlists.tierlists if item.mode == "MOC")
-if entry.metadata_raw_git_url is None:
-    raise ValueError("No published metadata URL for this tier list")
+## Models
 
-with urlopen(entry.metadata_raw_git_url, timeout=30) as response:
-    tierlist = TierListMetadata.model_validate_json(response.read())
+All models are Pydantic v2 and available from the package root: `BuildMetadata`,
+`BuildCharacter`, `BuildCardImage`, `TierListIndex`, `TierListEntry`,
+`TierListMetadata`, `TierListPlacement`, `TierListImage`, plus `CardKind` and
+`GameMode`.
 
-for placement in tierlist.placements:
-    print(placement.name, placement.role, placement.group, placement.tier)
-```
+## Notes
 
-Modes are `MOC` (Memory of Chaos), `PF` (Pure Fiction), and `AS` (Apocalyptic Shadow).
-A character can have multiple placements for different roles or groups. Preserve
-those rows when using the ranking data.
-
-## URLs, caching, and updates
-
-- `raw_git_url` is the direct PNG URL to display, embed, or download. `blob_url` opens
-  GitHub's file page; `path` is relative to this repository.
-- Tier-list entries also provide `metadata_raw_git_url`, `metadata_blob_url`, and
-  `metadata_path` for their per-mode JSON. Only modes with published metadata and an
-  available PNG appear in the index.
-- Image records include `width`, `height`, `rendered_at`, `sha256`, and `source_sha256`.
-  Use `sha256` to detect changed image content or check a downloaded PNG.
-- Root metadata includes `model_version` and `updated_at`. Per-mode tier metadata also
-  includes its source URL, source timestamps, roles, tiers, and placements. Per-character
-  files are `BuildCharacter` objects and do not have root-index fields.
-- Published URLs use the latest `main` branch. Refresh your metadata when checking for
-  new cards and use its image URLs. Raw GitHub responses may be cached briefly after
-  publication. URL fields can be `null` in metadata generated locally without a repository.
-
-The [GitHub workflow](https://github.com/MR-LORD-REX/hsr-guide/blob/main/.github/workflows/render-builds.yml)
-checks daily at 03:00 UTC and refreshes the archive when three UTC calendar days have
-elapsed since the last successful refresh. It publishes character cards, tier lists,
-and their metadata together. Maintainers can also trigger a refresh manually.
-
-Cards use data from [Prydwen](https://www.prydwen.gg/star-rail/). Where the source has
-no published analytics or teams, the corresponding card displays a no-data notice.
+- Published URLs point at the latest `main` branch; `raw_git_url` is the direct PNG URL.
+- Cached metadata is reused for `ttl` seconds and also used as an offline fallback.
+- `update_assets()` / `force_new=True` are safe to call from long-running bots.
+- Cards derive from [Prydwen](https://www.prydwen.gg/star-rail/), rendered by the
+  `workflow/` project in this repository.
