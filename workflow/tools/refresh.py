@@ -10,6 +10,8 @@ import os
 from datetime import UTC, datetime
 from pathlib import Path
 
+from . import ARCHIVE_ROOT
+
 
 def is_due(root: Path, *, now: datetime | None = None) -> bool:
     path = root / "outputs/refresh-state.json"
@@ -29,8 +31,9 @@ def is_due(root: Path, *, now: datetime | None = None) -> bool:
 async def refresh(args: argparse.Namespace) -> None:
     from hsr_guide import HSR_Guide
     from hsr_guide.data import atomic_bytes
-    from tools.render_all_builds import render
-    from tools.verify_build_cards import verify
+
+    from .render_all_builds import render
+    from .verify_build_cards import verify
 
     await render(args)
     guide = HSR_Guide(args.root, repository=args.repository)
@@ -47,7 +50,7 @@ async def refresh(args: argparse.Namespace) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument("--root", type=Path, default=ARCHIVE_ROOT)
     parser.add_argument("--repository")
     parser.add_argument("--height", type=int, default=1200)
     parser.add_argument("--teams-height", type=int, default=1080)

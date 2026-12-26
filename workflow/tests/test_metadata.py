@@ -78,9 +78,9 @@ def test_tier_index_rejects_misplaced_records_without_replacing_valid_index(tmp_
 
 
 def test_copied_models_validate_every_published_metadata_file_without_renderer_dependencies(tmp_path):
-    project = Path(__file__).resolve().parents[1]
+    project = Path(__file__).resolve().parents[2]
     for filename in ("builds.py", "tierlists.py"):
-        shutil.copyfile(project / "src/hsr_guide/model" / filename, tmp_path / filename)
+        shutil.copyfile(project / "workflow/src/hsr_guide/model" / filename, tmp_path / filename)
     script = r"""
 import json
 import re
@@ -117,7 +117,7 @@ def fetch(url, timeout):
     assert url.startswith(base)
     requested.append(url.removeprefix(base))
     return BytesIO((project / requested[-1]).read_bytes())
-examples = re.findall(r"```python\n(.*?)```", (project / "README.md").read_text(encoding="utf-8"), re.S)
+examples = re.findall(r"```python\n(.*?)```", (project / "workflow/README.md").read_text(encoding="utf-8"), re.S)
 assert len(examples) == 3
 with patch("urllib.request.urlopen", fetch), redirect_stdout(StringIO()):
     for example in examples:

@@ -10,10 +10,13 @@ import shutil
 from pathlib import Path
 from urllib.parse import quote, urlparse
 
-from hsr_guide.data import ReferenceData, atomic_bytes, load_model
+from hsr_guide.data import PACKAGE_ASSETS, ReferenceData, atomic_bytes, load_model
 from hsr_guide.model import BuildCardImage, BuildMetadata, TierListImage, TierListMetadata
 
+from . import ARCHIVE_ROOT
+
 REPOSITORY = "https://github.com/MR-LORD-REX/hsr-guide"
+SDK_ALIASES = Path(__file__).resolve().parents[2] / "src" / "hsr_guides" / "assets" / "aliases.json"
 MODE_NAMES = {"MOC": "Memory of Chaos", "PF": "Pure Fiction", "AS": "Apocalyptic Shadow"}
 
 
@@ -58,9 +61,8 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
         if stage == root or stage == docs or root.is_relative_to(stage):
             raise ValueError("Stage must be a separate output directory")
     shutil.copytree(root / "site", docs, dirs_exist_ok=True)
-    shared = root / "src/hsr_guide/assets"
     for directory in ("fonts", "elements", "paths"):
-        shutil.copytree(shared / directory, docs / "assets" / directory, dirs_exist_ok=True)
+        shutil.copytree(PACKAGE_ASSETS / directory, docs / "assets" / directory, dirs_exist_ok=True)
     metadata = load_model(root / "outputs/builds/metadata.json", BuildMetadata)
     reference = ReferenceData(root)
     characters = []
@@ -145,6 +147,9 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
     write_text(docs / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{html.escape(url)}</loc></url>" for url in urls) + "</urlset>\n")
     write_text(docs / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {site_url()}sitemap.xml\n")
     write_text(docs / ".nojekyll", "")
+    aliases = SDK_ALIASES
+    if aliases.is_file():
+        write_text(root / "assets" / "aliases.json", aliases.read_text(encoding="utf-8"))
     if stage is not None:
         shutil.copytree(docs, stage, dirs_exist_ok=True)
     return catalog
@@ -152,7 +157,7 @@ def build_gallery(root: Path, stage: Path | None = None) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument("--root", type=Path, default=ARCHIVE_ROOT)
     parser.add_argument("--stage", type=Path, help="Assemble Pages files; card images use raw GitHub URLs")
     args = parser.parse_args()
     catalog = build_gallery(args.root, args.stage)

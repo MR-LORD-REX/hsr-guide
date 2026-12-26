@@ -6,11 +6,13 @@ from pathlib import Path
 
 from hsr_guide import HSR_Guide
 
+from . import ARCHIVE_ROOT
+
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("character", nargs="?", default="acheron")
-    parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument("--root", type=Path, default=ARCHIVE_ROOT)
     parser.add_argument("--card", choices=("guide", "analytics", "teams"), default="guide")
     parser.add_argument("--height", type=int, help="Defaults to 1200 for guides and 1080 for analytics/teams")
     parser.add_argument("--cached-data", action="store_true", help="Reuse source data; artwork is fetched at runtime")

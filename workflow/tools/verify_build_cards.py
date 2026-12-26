@@ -9,6 +9,8 @@ from PIL import Image
 from hsr_guide.data import load_model
 from hsr_guide.model import BuildCharacter, BuildMetadata
 
+from . import ARCHIVE_ROOT
+
 
 def verify(root: Path) -> int:
     metadata = load_model(root / "outputs" / "builds" / "metadata.json", BuildMetadata)
@@ -37,7 +39,7 @@ def verify(root: Path) -> int:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument("--root", type=Path, default=ARCHIVE_ROOT)
     args = parser.parse_args()
     print(f"Verified {verify(args.root)} card(s)")
 

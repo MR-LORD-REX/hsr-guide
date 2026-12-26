@@ -2,22 +2,20 @@
 
 import shutil
 from datetime import UTC, datetime, timedelta
-from pathlib import Path
 from unittest.mock import AsyncMock
 
 import pytest
 
 from hsr_guide import BuildCardImage, HSR_Guide
 from hsr_guide.data import atomic_bytes, save_model
+from tools import ARCHIVE_ROOT
 from tools.build_gallery import build_gallery, raw_card_url, site_url
 from tools.refresh import is_due
 
 
 async def test_site_uses_raw_urls_for_guides_tiers_and_downloads(tmp_path, build, tiers, assets, monkeypatch):
     monkeypatch.delenv("SITE_URL", raising=False)
-    project = Path(__file__).resolve().parents[1]
-    shutil.copytree(project / "site", tmp_path / "site")
-    shutil.copytree(project / "src/hsr_guide/assets", tmp_path / "src/hsr_guide/assets")
+    shutil.copytree(ARCHIVE_ROOT / "site", tmp_path / "site")
     guide = HSR_Guide(tmp_path, assets=assets, repository="owner/repository")
     card = await guide.render_build_card(build)
     save_model(tmp_path / "data/tierlists/moc.json", tiers)
@@ -57,9 +55,7 @@ def test_raw_card_url_falls_back_to_repository_path_with_url_encoding():
 
 
 async def test_all_cards_have_raw_previews_downloads_and_modal_choices(tmp_path, analytics_build, assets, monkeypatch):
-    project = Path(__file__).resolve().parents[1]
-    shutil.copytree(project / "site", tmp_path / "site")
-    shutil.copytree(project / "src/hsr_guide/assets", tmp_path / "src/hsr_guide/assets")
+    shutil.copytree(ARCHIVE_ROOT / "site", tmp_path / "site")
     guide = HSR_Guide(tmp_path, assets=assets, repository="owner/repository")
     monkeypatch.setattr(assets, "prepare", AsyncMock())
     await guide.render_build_card(analytics_build)

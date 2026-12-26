@@ -9,6 +9,8 @@ from pathlib import Path
 from hsr_guide import CARD_KINDS, BuildRenderError, HSR_Guide
 from hsr_guide.data import atomic_bytes
 
+from . import ARCHIVE_ROOT
+
 
 async def render(args: argparse.Namespace) -> None:
     import json
@@ -46,7 +48,7 @@ async def render(args: argparse.Namespace) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument("--root", type=Path, default=ARCHIVE_ROOT)
     parser.add_argument("--height", type=int, default=1200)
     parser.add_argument("--teams-height", type=int, default=1080)
     parser.add_argument("--analytics-height", type=int, default=1080)
