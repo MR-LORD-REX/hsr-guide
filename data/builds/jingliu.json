@@ -1,9 +1,9 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/jingliu",
-    "fetched_at": "2026-12-29T10:25:01.383842Z",
+    "fetched_at": "2027-01-01T10:38:28.171167Z",
     "updated_on": "2026-09-29",
-    "content_sha256": "c63808c460be5e12d48673483432c97341691258fc12bfc4b2a149d7f46515de",
+    "content_sha256": "08bd9d7e99d15b61f8cbac9bb640a4c66a01926711de9e43aa652536d3b4fe0c",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
@@ -13,15 +13,15 @@
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-29T10:25:01.397647Z",
+        "fetched_at": "2027-01-01T10:38:28.197685Z",
         "updated_on": null,
-        "content_sha256": "44db613b76bc5245a34b47bc13d30152d6b0b2fc9c995697a1171ef37917372d",
+        "content_sha256": "d12563c8cad98b503df4519ee201db1492db23fad18a003709aa5433be4de9e3",
         "parser_version": 1,
         "extraction": "json"
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/character.json",
-        "fetched_at": "2026-12-29T10:25:01.899655Z",
+        "fetched_at": "2027-01-01T10:38:28.701291Z",
         "updated_on": null,
         "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
@@ -29,7 +29,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
-        "fetched_at": "2026-12-29T10:25:02.399135Z",
+        "fetched_at": "2027-01-01T10:38:29.207230Z",
         "updated_on": null,
         "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
@@ -37,7 +37,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
-        "fetched_at": "2026-12-29T10:25:02.899568Z",
+        "fetched_at": "2027-01-01T10:38:29.704155Z",
         "updated_on": null,
         "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
@@ -46,7 +46,7 @@
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:25:01.383842Z",
+  "generated_at": "2027-01-01T10:38:28.171167Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1230,14 +1230,14 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 41,
+    "sample_size": 24,
     "sample_scope": "source_snapshot",
     "modes": [
       {
         "mode": "moc",
         "label": "Memory of Chaos",
         "phase": "4.7.1 — Echo of Darkness",
-        "sample_size": 9,
+        "sample_size": 12,
         "partners": null
       },
       {
@@ -1250,15 +1250,15 @@
       {
         "mode": "as",
         "label": "Apocalyptic Shadow",
-        "phase": "4.7.1 — Navigator's Netherveil",
-        "sample_size": 14,
+        "phase": "4.8.1 — Militant Celestial",
+        "sample_size": 5,
         "partners": null
       },
       {
         "mode": "aa",
         "label": "Anomaly Arbitration",
         "phase": "4.7.1 — Hidden Stage",
-        "sample_size": 11,
+        "sample_size": null,
         "partners": null
       }
     ],
@@ -1286,8 +1286,8 @@
           }
         ],
         "usage": {
-          "display": "84.97%",
-          "value": 84.97,
+          "display": "85.49%",
+          "value": 85.49,
           "unit": "percent"
         },
         "label": null
@@ -1314,36 +1314,8 @@
           }
         ],
         "usage": {
-          "display": "11.82%",
-          "value": 11.82,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "A Trail of Bygone Blood",
-              "slug": null,
-              "official_id": 21058,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-trail-of-bygone-blood_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-trail-of-bygone-blood_icon.webp",
-                "local_name": "a-trail-of-bygone-blood_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-trail-of-bygone-blood_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "3.21%",
-          "value": 3.21,
+          "display": "14.51%",
+          "value": 14.51,
           "unit": "percent"
         },
         "label": null
@@ -1372,8 +1344,8 @@
           }
         ],
         "usage": {
-          "display": "82.47%",
-          "value": 82.47,
+          "display": "85.49%",
+          "value": 85.49,
           "unit": "percent"
         },
         "label": null
@@ -1400,45 +1372,11 @@
           }
         ],
         "usage": {
-          "display": "15.03%",
-          "value": 15.03,
+          "display": "14.51%",
+          "value": 14.51,
           "unit": "percent"
         },
         "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Scholar Lost in Erudition",
-              "slug": null,
-              "official_id": 122,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
-                "local_name": "scholar-lost-in-erudition.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp"
-              }
-            },
-            "pieces": 2,
-            "label": "[2PC]",
-            "flex": false
-          },
-          {
-            "item": null,
-            "pieces": null,
-            "label": "Flex",
-            "flex": true
-          }
-        ],
-        "usage": {
-          "display": "2.5%",
-          "value": 2.5,
-          "unit": "percent"
-        },
-        "label": "Flex"
       }
     ],
     "planar_sets": [
@@ -1464,8 +1402,8 @@
           }
         ],
         "usage": {
-          "display": "79.34%",
-          "value": 79.34,
+          "display": "76.08%",
+          "value": 76.08,
           "unit": "percent"
         },
         "label": null
@@ -1492,8 +1430,8 @@
           }
         ],
         "usage": {
-          "display": "20.66%",
-          "value": 20.66,
+          "display": "23.92%",
+          "value": 23.92,
           "unit": "percent"
         },
         "label": null
@@ -1520,8 +1458,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
             },
             "usage": {
-              "display": "80.94%",
-              "value": 80.94,
+              "display": "85.76%",
+              "value": 85.76,
               "unit": "percent"
             }
           },
@@ -1535,23 +1473,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
             },
             "usage": {
-              "display": "13.04%",
-              "value": 13.04,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "CRIT Rate",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp",
-              "local_name": "stat_critrate.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
-            },
-            "usage": {
-              "display": "6.02%",
-              "value": 6.02,
+              "display": "14.24%",
+              "value": 14.24,
               "unit": "percent"
             }
           }
@@ -1568,21 +1491,6 @@
         },
         "stats": [
           {
-            "stat": "HP",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "local_name": "stat_hp.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
-            },
-            "usage": {
-              "display": "59.09%",
-              "value": 59.09,
-              "unit": "percent"
-            }
-          },
-          {
             "stat": "Speed",
             "icon": {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
@@ -1592,8 +1500,23 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
             },
             "usage": {
-              "display": "40.91%",
-              "value": 40.91,
+              "display": "54.57%",
+              "value": 54.57,
+              "unit": "percent"
+            }
+          },
+          {
+            "stat": "HP",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+              "local_name": "stat_hp.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
+            },
+            "usage": {
+              "display": "45.43%",
+              "value": 45.43,
               "unit": "percent"
             }
           }
@@ -1619,8 +1542,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_icedmg.webp"
             },
             "usage": {
-              "display": "66.36%",
-              "value": 66.36,
+              "display": "73.28%",
+              "value": 73.28,
               "unit": "percent"
             }
           },
@@ -1634,8 +1557,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
             },
             "usage": {
-              "display": "33.64%",
-              "value": 33.64,
+              "display": "26.72%",
+              "value": 26.72,
               "unit": "percent"
             }
           }
@@ -1673,8 +1596,8 @@
       {
         "level": 0,
         "usage": {
-          "display": "4.59%",
-          "value": 4.59,
+          "display": "0%",
+          "value": 0.0,
           "unit": "percent"
         },
         "icon": {
@@ -1688,8 +1611,8 @@
       {
         "level": 1,
         "usage": {
-          "display": "4.59%",
-          "value": 4.59,
+          "display": "0%",
+          "value": 0.0,
           "unit": "percent"
         },
         "icon": {
@@ -1703,8 +1626,8 @@
       {
         "level": 2,
         "usage": {
-          "display": "24.87%",
-          "value": 24.87,
+          "display": "22.41%",
+          "value": 22.41,
           "unit": "percent"
         },
         "icon": {
@@ -1718,8 +1641,8 @@
       {
         "level": 3,
         "usage": {
-          "display": "2.78%",
-          "value": 2.78,
+          "display": "3.92%",
+          "value": 3.92,
           "unit": "percent"
         },
         "icon": {
@@ -1733,8 +1656,8 @@
       {
         "level": 4,
         "usage": {
-          "display": "16.74%",
-          "value": 16.74,
+          "display": "13.16%",
+          "value": 13.16,
           "unit": "percent"
         },
         "icon": {
@@ -1748,8 +1671,8 @@
       {
         "level": 5,
         "usage": {
-          "display": "2.27%",
-          "value": 2.27,
+          "display": "0%",
+          "value": 0.0,
           "unit": "percent"
         },
         "icon": {
@@ -1763,8 +1686,8 @@
       {
         "level": 6,
         "usage": {
-          "display": "44.15%",
-          "value": 44.15,
+          "display": "60.5%",
+          "value": 60.5,
           "unit": "percent"
         },
         "icon": {
@@ -1882,12 +1805,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/jingliu",
-    "fetched_at": "2026-12-29T10:25:01.383842Z",
+    "fetched_at": "2027-01-01T10:38:28.171167Z",
     "last_updated": "September 29, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "c63808c460be5e12d48673483432c97341691258fc12bfc4b2a149d7f46515de",
+    "html_sha256": "08bd9d7e99d15b61f8cbac9bb640a4c66a01926711de9e43aa652536d3b4fe0c",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -3065,7 +2988,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3188,7 +3111,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3277,6 +3200,252 @@
         {
           "characters": [
             "Jingliu",
+            "Cyrene",
+            "Robin Summeretto",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+              "local_name": "jingliu_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "local_name": "cyrene_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "7"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "jingliu",
+            "cyrene",
+            "robin-summeretto",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "Jingliu",
+              "slug": "jingliu",
+              "official_id": 1212,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/jingliu",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+                "local_name": "jingliu_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
+              }
+            },
+            {
+              "name": "Cyrene",
+              "slug": "cyrene",
+              "official_id": 1415,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "local_name": "cyrene_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "7",
+                "value": 7.0,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Jingliu",
+            "March 7th • Evernight",
+            "Cyrene",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+              "local_name": "jingliu_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+              "local_name": "march-7th-evernight_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "local_name": "cyrene_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "jingliu",
+            "march-7th-evernight",
+            "cyrene",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "Jingliu",
+              "slug": "jingliu",
+              "official_id": 1212,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/jingliu",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+                "local_name": "jingliu_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
+              }
+            },
+            {
+              "name": "March 7th • Evernight",
+              "slug": "march-7th-evernight",
+              "official_id": 1413,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-evernight",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+                "local_name": "march-7th-evernight_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
+              }
+            },
+            {
+              "name": "Cyrene",
+              "slug": "cyrene",
+              "official_id": 1415,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "local_name": "cyrene_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Jingliu",
             "Trailblazer • Remembrance",
             "Robin Summeretto",
             "Hyacine"
@@ -3311,7 +3480,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3434,7 +3603,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3557,7 +3726,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3595,6 +3764,129 @@
                 "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
                 "local_name": "bronya_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Jingliu",
+            "Mortenax Blade",
+            "Tribbie",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+              "local_name": "jingliu_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "jingliu",
+            "blade-mortenax",
+            "tribbie",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "Jingliu",
+              "slug": "jingliu",
+              "official_id": 1212,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/jingliu",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
+                "local_name": "jingliu_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
+              }
+            },
+            {
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
               }
             },
             {
@@ -3689,7 +3981,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -3812,7 +4104,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -3935,7 +4227,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4058,7 +4350,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4156,252 +4448,6 @@
         {
           "characters": [
             "Jingliu",
-            "Mortenax Blade",
-            "Robin Summeretto",
-            "Hyacine"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-              "local_name": "jingliu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "local_name": "blade-mortenax_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "local_name": "hyacine_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3134",
-            "Avg. score (E2)": "3531"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "jingliu",
-            "blade-mortenax",
-            "robin-summeretto",
-            "hyacine"
-          ],
-          "members": [
-            {
-              "name": "Jingliu",
-              "slug": "jingliu",
-              "official_id": 1212,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/jingliu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-                "local_name": "jingliu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-              }
-            },
-            {
-              "name": "Mortenax Blade",
-              "slug": "blade-mortenax",
-              "official_id": 1507,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "local_name": "blade-mortenax_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-              }
-            },
-            {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-              }
-            },
-            {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3134",
-                "value": 3134.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3531",
-                "value": 3531.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Jingliu",
-            "Castorice",
-            "Tribbie",
-            "Hyacine"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-              "local_name": "jingliu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
-              "local_name": "castorice_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "local_name": "tribbie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "local_name": "hyacine_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3127"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "jingliu",
-            "castorice",
-            "tribbie",
-            "hyacine"
-          ],
-          "members": [
-            {
-              "name": "Jingliu",
-              "slug": "jingliu",
-              "official_id": 1212,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/jingliu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-                "local_name": "jingliu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-              }
-            },
-            {
-              "name": "Castorice",
-              "slug": "castorice",
-              "official_id": 1407,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/castorice",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
-                "local_name": "castorice_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            },
-            {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3127",
-                "value": 3127.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Jingliu",
             "Robin Summeretto",
             "Tribbie",
             "Hyacine"
@@ -4436,253 +4482,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3233"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "jingliu",
-            "robin-summeretto",
-            "tribbie",
-            "hyacine"
-          ],
-          "members": [
-            {
-              "name": "Jingliu",
-              "slug": "jingliu",
-              "official_id": 1212,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/jingliu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-                "local_name": "jingliu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-              }
-            },
-            {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            },
-            {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3233",
-                "value": 3233.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Jingliu",
-            "Mortenax Blade",
-            "Tribbie",
-            "Hyacine"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-              "local_name": "jingliu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "local_name": "blade-mortenax_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "local_name": "tribbie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "local_name": "hyacine_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "jingliu",
-            "blade-mortenax",
-            "tribbie",
-            "hyacine"
-          ],
-          "members": [
-            {
-              "name": "Jingliu",
-              "slug": "jingliu",
-              "official_id": 1212,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/jingliu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-                "local_name": "jingliu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-              }
-            },
-            {
-              "name": "Mortenax Blade",
-              "slug": "blade-mortenax",
-              "official_id": 1507,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "local_name": "blade-mortenax_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            },
-            {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Jingliu",
-            "Robin Summeretto",
-            "Ruan Mei",
-            "Luocha"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-              "local_name": "jingliu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
-              "local_name": "ruan-mei_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
-              "local_name": "luocha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp"
-            }
-          ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4692,8 +4492,8 @@
           "character_slugs": [
             "jingliu",
             "robin-summeretto",
-            "ruan-mei",
-            "luocha"
+            "tribbie",
+            "hyacine"
           ],
           "members": [
             {
@@ -4723,29 +4523,29 @@
               }
             },
             {
-              "name": "Ruan Mei",
-              "slug": "ruan-mei",
-              "official_id": 1303,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/ruan-mei",
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
-                "local_name": "ruan-mei_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
               }
             },
             {
-              "name": "Luocha",
-              "slug": "luocha",
-              "official_id": 1203,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/luocha",
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
-                "local_name": "luocha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
               }
             }
           ],
@@ -4773,7 +4573,7 @@
             "Jingliu",
             "Mortenax Blade",
             "Robin Summeretto",
-            "Gallagher"
+            "Hyacine"
           ],
           "character_assets": [
             {
@@ -4798,25 +4598,25 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-              "local_name": "gallagher_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3350"
+            "Avg. score (E2)": "–"
           },
           "raw_metrics": {},
           "character_slugs": [
             "jingliu",
             "blade-mortenax",
             "robin-summeretto",
-            "gallagher"
+            "hyacine"
           ],
           "members": [
             {
@@ -4859,129 +4659,6 @@
               }
             },
             {
-              "name": "Gallagher",
-              "slug": "gallagher",
-              "official_id": 1301,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/gallagher",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-                "local_name": "gallagher_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3350",
-                "value": 3350.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Jingliu",
-            "Cyrene",
-            "Robin Summeretto",
-            "Hyacine"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-              "local_name": "jingliu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "local_name": "cyrene_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "local_name": "hyacine_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3417"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "jingliu",
-            "cyrene",
-            "robin-summeretto",
-            "hyacine"
-          ],
-          "members": [
-            {
-              "name": "Jingliu",
-              "slug": "jingliu",
-              "official_id": 1212,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/jingliu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
-                "local_name": "jingliu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-              }
-            },
-            {
-              "name": "Cyrene",
-              "slug": "cyrene",
-              "official_id": 1415,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "local_name": "cyrene_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-              }
-            },
-            {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-              }
-            },
-            {
               "name": "Hyacine",
               "slug": "hyacine",
               "official_id": 1409,
@@ -5007,8 +4684,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3417",
-                "value": 3417.0,
+                "display": "–",
+                "value": null,
                 "unit": "score"
               }
             }
@@ -5051,7 +4728,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5140,9 +4817,9 @@
         {
           "characters": [
             "Jingliu",
-            "Himeko Nova",
-            "Trailblazer • Remembrance",
-            "Huohuo"
+            "Cipher",
+            "Robin Summeretto",
+            "Hyacine"
           ],
           "character_assets": [
             {
@@ -5153,28 +4830,28 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-              "local_name": "himeko-nova_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+              "local_name": "cipher_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "local_name": "trailblazer-remembrance_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "local_name": "huohuo_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5183,9 +4860,9 @@
           "raw_metrics": {},
           "character_slugs": [
             "jingliu",
-            "himeko-nova",
-            "trailblazer-remembrance",
-            "huohuo"
+            "cipher",
+            "robin-summeretto",
+            "hyacine"
           ],
           "members": [
             {
@@ -5202,42 +4879,42 @@
               }
             },
             {
-              "name": "Himeko Nova",
-              "slug": "himeko-nova",
-              "official_id": 1510,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
+              "name": "Cipher",
+              "slug": "cipher",
+              "official_id": 1406,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cipher",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-                "local_name": "himeko-nova_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+                "local_name": "cipher_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
               }
             },
             {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
               }
             },
             {
-              "name": "Huohuo",
-              "slug": "huohuo",
-              "official_id": 1217,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "local_name": "huohuo_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
               }
             }
           ],
@@ -5262,25 +4939,25 @@
         },
         {
           "characters": [
+            "Silver Wolf • Lv. 999",
             "Jingliu",
-            "Blade",
             "Tribbie",
             "Hyacine"
           ],
           "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+            },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
               "provider": "prydwen",
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
               "local_name": "jingliu_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade_icon.webp",
-              "local_name": "blade_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
@@ -5297,7 +4974,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5305,12 +4982,25 @@
           },
           "raw_metrics": {},
           "character_slugs": [
+            "silver-wolf-lv-999",
             "jingliu",
-            "blade",
             "tribbie",
             "hyacine"
           ],
           "members": [
+            {
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
+              }
+            },
             {
               "name": "Jingliu",
               "slug": "jingliu",
@@ -5322,19 +5012,6 @@
                 "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp",
                 "local_name": "jingliu_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jingliu_icon.webp"
-              }
-            },
-            {
-              "name": "Blade",
-              "slug": "blade",
-              "official_id": 1205,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/blade",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade_icon.webp",
-                "local_name": "blade_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade_icon.webp"
               }
             },
             {
@@ -5386,7 +5063,7 @@
       ],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": "4.7.1 — Navigator's Netherveil"
+      "phase": "4.8.1 — Militant Celestial"
     },
     {
       "mode": "anomaly",

@@ -1,9 +1,9 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/feixiao",
-    "fetched_at": "2026-12-29T10:23:26.779015Z",
+    "fetched_at": "2027-01-01T10:36:54.364477Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "029c233a5ad2a0ac67fc3f17d29d38d957ad714170eafb4a4472a1658f98babd",
+    "content_sha256": "41ed4331a4bf2b94b1a3cfc8fca2e33083d9a3847ab1c250dcfa23c5b57d97fd",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
@@ -13,15 +13,15 @@
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-29T10:23:27.692388Z",
+        "fetched_at": "2027-01-01T10:36:54.389778Z",
         "updated_on": null,
-        "content_sha256": "44db613b76bc5245a34b47bc13d30152d6b0b2fc9c995697a1171ef37917372d",
+        "content_sha256": "d12563c8cad98b503df4519ee201db1492db23fad18a003709aa5433be4de9e3",
         "parser_version": 1,
         "extraction": "json"
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/character.json",
-        "fetched_at": "2026-12-29T10:23:28.187382Z",
+        "fetched_at": "2027-01-01T10:36:54.895820Z",
         "updated_on": null,
         "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
@@ -29,7 +29,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
-        "fetched_at": "2026-12-29T10:23:28.691471Z",
+        "fetched_at": "2027-01-01T10:36:55.401703Z",
         "updated_on": null,
         "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
@@ -37,7 +37,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
-        "fetched_at": "2026-12-29T10:23:29.190521Z",
+        "fetched_at": "2027-01-01T10:36:55.905078Z",
         "updated_on": null,
         "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
@@ -46,7 +46,7 @@
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:23:26.779015Z",
+  "generated_at": "2027-01-01T10:36:54.364477Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1308,35 +1308,35 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 193,
+    "sample_size": 113,
     "sample_scope": "source_snapshot",
     "modes": [
       {
         "mode": "moc",
         "label": "Memory of Chaos",
         "phase": "4.7.1 — Echo of Darkness",
-        "sample_size": 47,
+        "sample_size": 60,
         "partners": null
       },
       {
         "mode": "pf",
         "label": "Pure Fiction",
         "phase": "4.7.1 — Fiction Made Truth",
-        "sample_size": 32,
+        "sample_size": 34,
         "partners": null
       },
       {
         "mode": "as",
         "label": "Apocalyptic Shadow",
-        "phase": "4.7.1 — Navigator's Netherveil",
-        "sample_size": 69,
+        "phase": "4.8.1 — Militant Celestial",
+        "sample_size": 19,
         "partners": null
       },
       {
         "mode": "aa",
         "label": "Anomaly Arbitration",
         "phase": "4.7.1 — Hidden Stage",
-        "sample_size": 45,
+        "sample_size": null,
         "partners": null
       }
     ],
@@ -1364,8 +1364,8 @@
           }
         ],
         "usage": {
-          "display": "94.34%",
-          "value": 94.34,
+          "display": "98.73%",
+          "value": 98.73,
           "unit": "percent"
         },
         "label": null
@@ -1374,16 +1374,16 @@
         "items": [
           {
             "item": {
-              "name": "Worrisome, Blissful",
+              "name": "In the Night",
               "slug": null,
-              "official_id": 23016,
+              "official_id": 23001,
               "page_url": null,
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/worrisome-blissful_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/in-the-night_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/worrisome-blissful_icon.webp",
-                "local_name": "worrisome-blissful_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/worrisome-blissful_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/in-the-night_icon.webp",
+                "local_name": "in-the-night_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/in-the-night_icon.webp"
               }
             },
             "pieces": null,
@@ -1392,120 +1392,8 @@
           }
         ],
         "usage": {
-          "display": "2.1%",
-          "value": 2.1,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Baptism of Pure Thought",
-              "slug": null,
-              "official_id": 23020,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/baptism-of-pure-thought_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/baptism-of-pure-thought_icon.webp",
-                "local_name": "baptism-of-pure-thought_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/baptism-of-pure-thought_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "1.46%",
-          "value": 1.46,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "The Finale of a Lie",
-              "slug": null,
-              "official_id": 23056,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-finale-of-a-lie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-finale-of-a-lie_icon.webp",
-                "local_name": "the-finale-of-a-lie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-finale-of-a-lie_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "0.77%",
-          "value": 0.77,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Only Silence Remains",
-              "slug": null,
-              "official_id": 21003,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/only-silence-remains_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/only-silence-remains_icon.webp",
-                "local_name": "only-silence-remains_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/only-silence-remains_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "0.69%",
-          "value": 0.69,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Swordplay",
-              "slug": null,
-              "official_id": 21010,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/swordplay_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/swordplay_icon.webp",
-                "local_name": "swordplay_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/swordplay_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "0.65%",
-          "value": 0.65,
+          "display": "1.27%",
+          "value": 1.27,
           "unit": "percent"
         },
         "label": null
@@ -1534,8 +1422,8 @@
           }
         ],
         "usage": {
-          "display": "76.52%",
-          "value": 76.52,
+          "display": "72.24%",
+          "value": 72.24,
           "unit": "percent"
         },
         "label": null
@@ -1562,8 +1450,8 @@
           }
         ],
         "usage": {
-          "display": "23.48%",
-          "value": 23.48,
+          "display": "25.29%",
+          "value": 25.29,
           "unit": "percent"
         },
         "label": null
@@ -1592,8 +1480,8 @@
           }
         ],
         "usage": {
-          "display": "97.8%",
-          "value": 97.8,
+          "display": "97.28%",
+          "value": 97.28,
           "unit": "percent"
         },
         "label": null
@@ -1620,8 +1508,8 @@
           }
         ],
         "usage": {
-          "display": "2.2%",
-          "value": 2.2,
+          "display": "2.72%",
+          "value": 2.72,
           "unit": "percent"
         },
         "label": null
@@ -1648,8 +1536,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
             },
             "usage": {
-              "display": "65.44%",
-              "value": 65.44,
+              "display": "70.2%",
+              "value": 70.2,
               "unit": "percent"
             }
           },
@@ -1663,8 +1551,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
             },
             "usage": {
-              "display": "33.1%",
-              "value": 33.1,
+              "display": "26.33%",
+              "value": 26.33,
               "unit": "percent"
             }
           },
@@ -1678,8 +1566,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "1.13%",
-              "value": 1.13,
+              "display": "2.07%",
+              "value": 2.07,
               "unit": "percent"
             }
           }
@@ -1705,8 +1593,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "65.06%",
-              "value": 65.06,
+              "display": "57.75%",
+              "value": 57.75,
               "unit": "percent"
             }
           },
@@ -1720,8 +1608,23 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
             },
             "usage": {
-              "display": "34.94%",
-              "value": 34.94,
+              "display": "39.86%",
+              "value": 39.86,
+              "unit": "percent"
+            }
+          },
+          {
+            "stat": "HP",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
+              "local_name": "stat_hp.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
+            },
+            "usage": {
+              "display": "0.33%",
+              "value": 0.33,
               "unit": "percent"
             }
           }
@@ -1747,8 +1650,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_winddmg.webp"
             },
             "usage": {
-              "display": "89.65%",
-              "value": 89.65,
+              "display": "88.68%",
+              "value": 88.68,
               "unit": "percent"
             }
           },
@@ -1762,8 +1665,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "10.35%",
-              "value": 10.35,
+              "display": "11.32%",
+              "value": 11.32,
               "unit": "percent"
             }
           }
@@ -1801,8 +1704,8 @@
       {
         "level": 0,
         "usage": {
-          "display": "14.85%",
-          "value": 14.85,
+          "display": "10.17%",
+          "value": 10.17,
           "unit": "percent"
         },
         "icon": {
@@ -1816,8 +1719,8 @@
       {
         "level": 1,
         "usage": {
-          "display": "2.05%",
-          "value": 2.05,
+          "display": "1.69%",
+          "value": 1.69,
           "unit": "percent"
         },
         "icon": {
@@ -1831,8 +1734,8 @@
       {
         "level": 2,
         "usage": {
-          "display": "48.22%",
-          "value": 48.22,
+          "display": "52.22%",
+          "value": 52.22,
           "unit": "percent"
         },
         "icon": {
@@ -1861,8 +1764,8 @@
       {
         "level": 4,
         "usage": {
-          "display": "4.15%",
-          "value": 4.15,
+          "display": "2.47%",
+          "value": 2.47,
           "unit": "percent"
         },
         "icon": {
@@ -1891,8 +1794,8 @@
       {
         "level": 6,
         "usage": {
-          "display": "30.73%",
-          "value": 30.73,
+          "display": "33.45%",
+          "value": 33.45,
           "unit": "percent"
         },
         "icon": {
@@ -2010,12 +1913,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/feixiao",
-    "fetched_at": "2026-12-29T10:23:26.779015Z",
+    "fetched_at": "2027-01-01T10:36:54.364477Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "029c233a5ad2a0ac67fc3f17d29d38d957ad714170eafb4a4472a1658f98babd",
+    "html_sha256": "41ed4331a4bf2b94b1a3cfc8fca2e33083d9a3847ab1c250dcfa23c5b57d97fd",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -3233,6 +3136,129 @@
         {
           "characters": [
             "Feixiao",
+            "Ashveil",
+            "Moze",
+            "Mortenax Blade"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "local_name": "feixiao_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "local_name": "ashveil_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/moze_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/moze_icon.webp",
+              "local_name": "moze_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/moze_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            }
+          ],
+          "rank": 96,
+          "application_rate": "0.01%",
+          "performance": {
+            "Avg. cycles": "0",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "feixiao",
+            "ashveil",
+            "moze",
+            "blade-mortenax"
+          ],
+          "members": [
+            {
+              "name": "Feixiao",
+              "slug": "feixiao",
+              "official_id": 1220,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "local_name": "feixiao_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+              }
+            },
+            {
+              "name": "Ashveil",
+              "slug": "ashveil",
+              "official_id": 1504,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "local_name": "ashveil_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
+              }
+            },
+            {
+              "name": "Moze",
+              "slug": "moze",
+              "official_id": 1223,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/moze",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/moze_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/moze_icon.webp",
+                "local_name": "moze_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/moze_icon.webp"
+              }
+            },
+            {
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "0",
+                "value": 0.0,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Feixiao",
             "Cipher",
             "Robin",
             "Dan Heng • Permansor Terrae"
@@ -3267,7 +3293,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3356,6 +3382,129 @@
         {
           "characters": [
             "Feixiao",
+            "Ashveil",
+            "Cipher",
+            "Dan Heng • Permansor Terrae"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "local_name": "feixiao_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "local_name": "ashveil_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+              "local_name": "cipher_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "local_name": "dan-heng-permansor-terrae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "5"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "feixiao",
+            "ashveil",
+            "cipher",
+            "dan-heng-permansor-terrae"
+          ],
+          "members": [
+            {
+              "name": "Feixiao",
+              "slug": "feixiao",
+              "official_id": 1220,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "local_name": "feixiao_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+              }
+            },
+            {
+              "name": "Ashveil",
+              "slug": "ashveil",
+              "official_id": 1504,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "local_name": "ashveil_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
+              }
+            },
+            {
+              "name": "Cipher",
+              "slug": "cipher",
+              "official_id": 1406,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cipher",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+                "local_name": "cipher_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
+              }
+            },
+            {
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "5",
+                "value": 5.0,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Feixiao",
             "Mortenax Blade",
             "Robin Summeretto",
             "Dan Heng • Permansor Terrae"
@@ -3390,7 +3539,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3513,7 +3662,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3636,11 +3785,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
+            "Avg. cycles (E2)": "12"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -3715,131 +3864,8 @@
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Feixiao",
-            "Ashveil",
-            "Mortenax Blade",
-            "Tribbie"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "local_name": "feixiao_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-              "local_name": "ashveil_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "local_name": "blade-mortenax_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "local_name": "tribbie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            }
-          ],
-          "rank": 211,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "0.5"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "feixiao",
-            "ashveil",
-            "blade-mortenax",
-            "tribbie"
-          ],
-          "members": [
-            {
-              "name": "Feixiao",
-              "slug": "feixiao",
-              "official_id": 1220,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "local_name": "feixiao_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-              }
-            },
-            {
-              "name": "Ashveil",
-              "slug": "ashveil",
-              "official_id": 1504,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-                "local_name": "ashveil_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
-              }
-            },
-            {
-              "name": "Mortenax Blade",
-              "slug": "blade-mortenax",
-              "official_id": 1507,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "local_name": "blade-mortenax_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "0.5",
-                "value": 0.5,
+                "display": "12",
+                "value": 12.0,
                 "unit": "cycles"
               }
             }
@@ -3882,7 +3908,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3971,6 +3997,129 @@
         {
           "characters": [
             "Feixiao",
+            "Mortenax Blade",
+            "Robin Summeretto",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "local_name": "feixiao_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "11"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "feixiao",
+            "blade-mortenax",
+            "robin-summeretto",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "Feixiao",
+              "slug": "feixiao",
+              "official_id": 1220,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "local_name": "feixiao_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+              }
+            },
+            {
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "11",
+                "value": 11.0,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Feixiao",
             "Ashveil",
             "Robin",
             "Hyacine"
@@ -4005,7 +4154,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -4095,8 +4244,8 @@
           "characters": [
             "Feixiao",
             "Ashveil",
-            "Robin",
-            "Aventurine"
+            "Mortenax Blade",
+            "Tribbie"
           ],
           "character_assets": [
             {
@@ -4114,32 +4263,32 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
-              "local_name": "robin_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
-              "local_name": "aventurine_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
+            "Avg. cycles (E2)": "0"
           },
           "raw_metrics": {},
           "character_slugs": [
             "feixiao",
             "ashveil",
-            "robin",
-            "aventurine"
+            "blade-mortenax",
+            "tribbie"
           ],
           "members": [
             {
@@ -4169,129 +4318,6 @@
               }
             },
             {
-              "name": "Robin",
-              "slug": "robin",
-              "official_id": 1309,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
-                "local_name": "robin_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
-              }
-            },
-            {
-              "name": "Aventurine",
-              "slug": "aventurine",
-              "official_id": 1304,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
-                "local_name": "aventurine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Feixiao",
-            "Acheron",
-            "Mortenax Blade",
-            "Robin Summeretto"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "local_name": "feixiao_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-              "local_name": "acheron_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "local_name": "blade-mortenax_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-            }
-          ],
-          "rank": 211,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "feixiao",
-            "acheron",
-            "blade-mortenax",
-            "robin-summeretto"
-          ],
-          "members": [
-            {
-              "name": "Feixiao",
-              "slug": "feixiao",
-              "official_id": 1220,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "local_name": "feixiao_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-              }
-            },
-            {
-              "name": "Acheron",
-              "slug": "acheron",
-              "official_id": 1308,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/acheron",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-                "local_name": "acheron_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
-              }
-            },
-            {
               "name": "Mortenax Blade",
               "slug": "blade-mortenax",
               "official_id": 1507,
@@ -4305,16 +4331,16 @@
               }
             },
             {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
               }
             }
           ],
@@ -4330,131 +4356,8 @@
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Feixiao",
-            "Bronya",
-            "Cipher",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "local_name": "feixiao_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "local_name": "bronya_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
-              "local_name": "cipher_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 211,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "feixiao",
-            "bronya",
-            "cipher",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "Feixiao",
-              "slug": "feixiao",
-              "official_id": 1220,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "local_name": "feixiao_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-              }
-            },
-            {
-              "name": "Bronya",
-              "slug": "bronya",
-              "official_id": 1101,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "local_name": "bronya_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-              }
-            },
-            {
-              "name": "Cipher",
-              "slug": "cipher",
-              "official_id": 1406,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cipher",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
-                "local_name": "cipher_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
+                "display": "0",
+                "value": 0.0,
                 "unit": "cycles"
               }
             }
@@ -4506,7 +4409,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4629,7 +4532,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4752,7 +4655,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4875,7 +4778,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4998,7 +4901,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5121,7 +5024,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5244,7 +5147,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5334,6 +5237,129 @@
           "characters": [
             "Feixiao",
             "Ashveil",
+            "Robin Summeretto",
+            "Dan Heng • Permansor Terrae"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "local_name": "feixiao_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "local_name": "ashveil_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "local_name": "dan-heng-permansor-terrae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+            }
+          ],
+          "rank": 615,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "28680"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "feixiao",
+            "ashveil",
+            "robin-summeretto",
+            "dan-heng-permansor-terrae"
+          ],
+          "members": [
+            {
+              "name": "Feixiao",
+              "slug": "feixiao",
+              "official_id": 1220,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "local_name": "feixiao_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+              }
+            },
+            {
+              "name": "Ashveil",
+              "slug": "ashveil",
+              "official_id": 1504,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "local_name": "ashveil_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            {
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "28680",
+                "value": 28680.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Feixiao",
+            "Ashveil",
             "Tribbie",
             "Dan Heng • Permansor Terrae"
           ],
@@ -5367,7 +5393,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5490,7 +5516,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5575,12 +5601,21 @@
               }
             }
           ]
-        },
+        }
+      ],
+      "source_file": null,
+      "source_path": "embedded.teams.pf",
+      "phase": "4.7.1 — Fiction Made Truth"
+    },
+    {
+      "mode": "as",
+      "label": "Apocalyptic Shadow",
+      "variants": [
         {
           "characters": [
             "Feixiao",
+            "Mortenax Blade",
             "Robin",
-            "Sparkle",
             "Dan Heng • Permansor Terrae"
           ],
           "character_assets": [
@@ -5592,18 +5627,18 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
             },
             {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            },
+            {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
               "provider": "prydwen",
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
               "local_name": "robin_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "local_name": "sparkle_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
@@ -5613,17 +5648,17 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "–"
+            "Avg. score (E2)": "3280"
           },
           "raw_metrics": {},
           "character_slugs": [
             "feixiao",
+            "blade-mortenax",
             "robin",
-            "sparkle",
             "dan-heng-permansor-terrae"
           ],
           "members": [
@@ -5641,6 +5676,19 @@
               }
             },
             {
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+              }
+            },
+            {
               "name": "Robin",
               "slug": "robin",
               "official_id": 1309,
@@ -5651,19 +5699,6 @@
                 "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
                 "local_name": "robin_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
-              }
-            },
-            {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
               }
             },
             {
@@ -5692,22 +5727,13 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "–",
-                "value": null,
+                "display": "3280",
+                "value": 3280.0,
                 "unit": "score"
               }
             }
           ]
-        }
-      ],
-      "source_file": null,
-      "source_path": "embedded.teams.pf",
-      "phase": "4.7.1 — Fiction Made Truth"
-    },
-    {
-      "mode": "as",
-      "label": "Apocalyptic Shadow",
-      "variants": [
+        },
         {
           "characters": [
             "Feixiao",
@@ -5745,11 +5771,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 237,
-          "application_rate": "0.01%",
+          "rank": 351,
+          "application_rate": "0%",
           "performance": {
-            "Avg. score": "3302",
-            "Avg. score (E2)": "3495"
+            "Avg. score": "–",
+            "Avg. score (E2)": "3460"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -5816,16 +5842,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3302",
-                "value": 3302.0,
+                "display": "–",
+                "value": null,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3495",
-                "value": 3495.0,
+                "display": "3460",
+                "value": 3460.0,
                 "unit": "score"
               }
             }
@@ -5834,9 +5860,9 @@
         {
           "characters": [
             "Feixiao",
-            "Acheron",
             "Ashveil",
-            "Mortenax Blade"
+            "Mortenax Blade",
+            "Hyacine"
           ],
           "character_assets": [
             {
@@ -5845,13 +5871,6 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
               "local_name": "feixiao_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-              "local_name": "acheron_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
@@ -5866,20 +5885,27 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
               "local_name": "blade-mortenax_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 237,
-          "application_rate": "0.01%",
+          "rank": 351,
+          "application_rate": "0%",
           "performance": {
-            "Avg. score": "3554",
-            "Avg. score (E2)": "3821"
+            "Avg. score": "–",
+            "Avg. score (E2)": "3182"
           },
           "raw_metrics": {},
           "character_slugs": [
             "feixiao",
-            "acheron",
             "ashveil",
-            "blade-mortenax"
+            "blade-mortenax",
+            "hyacine"
           ],
           "members": [
             {
@@ -5893,19 +5919,6 @@
                 "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
                 "local_name": "feixiao_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-              }
-            },
-            {
-              "name": "Acheron",
-              "slug": "acheron",
-              "official_id": 1308,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/acheron",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-                "local_name": "acheron_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
               }
             },
             {
@@ -5933,22 +5946,35 @@
                 "local_name": "blade-mortenax_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
               }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
             }
           ],
           "measurements": [
             {
               "label": "Avg. score",
               "value": {
-                "display": "3554",
-                "value": 3554.0,
+                "display": "–",
+                "value": null,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3821",
-                "value": 3821.0,
+                "display": "3182",
+                "value": 3182.0,
                 "unit": "score"
               }
             }
@@ -5958,7 +5984,7 @@
           "characters": [
             "Feixiao",
             "Ashveil",
-            "Robin Summeretto",
+            "Robin",
             "Aventurine"
           ],
           "character_assets": [
@@ -5977,11 +6003,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+              "local_name": "robin_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
@@ -5991,17 +6017,17 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3349"
+            "Avg. score (E2)": "3136"
           },
           "raw_metrics": {},
           "character_slugs": [
             "feixiao",
             "ashveil",
-            "robin-summeretto",
+            "robin",
             "aventurine"
           ],
           "members": [
@@ -6032,16 +6058,16 @@
               }
             },
             {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "name": "Robin",
+              "slug": "robin",
+              "official_id": 1309,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+                "local_name": "robin_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
               }
             },
             {
@@ -6070,8 +6096,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3349",
-                "value": 3349.0,
+                "display": "3136",
+                "value": 3136.0,
                 "unit": "score"
               }
             }
@@ -6081,8 +6107,8 @@
           "characters": [
             "Feixiao",
             "Cipher",
-            "Robin",
-            "Dan Heng • Permansor Terrae"
+            "Mortenax Blade",
+            "Robin Summeretto"
           ],
           "character_assets": [
             {
@@ -6100,32 +6126,32 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
-              "local_name": "robin_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3069"
+            "Avg. score (E2)": "–"
           },
           "raw_metrics": {},
           "character_slugs": [
             "feixiao",
             "cipher",
-            "robin",
-            "dan-heng-permansor-terrae"
+            "blade-mortenax",
+            "robin-summeretto"
           ],
           "members": [
             {
@@ -6155,485 +6181,6 @@
               }
             },
             {
-              "name": "Robin",
-              "slug": "robin",
-              "official_id": 1309,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
-                "local_name": "robin_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3069",
-                "value": 3069.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Feixiao",
-            "Ashveil",
-            "Mortenax Blade",
-            "Huohuo"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "local_name": "feixiao_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-              "local_name": "ashveil_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "local_name": "blade-mortenax_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "local_name": "huohuo_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3611"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "feixiao",
-            "ashveil",
-            "blade-mortenax",
-            "huohuo"
-          ],
-          "members": [
-            {
-              "name": "Feixiao",
-              "slug": "feixiao",
-              "official_id": 1220,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "local_name": "feixiao_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-              }
-            },
-            {
-              "name": "Ashveil",
-              "slug": "ashveil",
-              "official_id": 1504,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-                "local_name": "ashveil_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
-              }
-            },
-            {
-              "name": "Mortenax Blade",
-              "slug": "blade-mortenax",
-              "official_id": 1507,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "local_name": "blade-mortenax_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-              }
-            },
-            {
-              "name": "Huohuo",
-              "slug": "huohuo",
-              "official_id": 1217,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "local_name": "huohuo_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3611",
-                "value": 3611.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Feixiao",
-            "Mortenax Blade",
-            "Tribbie",
-            "Huohuo"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "local_name": "feixiao_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "local_name": "blade-mortenax_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "local_name": "tribbie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "local_name": "huohuo_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3283"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "feixiao",
-            "blade-mortenax",
-            "tribbie",
-            "huohuo"
-          ],
-          "members": [
-            {
-              "name": "Feixiao",
-              "slug": "feixiao",
-              "official_id": 1220,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "local_name": "feixiao_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-              }
-            },
-            {
-              "name": "Mortenax Blade",
-              "slug": "blade-mortenax",
-              "official_id": 1507,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "local_name": "blade-mortenax_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            },
-            {
-              "name": "Huohuo",
-              "slug": "huohuo",
-              "official_id": 1217,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "local_name": "huohuo_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3283",
-                "value": 3283.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Feixiao",
-            "Ashveil",
-            "Tribbie",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "local_name": "feixiao_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-              "local_name": "ashveil_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "local_name": "tribbie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3358"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "feixiao",
-            "ashveil",
-            "tribbie",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "Feixiao",
-              "slug": "feixiao",
-              "official_id": 1220,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "local_name": "feixiao_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-              }
-            },
-            {
-              "name": "Ashveil",
-              "slug": "ashveil",
-              "official_id": 1504,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-                "local_name": "ashveil_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3358",
-                "value": 3358.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Feixiao",
-            "Mortenax Blade",
-            "Robin Summeretto",
-            "Hyacine"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-              "local_name": "feixiao_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "local_name": "blade-mortenax_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "local_name": "hyacine_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3576"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "feixiao",
-            "blade-mortenax",
-            "robin-summeretto",
-            "hyacine"
-          ],
-          "members": [
-            {
-              "name": "Feixiao",
-              "slug": "feixiao",
-              "official_id": 1220,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
-                "local_name": "feixiao_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
-              }
-            },
-            {
               "name": "Mortenax Blade",
               "slug": "blade-mortenax",
               "official_id": 1507,
@@ -6658,18 +6205,128 @@
                 "local_name": "robin-summeretto_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
               }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
             },
             {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Feixiao",
+            "Ashveil",
+            "Mortenax Blade",
+            "Luocha"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "local_name": "feixiao_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "local_name": "ashveil_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+              "local_name": "luocha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3451"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "feixiao",
+            "ashveil",
+            "blade-mortenax",
+            "luocha"
+          ],
+          "members": [
+            {
+              "name": "Feixiao",
+              "slug": "feixiao",
+              "official_id": 1220,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "local_name": "feixiao_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+              }
+            },
+            {
+              "name": "Ashveil",
+              "slug": "ashveil",
+              "official_id": 1504,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "local_name": "ashveil_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
+              }
+            },
+            {
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+              }
+            },
+            {
+              "name": "Luocha",
+              "slug": "luocha",
+              "official_id": 1203,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/luocha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+                "local_name": "luocha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp"
               }
             }
           ],
@@ -6685,8 +6342,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3576",
-                "value": 3576.0,
+                "display": "3451",
+                "value": 3451.0,
                 "unit": "score"
               }
             }
@@ -6729,11 +6386,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3643"
+            "Avg. score (E2)": "–"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -6808,8 +6465,131 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3643",
-                "value": 3643.0,
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Feixiao",
+            "Ashveil",
+            "Tribbie",
+            "Dan Heng • Permansor Terrae"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "local_name": "feixiao_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "local_name": "ashveil_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "local_name": "dan-heng-permansor-terrae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "feixiao",
+            "ashveil",
+            "tribbie",
+            "dan-heng-permansor-terrae"
+          ],
+          "members": [
+            {
+              "name": "Feixiao",
+              "slug": "feixiao",
+              "official_id": 1220,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "local_name": "feixiao_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+              }
+            },
+            {
+              "name": "Ashveil",
+              "slug": "ashveil",
+              "official_id": 1504,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "local_name": "ashveil_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            },
+            {
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
                 "unit": "score"
               }
             }
@@ -6820,7 +6600,7 @@
             "Feixiao",
             "Ashveil",
             "Mortenax Blade",
-            "Ruan Mei"
+            "Huohuo"
           ],
           "character_assets": [
             {
@@ -6845,25 +6625,25 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
-              "local_name": "ruan-mei_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "local_name": "huohuo_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3848"
+            "Avg. score (E2)": "3620"
           },
           "raw_metrics": {},
           "character_slugs": [
             "feixiao",
             "ashveil",
             "blade-mortenax",
-            "ruan-mei"
+            "huohuo"
           ],
           "members": [
             {
@@ -6906,16 +6686,16 @@
               }
             },
             {
-              "name": "Ruan Mei",
-              "slug": "ruan-mei",
-              "official_id": 1303,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/ruan-mei",
+              "name": "Huohuo",
+              "slug": "huohuo",
+              "official_id": 1217,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
-                "local_name": "ruan-mei_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "local_name": "huohuo_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
               }
             }
           ],
@@ -6931,8 +6711,131 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3848",
-                "value": 3848.0,
+                "display": "3620",
+                "value": 3620.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Feixiao",
+            "Aventurine Waveflair",
+            "Aha",
+            "Aventurine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+              "local_name": "feixiao_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "local_name": "aventurine-waveflair_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+              "local_name": "aventurine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3545"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "feixiao",
+            "aventurine-waveflair",
+            "aha",
+            "aventurine"
+          ],
+          "members": [
+            {
+              "name": "Feixiao",
+              "slug": "feixiao",
+              "official_id": 1220,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/feixiao",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp",
+                "local_name": "feixiao_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/feixiao_icon.webp"
+              }
+            },
+            {
+              "name": "Aventurine Waveflair",
+              "slug": "aventurine-waveflair",
+              "official_id": 1513,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine-waveflair",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "local_name": "aventurine-waveflair_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+              }
+            },
+            {
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Aventurine",
+              "slug": "aventurine",
+              "official_id": 1304,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+                "local_name": "aventurine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3545",
+                "value": 3545.0,
                 "unit": "score"
               }
             }
@@ -6941,7 +6844,7 @@
       ],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": "4.7.1 — Navigator's Netherveil"
+      "phase": "4.8.1 — Militant Celestial"
     },
     {
       "mode": "anomaly",

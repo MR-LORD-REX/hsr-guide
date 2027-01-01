@@ -1,9 +1,9 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/herta",
-    "fetched_at": "2026-12-29T10:24:07.664003Z",
+    "fetched_at": "2027-01-01T10:37:32.704296Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "78ee6f98f8fafd75488ec029d021fe8787f0597ba8e53d9bc04edf88452a0805",
+    "content_sha256": "2681ab2e9848c8f59acd1bba7fce45904518f8a2669b9d04eb5055c55d5350f3",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
@@ -13,15 +13,15 @@
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-29T10:24:07.674288Z",
+        "fetched_at": "2027-01-01T10:37:33.567630Z",
         "updated_on": null,
-        "content_sha256": "44db613b76bc5245a34b47bc13d30152d6b0b2fc9c995697a1171ef37917372d",
+        "content_sha256": "d12563c8cad98b503df4519ee201db1492db23fad18a003709aa5433be4de9e3",
         "parser_version": 1,
         "extraction": "json"
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/character.json",
-        "fetched_at": "2026-12-29T10:24:08.176040Z",
+        "fetched_at": "2027-01-01T10:37:34.069962Z",
         "updated_on": null,
         "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
@@ -29,7 +29,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
-        "fetched_at": "2026-12-29T10:24:08.679641Z",
+        "fetched_at": "2027-01-01T10:37:34.582940Z",
         "updated_on": null,
         "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
@@ -37,7 +37,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
-        "fetched_at": "2026-12-29T10:24:09.180468Z",
+        "fetched_at": "2027-01-01T10:37:35.075185Z",
         "updated_on": null,
         "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
@@ -46,7 +46,7 @@
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:24:07.664003Z",
+  "generated_at": "2027-01-01T10:37:32.704296Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1004,35 +1004,35 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 168,
+    "sample_size": 187,
     "sample_scope": "source_snapshot",
     "modes": [
       {
         "mode": "moc",
         "label": "Memory of Chaos",
         "phase": "4.7.1 — Echo of Darkness",
-        "sample_size": 12,
+        "sample_size": 19,
         "partners": null
       },
       {
         "mode": "pf",
         "label": "Pure Fiction",
         "phase": "4.7.1 — Fiction Made Truth",
-        "sample_size": 131,
+        "sample_size": 137,
         "partners": null
       },
       {
         "mode": "as",
         "label": "Apocalyptic Shadow",
-        "phase": "4.7.1 — Navigator's Netherveil",
-        "sample_size": 12,
+        "phase": "4.8.1 — Militant Celestial",
+        "sample_size": 31,
         "partners": null
       },
       {
         "mode": "aa",
         "label": "Anomaly Arbitration",
         "phase": "4.7.1 — Hidden Stage",
-        "sample_size": 13,
+        "sample_size": null,
         "partners": null
       }
     ],
@@ -1060,36 +1060,8 @@
           }
         ],
         "usage": {
-          "display": "53.1%",
-          "value": 53.1,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "The Birth of the Self",
-              "slug": null,
-              "official_id": 21006,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-birth-of-the-self_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-birth-of-the-self_icon.webp",
-                "local_name": "the-birth-of-the-self_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-birth-of-the-self_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "15.4%",
-          "value": 15.4,
+          "display": "59.56%",
+          "value": 59.56,
           "unit": "percent"
         },
         "label": null
@@ -1116,8 +1088,8 @@
           }
         ],
         "usage": {
-          "display": "15.4%",
-          "value": 15.4,
+          "display": "16.67%",
+          "value": 16.67,
           "unit": "percent"
         },
         "label": null
@@ -1144,8 +1116,36 @@
           }
         ],
         "usage": {
-          "display": "11.9%",
-          "value": 11.9,
+          "display": "12.92%",
+          "value": 12.92,
+          "unit": "percent"
+        },
+        "label": null
+      },
+      {
+        "items": [
+          {
+            "item": {
+              "name": "The Birth of the Self",
+              "slug": null,
+              "official_id": 21006,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-birth-of-the-self_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-birth-of-the-self_icon.webp",
+                "local_name": "the-birth-of-the-self_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/the-birth-of-the-self_icon.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "9.17%",
+          "value": 9.17,
           "unit": "percent"
         },
         "label": null
@@ -1172,70 +1172,14 @@
           }
         ],
         "usage": {
-          "display": "2.21%",
-          "value": 2.21,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Eternal Calculus",
-              "slug": null,
-              "official_id": 24004,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/eternal-calculus_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/eternal-calculus_icon.webp",
-                "local_name": "eternal-calculus_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/eternal-calculus_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "1.99%",
-          "value": 1.99,
+          "display": "1.68%",
+          "value": 1.68,
           "unit": "percent"
         },
         "label": null
       }
     ],
     "relic_sets": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Scholar Lost in Erudition",
-              "slug": null,
-              "official_id": 122,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
-                "local_name": "scholar-lost-in-erudition.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "27.79%",
-          "value": 27.79,
-          "unit": "percent"
-        },
-        "label": null
-      },
       {
         "items": [
           {
@@ -1258,8 +1202,8 @@
           }
         ],
         "usage": {
-          "display": "27.52%",
-          "value": 27.52,
+          "display": "33.33%",
+          "value": 33.33,
           "unit": "percent"
         },
         "label": null
@@ -1286,8 +1230,36 @@
           }
         ],
         "usage": {
-          "display": "21.59%",
-          "value": 21.59,
+          "display": "24.16%",
+          "value": 24.16,
+          "unit": "percent"
+        },
+        "label": null
+      },
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Scholar Lost in Erudition",
+              "slug": null,
+              "official_id": 122,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp",
+                "local_name": "scholar-lost-in-erudition.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/scholar-lost-in-erudition.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "24.16%",
+          "value": 24.16,
           "unit": "percent"
         },
         "label": null
@@ -1332,8 +1304,8 @@
           }
         ],
         "usage": {
-          "display": "7.7%",
-          "value": 7.7,
+          "display": "9.17%",
+          "value": 9.17,
           "unit": "percent"
         },
         "label": null
@@ -1360,8 +1332,8 @@
           }
         ],
         "usage": {
-          "display": "7.7%",
-          "value": 7.7,
+          "display": "9.17%",
+          "value": 9.17,
           "unit": "percent"
         },
         "label": null
@@ -1372,16 +1344,16 @@
         "items": [
           {
             "item": {
-              "name": "Izumo Gensei and Takama Divine Realm",
+              "name": "Sigonia, the Unclaimed Desolation",
               "slug": null,
-              "official_id": 314,
+              "official_id": 313,
               "page_url": null,
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/izumo-gensei-and-takama-divine-realm.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/sigonia-the-unclaimed-desolation.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/izumo-gensei-and-takama-divine-realm.webp",
-                "local_name": "izumo-gensei-and-takama-divine-realm.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/izumo-gensei-and-takama-divine-realm.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/sigonia-the-unclaimed-desolation.webp",
+                "local_name": "sigonia-the-unclaimed-desolation.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/sigonia-the-unclaimed-desolation.webp"
               }
             },
             "pieces": null,
@@ -1390,8 +1362,8 @@
           }
         ],
         "usage": {
-          "display": "20.09%",
-          "value": 20.09,
+          "display": "20.41%",
+          "value": 20.41,
           "unit": "percent"
         },
         "label": null
@@ -1418,8 +1390,8 @@
           }
         ],
         "usage": {
-          "display": "19.6%",
-          "value": 19.6,
+          "display": "20.41%",
+          "value": 20.41,
           "unit": "percent"
         },
         "label": null
@@ -1428,16 +1400,16 @@
         "items": [
           {
             "item": {
-              "name": "Sigonia, the Unclaimed Desolation",
+              "name": "Izumo Gensei and Takama Divine Realm",
               "slug": null,
-              "official_id": 313,
+              "official_id": 314,
               "page_url": null,
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/sigonia-the-unclaimed-desolation.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/izumo-gensei-and-takama-divine-realm.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/sigonia-the-unclaimed-desolation.webp",
-                "local_name": "sigonia-the-unclaimed-desolation.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/sigonia-the-unclaimed-desolation.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/izumo-gensei-and-takama-divine-realm.webp",
+                "local_name": "izumo-gensei-and-takama-divine-realm.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/izumo-gensei-and-takama-divine-realm.webp"
               }
             },
             "pieces": null,
@@ -1446,8 +1418,8 @@
           }
         ],
         "usage": {
-          "display": "15.4%",
-          "value": 15.4,
+          "display": "16.67%",
+          "value": 16.67,
           "unit": "percent"
         },
         "label": null
@@ -1474,8 +1446,8 @@
           }
         ],
         "usage": {
-          "display": "7.7%",
-          "value": 7.7,
+          "display": "11.24%",
+          "value": 11.24,
           "unit": "percent"
         },
         "label": null
@@ -1502,8 +1474,8 @@
           }
         ],
         "usage": {
-          "display": "7.7%",
-          "value": 7.7,
+          "display": "7.49%",
+          "value": 7.49,
           "unit": "percent"
         },
         "label": null
@@ -1530,8 +1502,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
             },
             "usage": {
-              "display": "57.93%",
-              "value": 57.93,
+              "display": "67.42%",
+              "value": 67.42,
               "unit": "percent"
             }
           },
@@ -1545,8 +1517,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
             },
             "usage": {
-              "display": "26.6%",
-              "value": 26.6,
+              "display": "32.58%",
+              "value": 32.58,
               "unit": "percent"
             }
           }
@@ -1572,8 +1544,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
             },
             "usage": {
-              "display": "50.18%",
-              "value": 50.18,
+              "display": "51.5%",
+              "value": 51.5,
               "unit": "percent"
             }
           },
@@ -1587,8 +1559,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "41.33%",
-              "value": 41.33,
+              "display": "48.5%",
+              "value": 48.5,
               "unit": "percent"
             }
           }
@@ -1614,8 +1586,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_icedmg.webp"
             },
             "usage": {
-              "display": "83.79%",
-              "value": 83.79,
+              "display": "85.77%",
+              "value": 85.77,
               "unit": "percent"
             }
           },
@@ -1629,8 +1601,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "7.74%",
-              "value": 7.74,
+              "display": "14.23%",
+              "value": 14.23,
               "unit": "percent"
             }
           }
@@ -1656,8 +1628,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "51.73%",
-              "value": 51.73,
+              "display": "57.12%",
+              "value": 57.12,
               "unit": "percent"
             }
           },
@@ -1671,8 +1643,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp"
             },
             "usage": {
-              "display": "32.79%",
-              "value": 32.79,
+              "display": "35.39%",
+              "value": 35.39,
               "unit": "percent"
             }
           },
@@ -1686,8 +1658,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
             },
             "usage": {
-              "display": "7%",
-              "value": 7.0,
+              "display": "7.49%",
+              "value": 7.49,
               "unit": "percent"
             }
           }
@@ -1925,12 +1897,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/herta",
-    "fetched_at": "2026-12-29T10:24:07.664003Z",
+    "fetched_at": "2027-01-01T10:37:32.704296Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "78ee6f98f8fafd75488ec029d021fe8787f0597ba8e53d9bc04edf88452a0805",
+    "html_sha256": "2681ab2e9848c8f59acd1bba7fce45904518f8a2669b9d04eb5055c55d5350f3",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -2975,11 +2947,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
-            "Avg. cycles (E2)": "8.67"
+            "Avg. cycles (E2)": "9"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -3054,8 +3026,8 @@
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "8.67",
-                "value": 8.67,
+                "display": "9",
+                "value": 9.0,
                 "unit": "cycles"
               }
             }
@@ -3098,7 +3070,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3186,6 +3158,375 @@
         },
         {
           "characters": [
+            "The Herta",
+            "Herta",
+            "Tribbie",
+            "Aventurine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "local_name": "herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+              "local_name": "aventurine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "herta",
+            "tribbie",
+            "aventurine"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Herta",
+              "slug": "herta",
+              "official_id": 1013,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "local_name": "herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            },
+            {
+              "name": "Aventurine",
+              "slug": "aventurine",
+              "official_id": 1304,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+                "local_name": "aventurine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "The Herta",
+            "Herta",
+            "Robin Summeretto",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "local_name": "herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "herta",
+            "robin-summeretto",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Herta",
+              "slug": "herta",
+              "official_id": 1013,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "local_name": "herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "The Herta",
+            "Herta",
+            "Tribbie",
+            "Huohuo"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "local_name": "herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "local_name": "huohuo_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "11"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "herta",
+            "tribbie",
+            "huohuo"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Herta",
+              "slug": "herta",
+              "official_id": 1013,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "local_name": "herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            },
+            {
+              "name": "Huohuo",
+              "slug": "huohuo",
+              "official_id": 1217,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "local_name": "huohuo_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "11",
+                "value": 11.0,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
             "Herta",
             "Cyrene",
             "Trailblazer • Remembrance",
@@ -3221,7 +3562,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3309,6 +3650,129 @@
         },
         {
           "characters": [
+            "Aventurine Waveflair",
+            "Herta",
+            "Aha",
+            "Fu Xuan"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+              "local_name": "aventurine-waveflair_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "local_name": "herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/fu-xuan_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/fu-xuan_icon.webp",
+              "local_name": "fu-xuan_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/fu-xuan_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "aventurine-waveflair",
+            "herta",
+            "aha",
+            "fu-xuan"
+          ],
+          "members": [
+            {
+              "name": "Aventurine Waveflair",
+              "slug": "aventurine-waveflair",
+              "official_id": 1513,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine-waveflair",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
+                "local_name": "aventurine-waveflair_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
+              }
+            },
+            {
+              "name": "Herta",
+              "slug": "herta",
+              "official_id": 1013,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "local_name": "herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+              }
+            },
+            {
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Fu Xuan",
+              "slug": "fu-xuan",
+              "official_id": 1208,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/fu-xuan",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/fu-xuan_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/fu-xuan_icon.webp",
+                "local_name": "fu-xuan_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/fu-xuan_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
             "The Herta",
             "Herta",
             "Sparkle",
@@ -3344,7 +3808,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3467,7 +3931,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3590,7 +4054,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3675,129 +4139,6 @@
               }
             }
           ]
-        },
-        {
-          "characters": [
-            "The Herta",
-            "Herta",
-            "Sunday",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "local_name": "the-herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-              "local_name": "herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-              "local_name": "sunday_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 211,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "the-herta",
-            "herta",
-            "sunday",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "The Herta",
-              "slug": "the-herta",
-              "official_id": 1401,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "local_name": "the-herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
-              }
-            },
-            {
-              "name": "Herta",
-              "slug": "herta",
-              "official_id": 1013,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-                "local_name": "herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
-              }
-            },
-            {
-              "name": "Sunday",
-              "slug": "sunday",
-              "official_id": 1313,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "local_name": "sunday_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            }
-          ]
         }
       ],
       "source_file": null,
@@ -3845,11 +4186,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "32480",
-            "Avg. score (E2)": "39137"
+            "Avg. score (E2)": "39245"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -3924,8 +4265,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "39137",
-                "value": 39137.0,
+                "display": "39245",
+                "value": 39245.0,
                 "unit": "score"
               }
             }
@@ -3968,7 +4309,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "29600",
@@ -4056,6 +4397,129 @@
         },
         {
           "characters": [
+            "The Herta",
+            "Herta",
+            "Tribbie",
+            "Aventurine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "local_name": "herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+              "local_name": "aventurine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+            }
+          ],
+          "rank": 226,
+          "application_rate": "0.01%",
+          "performance": {
+            "Avg. score": "24000",
+            "Avg. score (E2)": "29600"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "herta",
+            "tribbie",
+            "aventurine"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Herta",
+              "slug": "herta",
+              "official_id": 1013,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "local_name": "herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            },
+            {
+              "name": "Aventurine",
+              "slug": "aventurine",
+              "official_id": 1304,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp",
+                "local_name": "aventurine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "24000",
+                "value": 24000.0,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "29600",
+                "value": 29600.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
             "Herta",
             "Jade",
             "Tribbie",
@@ -4091,11 +4555,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "22720",
-            "Avg. score (E2)": "–"
+            "Avg. score (E2)": "19120"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -4170,8 +4634,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "–",
-                "value": null,
+                "display": "19120",
+                "value": 19120.0,
                 "unit": "score"
               }
             }
@@ -4214,7 +4678,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "24280",
@@ -4337,7 +4801,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "27640",
@@ -4460,7 +4924,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4583,7 +5047,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4706,7 +5170,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4829,11 +5293,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "30907"
+            "Avg. score (E2)": "31390"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -4908,13 +5372,22 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "30907",
-                "value": 30907.0,
+                "display": "31390",
+                "value": 31390.0,
                 "unit": "score"
               }
             }
           ]
-        },
+        }
+      ],
+      "source_file": null,
+      "source_path": "embedded.teams.pf",
+      "phase": "4.7.1 — Fiction Made Truth"
+    },
+    {
+      "mode": "as",
+      "label": "Apocalyptic Shadow",
+      "variants": [
         {
           "characters": [
             "The Herta",
@@ -4952,7 +5425,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5037,16 +5510,253 @@
               }
             }
           ]
-        }
-      ],
-      "source_file": null,
-      "source_path": "embedded.teams.pf",
-      "phase": "4.7.1 — Fiction Made Truth"
-    },
-    {
-      "mode": "as",
-      "label": "Apocalyptic Shadow",
-      "variants": [
+        },
+        {
+          "characters": [
+            "The Herta",
+            "Herta",
+            "Robin Summeretto",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "local_name": "herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3651"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "herta",
+            "robin-summeretto",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Herta",
+              "slug": "herta",
+              "official_id": 1013,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "local_name": "herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3651",
+                "value": 3651.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "The Herta",
+            "Herta",
+            "Tribbie",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "local_name": "herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3310"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "herta",
+            "tribbie",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Herta",
+              "slug": "herta",
+              "official_id": 1013,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "local_name": "herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3310",
+                "value": 3310.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
         {
           "characters": [
             "The Herta",
@@ -5084,11 +5794,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3051"
+            "Avg. score (E2)": "3322"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -5163,8 +5873,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3051",
-                "value": 3051.0,
+                "display": "3322",
+                "value": 3322.0,
                 "unit": "score"
               }
             }
@@ -5174,7 +5884,253 @@
           "characters": [
             "The Herta",
             "Herta",
-            "Robin",
+            "Mortenax Blade",
+            "Huohuo"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "local_name": "herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+              "local_name": "huohuo_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3490"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "herta",
+            "blade-mortenax",
+            "huohuo"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Herta",
+              "slug": "herta",
+              "official_id": 1013,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "local_name": "herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+              }
+            },
+            {
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+              }
+            },
+            {
+              "name": "Huohuo",
+              "slug": "huohuo",
+              "official_id": 1217,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
+                "local_name": "huohuo_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3490",
+                "value": 3490.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "The Herta",
+            "Herta",
+            "Mortenax Blade",
+            "Hyacine"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "local_name": "the-herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+              "local_name": "herta_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+              "local_name": "hyacine_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3486"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "the-herta",
+            "herta",
+            "blade-mortenax",
+            "hyacine"
+          ],
+          "members": [
+            {
+              "name": "The Herta",
+              "slug": "the-herta",
+              "official_id": 1401,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "local_name": "the-herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              }
+            },
+            {
+              "name": "Herta",
+              "slug": "herta",
+              "official_id": 1013,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
+                "local_name": "herta_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+              }
+            },
+            {
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+              }
+            },
+            {
+              "name": "Hyacine",
+              "slug": "hyacine",
+              "official_id": 1409,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
+                "local_name": "hyacine_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3486",
+                "value": 3486.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "The Herta",
+            "Herta",
+            "Robin Summeretto",
             "Dan Heng • Permansor Terrae"
           ],
           "character_assets": [
@@ -5193,11 +6149,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
-              "local_name": "robin_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
@@ -5207,17 +6163,17 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "–"
+            "Avg. score (E2)": "3636"
           },
           "raw_metrics": {},
           "character_slugs": [
             "the-herta",
             "herta",
-            "robin",
+            "robin-summeretto",
             "dan-heng-permansor-terrae"
           ],
           "members": [
@@ -5248,16 +6204,16 @@
               }
             },
             {
-              "name": "Robin",
-              "slug": "robin",
-              "official_id": 1309,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin",
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
-                "local_name": "robin_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
               }
             },
             {
@@ -5286,8 +6242,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "–",
-                "value": null,
+                "display": "3636",
+                "value": 3636.0,
                 "unit": "score"
               }
             }
@@ -5330,11 +6286,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3463"
+            "Avg. score (E2)": "3584"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -5409,8 +6365,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3463",
-                "value": 3463.0,
+                "display": "3584",
+                "value": 3584.0,
                 "unit": "score"
               }
             }
@@ -5420,7 +6376,7 @@
           "characters": [
             "The Herta",
             "Herta",
-            "Robin Summeretto",
+            "Mortenax Blade",
             "Tribbie"
           ],
           "character_assets": [
@@ -5439,11 +6395,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
@@ -5453,7 +6409,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5463,7 +6419,7 @@
           "character_slugs": [
             "the-herta",
             "herta",
-            "robin-summeretto",
+            "blade-mortenax",
             "tribbie"
           ],
           "members": [
@@ -5494,16 +6450,16 @@
               }
             },
             {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
               }
             },
             {
@@ -5541,18 +6497,18 @@
         },
         {
           "characters": [
-            "The Herta",
+            "Acheron",
             "Herta",
-            "Tribbie",
-            "Lingsha"
+            "Mortenax Blade",
+            "Tribbie"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "local_name": "the-herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+              "local_name": "acheron_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
@@ -5560,6 +6516,13 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
               "local_name": "herta_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
@@ -5567,385 +6530,9 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
               "local_name": "tribbie_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
-              "local_name": "lingsha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
             }
           ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "2808"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "the-herta",
-            "herta",
-            "tribbie",
-            "lingsha"
-          ],
-          "members": [
-            {
-              "name": "The Herta",
-              "slug": "the-herta",
-              "official_id": 1401,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "local_name": "the-herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
-              }
-            },
-            {
-              "name": "Herta",
-              "slug": "herta",
-              "official_id": 1013,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-                "local_name": "herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            },
-            {
-              "name": "Lingsha",
-              "slug": "lingsha",
-              "official_id": 1222,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/lingsha",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
-                "local_name": "lingsha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "2808",
-                "value": 2808.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "The Herta",
-            "Herta",
-            "Tribbie",
-            "Huohuo"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "local_name": "the-herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-              "local_name": "herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "local_name": "tribbie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "local_name": "huohuo_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "2747"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "the-herta",
-            "herta",
-            "tribbie",
-            "huohuo"
-          ],
-          "members": [
-            {
-              "name": "The Herta",
-              "slug": "the-herta",
-              "official_id": 1401,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "local_name": "the-herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
-              }
-            },
-            {
-              "name": "Herta",
-              "slug": "herta",
-              "official_id": 1013,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-                "local_name": "herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            },
-            {
-              "name": "Huohuo",
-              "slug": "huohuo",
-              "official_id": 1217,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "local_name": "huohuo_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "2747",
-                "value": 2747.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "The Herta",
-            "Herta",
-            "Tribbie",
-            "Gallagher"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "local_name": "the-herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-              "local_name": "herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "local_name": "tribbie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-              "local_name": "gallagher_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "2816"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "the-herta",
-            "herta",
-            "tribbie",
-            "gallagher"
-          ],
-          "members": [
-            {
-              "name": "The Herta",
-              "slug": "the-herta",
-              "official_id": 1401,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "local_name": "the-herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
-              }
-            },
-            {
-              "name": "Herta",
-              "slug": "herta",
-              "official_id": 1013,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-                "local_name": "herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            },
-            {
-              "name": "Gallagher",
-              "slug": "gallagher",
-              "official_id": 1301,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/gallagher",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-                "local_name": "gallagher_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "2816",
-                "value": 2816.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "The Herta",
-            "Herta",
-            "Robin Summeretto",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "local_name": "the-herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-              "local_name": "herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5953,23 +6540,23 @@
           },
           "raw_metrics": {},
           "character_slugs": [
-            "the-herta",
+            "acheron",
             "herta",
-            "robin-summeretto",
-            "dan-heng-permansor-terrae"
+            "blade-mortenax",
+            "tribbie"
           ],
           "members": [
             {
-              "name": "The Herta",
-              "slug": "the-herta",
-              "official_id": 1401,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
+              "name": "Acheron",
+              "slug": "acheron",
+              "official_id": 1308,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/acheron",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "local_name": "the-herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+                "local_name": "acheron_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
               }
             },
             {
@@ -5986,29 +6573,29 @@
               }
             },
             {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
               }
             },
             {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
               }
             }
           ],
@@ -6026,129 +6613,6 @@
               "value": {
                 "display": "–",
                 "value": null,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "The Herta",
-            "Herta",
-            "Trailblazer • Remembrance",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-              "local_name": "the-herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-              "local_name": "herta_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "local_name": "trailblazer-remembrance_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3035"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "the-herta",
-            "herta",
-            "trailblazer-remembrance",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "The Herta",
-              "slug": "the-herta",
-              "official_id": 1401,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/the-herta",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp",
-                "local_name": "the-herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-herta_icon.webp"
-              }
-            },
-            {
-              "name": "Herta",
-              "slug": "herta",
-              "official_id": 1013,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/herta",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp",
-                "local_name": "herta_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/herta_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3035",
-                "value": 3035.0,
                 "unit": "score"
               }
             }
@@ -6157,7 +6621,7 @@
       ],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": "4.7.1 — Navigator's Netherveil"
+      "phase": "4.8.1 — Militant Celestial"
     },
     {
       "mode": "anomaly",

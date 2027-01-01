@@ -1,9 +1,9 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/bronya",
-    "fetched_at": "2026-12-29T10:22:28.405738Z",
+    "fetched_at": "2027-01-01T10:35:47.836430Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "53ee3bc0a6828571eb6dc7127f46e441aa78f708f9ad1845ae09053eff86ce02",
+    "content_sha256": "e51fb58246b7140966699bf9851102c934b3a2098ea8c54d801d056ea95e0975",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
@@ -13,15 +13,15 @@
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-29T10:22:28.415304Z",
+        "fetched_at": "2027-01-01T10:35:49.422034Z",
         "updated_on": null,
-        "content_sha256": "44db613b76bc5245a34b47bc13d30152d6b0b2fc9c995697a1171ef37917372d",
+        "content_sha256": "d12563c8cad98b503df4519ee201db1492db23fad18a003709aa5433be4de9e3",
         "parser_version": 1,
         "extraction": "json"
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/character.json",
-        "fetched_at": "2026-12-29T10:22:28.916964Z",
+        "fetched_at": "2027-01-01T10:35:49.917128Z",
         "updated_on": null,
         "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
@@ -29,7 +29,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
-        "fetched_at": "2026-12-29T10:22:29.419657Z",
+        "fetched_at": "2027-01-01T10:35:50.421283Z",
         "updated_on": null,
         "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
@@ -37,7 +37,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
-        "fetched_at": "2026-12-29T10:22:29.917618Z",
+        "fetched_at": "2027-01-01T10:35:50.921483Z",
         "updated_on": null,
         "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
@@ -46,7 +46,7 @@
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:22:28.405738Z",
+  "generated_at": "2027-01-01T10:35:47.836430Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1045,337 +1045,36 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 553,
+    "sample_size": 355,
     "sample_scope": "source_snapshot",
     "modes": [
       {
         "mode": "moc",
         "label": "Memory of Chaos",
         "phase": "4.7.1 — Echo of Darkness",
-        "sample_size": 119,
-        "partners": []
+        "sample_size": 148,
+        "partners": null
       },
       {
         "mode": "pf",
         "label": "Pure Fiction",
         "phase": "4.7.1 — Fiction Made Truth",
-        "sample_size": 150,
-        "partners": []
+        "sample_size": 161,
+        "partners": null
       },
       {
         "mode": "as",
         "label": "Apocalyptic Shadow",
-        "phase": "4.7.1 — Navigator's Netherveil",
-        "sample_size": 162,
-        "partners": [
-          {
-            "character": {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "45.45%",
-              "value": 45.45,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "45.45%",
-              "value": 45.45,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Cerydra",
-              "slug": "cerydra",
-              "official_id": 1412,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cerydra",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-                "local_name": "cerydra_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "36.36%",
-              "value": 36.36,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Sunday",
-              "slug": "sunday",
-              "official_id": 1313,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "local_name": "sunday_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "18.18%",
-              "value": 18.18,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Cyrene",
-              "slug": "cyrene",
-              "official_id": 1415,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "local_name": "cyrene_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "18.18%",
-              "value": 18.18,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "18.18%",
-              "value": 18.18,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Welt",
-              "slug": "welt",
-              "official_id": 1004,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-                "local_name": "welt_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "18.18%",
-              "value": 18.18,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Dan Heng • Imbibitor Lunae",
-              "slug": "imbibitor-lunae",
-              "official_id": 1213,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/imbibitor-lunae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "local_name": "imbibitor-lunae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "18.18%",
-              "value": 18.18,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "18.18%",
-              "value": 18.18,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Himeko Nova",
-              "slug": "himeko-nova",
-              "official_id": 1510,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-                "local_name": "himeko-nova_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "18.18%",
-              "value": 18.18,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "9.09%",
-              "value": 9.09,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Anaxa",
-              "slug": "anaxa",
-              "official_id": 1405,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/anaxa",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/anaxa_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/anaxa_icon.webp",
-                "local_name": "anaxa_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/anaxa_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "9.09%",
-              "value": 9.09,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Mortenax Blade",
-              "slug": "blade-mortenax",
-              "official_id": 1507,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "local_name": "blade-mortenax_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "9.09%",
-              "value": 9.09,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Saber",
-              "slug": "saber",
-              "official_id": 1014,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/saber",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/saber_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/saber_icon.webp",
-                "local_name": "saber_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/saber_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "9.09%",
-              "value": 9.09,
-              "unit": "percent"
-            }
-          },
-          {
-            "character": {
-              "name": "Gilgamesh",
-              "slug": "gilgamesh",
-              "official_id": 1509,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/gilgamesh",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gilgamesh_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gilgamesh_icon.webp",
-                "local_name": "gilgamesh_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gilgamesh_icon.webp"
-              }
-            },
-            "usage": {
-              "display": "9.09%",
-              "value": 9.09,
-              "unit": "percent"
-            }
-          }
-        ]
+        "phase": "4.8.1 — Militant Celestial",
+        "sample_size": 46,
+        "partners": null
       },
       {
         "mode": "aa",
         "label": "Anomaly Arbitration",
         "phase": "4.7.1 — Hidden Stage",
-        "sample_size": 122,
-        "partners": []
+        "sample_size": null,
+        "partners": null
       }
     ],
     "equipment_scope": "combined",
@@ -1402,8 +1101,8 @@
           }
         ],
         "usage": {
-          "display": "76.29%",
-          "value": 76.29,
+          "display": "80.11%",
+          "value": 80.11,
           "unit": "percent"
         },
         "label": null
@@ -1430,8 +1129,8 @@
           }
         ],
         "usage": {
-          "display": "17.15%",
-          "value": 17.15,
+          "display": "16.07%",
+          "value": 16.07,
           "unit": "percent"
         },
         "label": null
@@ -1458,36 +1157,8 @@
           }
         ],
         "usage": {
-          "display": "4.35%",
-          "value": 4.35,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "A Grounded Ascent",
-              "slug": null,
-              "official_id": 23034,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-grounded-ascent_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-grounded-ascent_icon.webp",
-                "local_name": "a-grounded-ascent_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-grounded-ascent_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "2.2%",
-          "value": 2.2,
+          "display": "3.82%",
+          "value": 3.82,
           "unit": "percent"
         },
         "label": null
@@ -1516,8 +1187,8 @@
           }
         ],
         "usage": {
-          "display": "47.16%",
-          "value": 47.16,
+          "display": "27.52%",
+          "value": 27.52,
           "unit": "percent"
         },
         "label": null
@@ -1544,8 +1215,8 @@
           }
         ],
         "usage": {
-          "display": "20.29%",
-          "value": 20.29,
+          "display": "23.7%",
+          "value": 23.7,
           "unit": "percent"
         },
         "label": null
@@ -1578,8 +1249,8 @@
           }
         ],
         "usage": {
-          "display": "11.62%",
-          "value": 11.62,
+          "display": "19.73%",
+          "value": 19.73,
           "unit": "percent"
         },
         "label": "Flex"
@@ -1606,8 +1277,8 @@
           }
         ],
         "usage": {
-          "display": "11.56%",
-          "value": 11.56,
+          "display": "13.83%",
+          "value": 13.83,
           "unit": "percent"
         },
         "label": null
@@ -1652,42 +1323,14 @@
           }
         ],
         "usage": {
-          "display": "9.38%",
-          "value": 9.38,
+          "display": "6.05%",
+          "value": 6.05,
           "unit": "percent"
         },
         "label": null
       }
     ],
     "planar_sets": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Lushaka, the Sunken Seas",
-              "slug": null,
-              "official_id": 317,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
-                "local_name": "lushaka-the-sunken-seas.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "43.6%",
-          "value": 43.6,
-          "unit": "percent"
-        },
-        "label": null
-      },
       {
         "items": [
           {
@@ -1710,8 +1353,36 @@
           }
         ],
         "usage": {
-          "display": "42.6%",
-          "value": 42.6,
+          "display": "45.83%",
+          "value": 45.83,
+          "unit": "percent"
+        },
+        "label": null
+      },
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Lushaka, the Sunken Seas",
+              "slug": null,
+              "official_id": 317,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
+                "local_name": "lushaka-the-sunken-seas.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "34.28%",
+          "value": 34.28,
           "unit": "percent"
         },
         "label": null
@@ -1738,8 +1409,8 @@
           }
         ],
         "usage": {
-          "display": "4.42%",
-          "value": 4.42,
+          "display": "10.58%",
+          "value": 10.58,
           "unit": "percent"
         },
         "label": null
@@ -1766,8 +1437,8 @@
           }
         ],
         "usage": {
-          "display": "4.33%",
-          "value": 4.33,
+          "display": "3.1%",
+          "value": 3.1,
           "unit": "percent"
         },
         "label": null
@@ -1794,8 +1465,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
             },
             "usage": {
-              "display": "88.71%",
-              "value": 88.71,
+              "display": "90.13%",
+              "value": 90.13,
               "unit": "percent"
             }
           },
@@ -1809,23 +1480,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "5.86%",
-              "value": 5.86,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "Effect HIT Rate",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effecthit.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effecthit.webp",
-              "local_name": "stat_effecthit.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_effecthit.webp"
-            },
-            "usage": {
-              "display": "2.64%",
-              "value": 2.64,
+              "display": "9.87%",
+              "value": 9.87,
               "unit": "percent"
             }
           }
@@ -1851,8 +1507,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
             },
             "usage": {
-              "display": "95.9%",
-              "value": 95.9,
+              "display": "93.95%",
+              "value": 93.95,
               "unit": "percent"
             }
           },
@@ -1866,23 +1522,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
             },
             "usage": {
-              "display": "3.45%",
-              "value": 3.45,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "ATK",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "local_name": "stat_atk.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
-            },
-            "usage": {
-              "display": "0.66%",
-              "value": 0.66,
+              "display": "6.05%",
+              "value": 6.05,
               "unit": "percent"
             }
           }
@@ -1908,8 +1549,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
             },
             "usage": {
-              "display": "54.01%",
-              "value": 54.01,
+              "display": "67.14%",
+              "value": 67.14,
               "unit": "percent"
             }
           },
@@ -1923,8 +1564,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
             },
             "usage": {
-              "display": "23.15%",
-              "value": 23.15,
+              "display": "16.78%",
+              "value": 16.78,
               "unit": "percent"
             }
           },
@@ -1938,8 +1579,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_winddmg.webp"
             },
             "usage": {
-              "display": "7.09%",
-              "value": 7.09,
+              "display": "6.77%",
+              "value": 6.77,
               "unit": "percent"
             }
           }
@@ -1965,23 +1606,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp"
             },
             "usage": {
-              "display": "99.34%",
-              "value": 99.34,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "ATK",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
-              "local_name": "stat_atk.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
-            },
-            "usage": {
-              "display": "0.66%",
-              "value": 0.66,
+              "display": "100%",
+              "value": 100.0,
               "unit": "percent"
             }
           }
@@ -1992,8 +1618,8 @@
       {
         "level": 0,
         "usage": {
-          "display": "2.85%",
-          "value": 2.85,
+          "display": "2.64%",
+          "value": 2.64,
           "unit": "percent"
         },
         "icon": {
@@ -2007,8 +1633,8 @@
       {
         "level": 1,
         "usage": {
-          "display": "11.05%",
-          "value": 11.05,
+          "display": "9.92%",
+          "value": 9.92,
           "unit": "percent"
         },
         "icon": {
@@ -2022,8 +1648,8 @@
       {
         "level": 2,
         "usage": {
-          "display": "18.87%",
-          "value": 18.87,
+          "display": "17.47%",
+          "value": 17.47,
           "unit": "percent"
         },
         "icon": {
@@ -2037,8 +1663,8 @@
       {
         "level": 3,
         "usage": {
-          "display": "19.37%",
-          "value": 19.37,
+          "display": "19.32%",
+          "value": 19.32,
           "unit": "percent"
         },
         "icon": {
@@ -2052,8 +1678,8 @@
       {
         "level": 4,
         "usage": {
-          "display": "14.36%",
-          "value": 14.36,
+          "display": "12%",
+          "value": 12.0,
           "unit": "percent"
         },
         "icon": {
@@ -2067,8 +1693,8 @@
       {
         "level": 5,
         "usage": {
-          "display": "9.33%",
-          "value": 9.33,
+          "display": "10.22%",
+          "value": 10.22,
           "unit": "percent"
         },
         "icon": {
@@ -2082,8 +1708,8 @@
       {
         "level": 6,
         "usage": {
-          "display": "24.16%",
-          "value": 24.16,
+          "display": "28.42%",
+          "value": 28.42,
           "unit": "percent"
         },
         "icon": {
@@ -2201,12 +1827,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/bronya",
-    "fetched_at": "2026-12-29T10:22:28.405738Z",
+    "fetched_at": "2027-01-01T10:35:47.836430Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "53ee3bc0a6828571eb6dc7127f46e441aa78f708f9ad1845ae09053eff86ce02",
+    "html_sha256": "e51fb58246b7140966699bf9851102c934b3a2098ea8c54d801d056ea95e0975",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -3223,11 +2849,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 119,
+          "rank": 96,
           "application_rate": "0.01%",
           "performance": {
             "Avg. cycles": "12",
-            "Avg. cycles (E2)": "–"
+            "Avg. cycles (E2)": "5"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -3302,8 +2928,8 @@
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "–",
-                "value": null,
+                "display": "5",
+                "value": 5.0,
                 "unit": "cycles"
               }
             }
@@ -3346,7 +2972,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3469,11 +3095,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
-            "Avg. cycles (E2)": "0"
+            "Avg. cycles (E2)": "0.33"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -3548,8 +3174,8 @@
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "0",
-                "value": 0.0,
+                "display": "0.33",
+                "value": 0.33,
                 "unit": "cycles"
               }
             }
@@ -3592,7 +3218,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3683,6 +3309,129 @@
             "Phainon",
             "Bronya",
             "Cerydra",
+            "Robin Summeretto"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "local_name": "phainon_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "local_name": "bronya_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+              "local_name": "cerydra_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "0"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "phainon",
+            "bronya",
+            "cerydra",
+            "robin-summeretto"
+          ],
+          "members": [
+            {
+              "name": "Phainon",
+              "slug": "phainon",
+              "official_id": 1408,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "local_name": "phainon_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+              }
+            },
+            {
+              "name": "Bronya",
+              "slug": "bronya",
+              "official_id": 1101,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "local_name": "bronya_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Cerydra",
+              "slug": "cerydra",
+              "official_id": 1412,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cerydra",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+                "local_name": "cerydra_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "0",
+                "value": 0.0,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Phainon",
+            "Bronya",
+            "Cerydra",
             "Sparkle"
           ],
           "character_assets": [
@@ -3715,11 +3464,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
-            "Avg. cycles (E2)": "4.75"
+            "Avg. cycles (E2)": "5.25"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -3794,8 +3543,8 @@
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "4.75",
-                "value": 4.75,
+                "display": "5.25",
+                "value": 5.25,
                 "unit": "cycles"
               }
             }
@@ -3838,7 +3587,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3961,7 +3710,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -4084,7 +3833,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/fu-xuan_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -4207,7 +3956,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -4292,129 +4041,6 @@
               }
             }
           ]
-        },
-        {
-          "characters": [
-            "Rin Tohsaka",
-            "Bronya",
-            "Robin Summeretto",
-            "Sparkle"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
-              "local_name": "rin-tohsaka_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "local_name": "bronya_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "local_name": "sparkle_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-            }
-          ],
-          "rank": 211,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "rin-tohsaka",
-            "bronya",
-            "robin-summeretto",
-            "sparkle"
-          ],
-          "members": [
-            {
-              "name": "Rin Tohsaka",
-              "slug": "rin-tohsaka",
-              "official_id": 1508,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/rin-tohsaka",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
-                "local_name": "rin-tohsaka_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp"
-              }
-            },
-            {
-              "name": "Bronya",
-              "slug": "bronya",
-              "official_id": 1101,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "local_name": "bronya_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-              }
-            },
-            {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-              }
-            },
-            {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            }
-          ]
         }
       ],
       "source_file": null,
@@ -4462,11 +4088,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "24160",
-            "Avg. score (E2)": "35870"
+            "Avg. score (E2)": "34947"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -4541,8 +4167,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "35870",
-                "value": 35870.0,
+                "display": "34947",
+                "value": 34947.0,
                 "unit": "score"
               }
             }
@@ -4585,7 +4211,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "24160",
@@ -4708,7 +4334,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "27840",
@@ -4831,7 +4457,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "25560",
@@ -4954,10 +4580,10 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
-            "Avg. score": "29240",
+            "Avg. score": "28520",
             "Avg. score (E2)": "33440"
           },
           "raw_metrics": {},
@@ -5025,8 +4651,8 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "29240",
-                "value": 29240.0,
+                "display": "28520",
+                "value": 28520.0,
                 "unit": "score"
               }
             },
@@ -5077,7 +4703,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "27800",
@@ -5167,6 +4793,129 @@
           "characters": [
             "Phainon",
             "Bronya",
+            "Trailblazer • Remembrance",
+            "Tingyun"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "local_name": "phainon_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "local_name": "bronya_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "local_name": "trailblazer-remembrance_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "local_name": "tingyun_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+            }
+          ],
+          "rank": 615,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "phainon",
+            "bronya",
+            "trailblazer-remembrance",
+            "tingyun"
+          ],
+          "members": [
+            {
+              "name": "Phainon",
+              "slug": "phainon",
+              "official_id": 1408,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "local_name": "phainon_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+              }
+            },
+            {
+              "name": "Bronya",
+              "slug": "bronya",
+              "official_id": 1101,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "local_name": "bronya_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Remembrance",
+              "slug": "trailblazer-remembrance",
+              "official_id": 8007,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "local_name": "trailblazer-remembrance_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun",
+              "slug": "tingyun",
+              "official_id": 1202,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "local_name": "tingyun_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Phainon",
+            "Bronya",
             "Cerydra",
             "Tribbie"
           ],
@@ -5200,7 +4949,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5323,7 +5072,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5446,7 +5195,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5531,129 +5280,6 @@
               }
             }
           ]
-        },
-        {
-          "characters": [
-            "Phainon",
-            "Bronya",
-            "Sunday",
-            "Tribbie"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "local_name": "phainon_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "local_name": "bronya_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-              "local_name": "sunday_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "local_name": "tribbie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            }
-          ],
-          "rank": 587,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "32520"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "phainon",
-            "bronya",
-            "sunday",
-            "tribbie"
-          ],
-          "members": [
-            {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-              }
-            },
-            {
-              "name": "Bronya",
-              "slug": "bronya",
-              "official_id": 1101,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "local_name": "bronya_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-              }
-            },
-            {
-              "name": "Sunday",
-              "slug": "sunday",
-              "official_id": 1313,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "local_name": "sunday_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "32520",
-                "value": 32520.0,
-                "unit": "score"
-              }
-            }
-          ]
         }
       ],
       "source_file": null,
@@ -5666,18 +5292,18 @@
       "variants": [
         {
           "characters": [
-            "Phainon",
+            "Himeko Nova",
             "Bronya",
             "Sunday",
             "Dan Heng • Permansor Terrae"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "local_name": "phainon_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "local_name": "himeko-nova_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
@@ -5701,31 +5327,31 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 237,
-          "application_rate": "0.01%",
+          "rank": 132,
+          "application_rate": "0.02%",
           "performance": {
-            "Avg. score": "3141",
-            "Avg. score (E2)": "3630"
+            "Avg. score": "3368",
+            "Avg. score (E2)": "3382"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "phainon",
+            "himeko-nova",
             "bronya",
             "sunday",
             "dan-heng-permansor-terrae"
           ],
           "members": [
             {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
+              "name": "Himeko Nova",
+              "slug": "himeko-nova",
+              "official_id": 1510,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "local_name": "himeko-nova_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
               }
             },
             {
@@ -5772,16 +5398,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3141",
-                "value": 3141.0,
+                "display": "3368",
+                "value": 3368.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3630",
-                "value": 3630.0,
+                "display": "3382",
+                "value": 3382.0,
                 "unit": "score"
               }
             }
@@ -5789,18 +5415,18 @@
         },
         {
           "characters": [
-            "Phainon",
+            "Himeko Nova",
             "Bronya",
-            "Cerydra",
+            "Welt",
             "Dan Heng • Permansor Terrae"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "local_name": "phainon_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "local_name": "himeko-nova_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
@@ -5810,11 +5436,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-              "local_name": "cerydra_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "local_name": "welt_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
@@ -5824,31 +5450,31 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 237,
-          "application_rate": "0.01%",
+          "rank": 132,
+          "application_rate": "0.02%",
           "performance": {
-            "Avg. score": "2809",
-            "Avg. score (E2)": "3563"
+            "Avg. score": "3242",
+            "Avg. score (E2)": "–"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "phainon",
+            "himeko-nova",
             "bronya",
-            "cerydra",
+            "welt",
             "dan-heng-permansor-terrae"
           ],
           "members": [
             {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
+              "name": "Himeko Nova",
+              "slug": "himeko-nova",
+              "official_id": 1510,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "local_name": "himeko-nova_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
               }
             },
             {
@@ -5865,16 +5491,16 @@
               }
             },
             {
-              "name": "Cerydra",
-              "slug": "cerydra",
-              "official_id": 1412,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cerydra",
+              "name": "Welt",
+              "slug": "welt",
+              "official_id": 1004,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-                "local_name": "cerydra_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "local_name": "welt_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
               }
             },
             {
@@ -5895,16 +5521,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "2809",
-                "value": 2809.0,
+                "display": "3242",
+                "value": 3242.0,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3563",
-                "value": 3563.0,
+                "display": "–",
+                "value": null,
                 "unit": "score"
               }
             }
@@ -5947,10 +5573,10 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
             }
           ],
-          "rank": 237,
+          "rank": 185,
           "application_rate": "0.01%",
           "performance": {
-            "Avg. score": "3557",
+            "Avg. score": "3494",
             "Avg. score (E2)": "–"
           },
           "raw_metrics": {},
@@ -6018,746 +5644,8 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3557",
-                "value": 3557.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Himeko Nova",
-            "Bronya",
-            "Welt",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-              "local_name": "himeko-nova_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "local_name": "bronya_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-              "local_name": "welt_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3175",
-            "Avg. score (E2)": "3526"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "himeko-nova",
-            "bronya",
-            "welt",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "Himeko Nova",
-              "slug": "himeko-nova",
-              "official_id": 1510,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-                "local_name": "himeko-nova_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
-              }
-            },
-            {
-              "name": "Bronya",
-              "slug": "bronya",
-              "official_id": 1101,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "local_name": "bronya_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-              }
-            },
-            {
-              "name": "Welt",
-              "slug": "welt",
-              "official_id": 1004,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-                "local_name": "welt_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3175",
-                "value": 3175.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3526",
-                "value": 3526.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Phainon",
-            "Bronya",
-            "Cerydra",
-            "Cyrene"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "local_name": "phainon_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "local_name": "bronya_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-              "local_name": "cerydra_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "local_name": "cyrene_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3248",
-            "Avg. score (E2)": "3654"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "phainon",
-            "bronya",
-            "cerydra",
-            "cyrene"
-          ],
-          "members": [
-            {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-              }
-            },
-            {
-              "name": "Bronya",
-              "slug": "bronya",
-              "official_id": 1101,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "local_name": "bronya_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-              }
-            },
-            {
-              "name": "Cerydra",
-              "slug": "cerydra",
-              "official_id": 1412,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cerydra",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-                "local_name": "cerydra_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
-              }
-            },
-            {
-              "name": "Cyrene",
-              "slug": "cyrene",
-              "official_id": 1415,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "local_name": "cyrene_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3248",
-                "value": 3248.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3654",
-                "value": 3654.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Himeko Nova",
-            "Bronya",
-            "Sunday",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-              "local_name": "himeko-nova_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "local_name": "bronya_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-              "local_name": "sunday_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3530",
-            "Avg. score (E2)": "3308"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "himeko-nova",
-            "bronya",
-            "sunday",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "Himeko Nova",
-              "slug": "himeko-nova",
-              "official_id": 1510,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-                "local_name": "himeko-nova_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
-              }
-            },
-            {
-              "name": "Bronya",
-              "slug": "bronya",
-              "official_id": 1101,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "local_name": "bronya_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-              }
-            },
-            {
-              "name": "Sunday",
-              "slug": "sunday",
-              "official_id": 1313,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "local_name": "sunday_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3530",
-                "value": 3530.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3308",
-                "value": 3308.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Phainon",
-            "Bronya",
-            "Cyrene",
-            "Trailblazer • Remembrance"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "local_name": "phainon_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "local_name": "bronya_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "local_name": "cyrene_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "local_name": "trailblazer-remembrance_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3210",
-            "Avg. score (E2)": "3673"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "phainon",
-            "bronya",
-            "cyrene",
-            "trailblazer-remembrance"
-          ],
-          "members": [
-            {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-              }
-            },
-            {
-              "name": "Bronya",
-              "slug": "bronya",
-              "official_id": 1101,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "local_name": "bronya_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-              }
-            },
-            {
-              "name": "Cyrene",
-              "slug": "cyrene",
-              "official_id": 1415,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "local_name": "cyrene_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3210",
-                "value": 3210.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3673",
-                "value": 3673.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Phainon",
-            "Bronya",
-            "Cerydra",
-            "Mortenax Blade"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "local_name": "phainon_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "local_name": "bronya_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-              "local_name": "cerydra_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "local_name": "blade-mortenax_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3359",
-            "Avg. score (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "phainon",
-            "bronya",
-            "cerydra",
-            "blade-mortenax"
-          ],
-          "members": [
-            {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-              }
-            },
-            {
-              "name": "Bronya",
-              "slug": "bronya",
-              "official_id": 1101,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "local_name": "bronya_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-              }
-            },
-            {
-              "name": "Cerydra",
-              "slug": "cerydra",
-              "official_id": 1412,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cerydra",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-                "local_name": "cerydra_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
-              }
-            },
-            {
-              "name": "Mortenax Blade",
-              "slug": "blade-mortenax",
-              "official_id": 1507,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "local_name": "blade-mortenax_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3359",
-                "value": 3359.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Saber",
-            "Gilgamesh",
-            "Bronya",
-            "Hyacine"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/saber_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/saber_icon.webp",
-              "local_name": "saber_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/saber_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gilgamesh_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gilgamesh_icon.webp",
-              "local_name": "gilgamesh_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gilgamesh_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-              "local_name": "bronya_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "local_name": "hyacine_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3110",
-            "Avg. score (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "saber",
-            "gilgamesh",
-            "bronya",
-            "hyacine"
-          ],
-          "members": [
-            {
-              "name": "Saber",
-              "slug": "saber",
-              "official_id": 1014,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/saber",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/saber_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/saber_icon.webp",
-                "local_name": "saber_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/saber_icon.webp"
-              }
-            },
-            {
-              "name": "Gilgamesh",
-              "slug": "gilgamesh",
-              "official_id": 1509,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/gilgamesh",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gilgamesh_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gilgamesh_icon.webp",
-                "local_name": "gilgamesh_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gilgamesh_icon.webp"
-              }
-            },
-            {
-              "name": "Bronya",
-              "slug": "bronya",
-              "official_id": 1101,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
-                "local_name": "bronya_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
-              }
-            },
-            {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3110",
-                "value": 3110.0,
+                "display": "3494",
+                "value": 3494.0,
                 "unit": "score"
               }
             },
@@ -6808,10 +5696,10 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 237,
+          "rank": 185,
           "application_rate": "0.01%",
           "performance": {
-            "Avg. score": "2938",
+            "Avg. score": "3105",
             "Avg. score (E2)": "–"
           },
           "raw_metrics": {},
@@ -6879,8 +5767,8 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "2938",
-                "value": 2938.0,
+                "display": "3105",
+                "value": 3105.0,
                 "unit": "score"
               }
             },
@@ -6893,11 +5781,749 @@
               }
             }
           ]
+        },
+        {
+          "characters": [
+            "Anaxa",
+            "Bronya",
+            "Robin",
+            "Dan Heng • Permansor Terrae"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/anaxa_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/anaxa_icon.webp",
+              "local_name": "anaxa_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/anaxa_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "local_name": "bronya_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+              "local_name": "robin_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "local_name": "dan-heng-permansor-terrae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3506"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "anaxa",
+            "bronya",
+            "robin",
+            "dan-heng-permansor-terrae"
+          ],
+          "members": [
+            {
+              "name": "Anaxa",
+              "slug": "anaxa",
+              "official_id": 1405,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/anaxa",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/anaxa_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/anaxa_icon.webp",
+                "local_name": "anaxa_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/anaxa_icon.webp"
+              }
+            },
+            {
+              "name": "Bronya",
+              "slug": "bronya",
+              "official_id": 1101,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "local_name": "bronya_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Robin",
+              "slug": "robin",
+              "official_id": 1309,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+                "local_name": "robin_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
+              }
+            },
+            {
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3506",
+                "value": 3506.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Dan Heng • Imbibitor Lunae",
+            "Astra Yao",
+            "Bronya",
+            "Luocha"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+              "local_name": "imbibitor-lunae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/astra-yao_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/astra-yao_icon.webp",
+              "local_name": "astra-yao_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/astra-yao_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "local_name": "bronya_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+              "local_name": "luocha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "2810"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "imbibitor-lunae",
+            "astra-yao",
+            "bronya",
+            "luocha"
+          ],
+          "members": [
+            {
+              "name": "Dan Heng • Imbibitor Lunae",
+              "slug": "imbibitor-lunae",
+              "official_id": 1213,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/imbibitor-lunae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+                "local_name": "imbibitor-lunae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
+              }
+            },
+            {
+              "name": "Astra Yao",
+              "slug": "astra-yao",
+              "official_id": 1515,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/astra-yao",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/astra-yao_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/astra-yao_icon.webp",
+                "local_name": "astra-yao_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/astra-yao_icon.webp"
+              }
+            },
+            {
+              "name": "Bronya",
+              "slug": "bronya",
+              "official_id": 1101,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "local_name": "bronya_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Luocha",
+              "slug": "luocha",
+              "official_id": 1203,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/luocha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp",
+                "local_name": "luocha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/luocha_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "2810",
+                "value": 2810.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Phainon",
+            "Bronya",
+            "Sunday",
+            "Dan Heng • Permansor Terrae"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "local_name": "phainon_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "local_name": "bronya_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+              "local_name": "sunday_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "local_name": "dan-heng-permansor-terrae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3282"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "phainon",
+            "bronya",
+            "sunday",
+            "dan-heng-permansor-terrae"
+          ],
+          "members": [
+            {
+              "name": "Phainon",
+              "slug": "phainon",
+              "official_id": 1408,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "local_name": "phainon_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+              }
+            },
+            {
+              "name": "Bronya",
+              "slug": "bronya",
+              "official_id": 1101,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "local_name": "bronya_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Sunday",
+              "slug": "sunday",
+              "official_id": 1313,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+                "local_name": "sunday_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+              }
+            },
+            {
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3282",
+                "value": 3282.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Rin Tohsaka",
+            "Bronya",
+            "Sparkle",
+            "Dan Heng • Permansor Terrae"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
+              "local_name": "rin-tohsaka_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "local_name": "bronya_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "local_name": "sparkle_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+              "local_name": "dan-heng-permansor-terrae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "rin-tohsaka",
+            "bronya",
+            "sparkle",
+            "dan-heng-permansor-terrae"
+          ],
+          "members": [
+            {
+              "name": "Rin Tohsaka",
+              "slug": "rin-tohsaka",
+              "official_id": 1508,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/rin-tohsaka",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
+                "local_name": "rin-tohsaka_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp"
+              }
+            },
+            {
+              "name": "Bronya",
+              "slug": "bronya",
+              "official_id": 1101,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "local_name": "bronya_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Sparkle",
+              "slug": "sparkle",
+              "official_id": 1306,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "local_name": "sparkle_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              }
+            },
+            {
+              "name": "Dan Heng • Permansor Terrae",
+              "slug": "dan-heng-permansor-terrae",
+              "official_id": 1414,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
+                "local_name": "dan-heng-permansor-terrae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Phainon",
+            "Bronya",
+            "Cerydra",
+            "Sparkle"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "local_name": "phainon_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "local_name": "bronya_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+              "local_name": "cerydra_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "local_name": "sparkle_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3678"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "phainon",
+            "bronya",
+            "cerydra",
+            "sparkle"
+          ],
+          "members": [
+            {
+              "name": "Phainon",
+              "slug": "phainon",
+              "official_id": 1408,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "local_name": "phainon_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+              }
+            },
+            {
+              "name": "Bronya",
+              "slug": "bronya",
+              "official_id": 1101,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "local_name": "bronya_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Cerydra",
+              "slug": "cerydra",
+              "official_id": 1412,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cerydra",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+                "local_name": "cerydra_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
+              }
+            },
+            {
+              "name": "Sparkle",
+              "slug": "sparkle",
+              "official_id": 1306,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "local_name": "sparkle_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3678",
+                "value": 3678.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Phainon",
+            "Bronya",
+            "Cerydra",
+            "Sunday"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "local_name": "phainon_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "local_name": "bronya_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+              "local_name": "cerydra_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+              "local_name": "sunday_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3085"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "phainon",
+            "bronya",
+            "cerydra",
+            "sunday"
+          ],
+          "members": [
+            {
+              "name": "Phainon",
+              "slug": "phainon",
+              "official_id": 1408,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "local_name": "phainon_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+              }
+            },
+            {
+              "name": "Bronya",
+              "slug": "bronya",
+              "official_id": 1101,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "local_name": "bronya_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Cerydra",
+              "slug": "cerydra",
+              "official_id": 1412,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cerydra",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+                "local_name": "cerydra_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
+              }
+            },
+            {
+              "name": "Sunday",
+              "slug": "sunday",
+              "official_id": 1313,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+                "local_name": "sunday_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3085",
+                "value": 3085.0,
+                "unit": "score"
+              }
+            }
+          ]
         }
       ],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": "4.7.1 — Navigator's Netherveil"
+      "phase": "4.8.1 — Militant Celestial"
     },
     {
       "mode": "anomaly",

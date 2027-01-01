@@ -1,9 +1,9 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/dan-heng",
-    "fetched_at": "2026-12-29T10:22:58.954095Z",
+    "fetched_at": "2027-01-01T10:36:20.141300Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "2ec05773c39caec2704b2d29da048f54c2ebd540a0779e62039841bf0c207d49",
+    "content_sha256": "c737684395e92ab0db93f59d6b520fdd03cf73e19f5856fda75b02b6b59ec220",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
@@ -13,15 +13,15 @@
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-29T10:22:58.993774Z",
+        "fetched_at": "2027-01-01T10:36:21.668354Z",
         "updated_on": null,
-        "content_sha256": "44db613b76bc5245a34b47bc13d30152d6b0b2fc9c995697a1171ef37917372d",
+        "content_sha256": "d12563c8cad98b503df4519ee201db1492db23fad18a003709aa5433be4de9e3",
         "parser_version": 1,
         "extraction": "json"
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/character.json",
-        "fetched_at": "2026-12-29T10:22:59.512254Z",
+        "fetched_at": "2027-01-01T10:36:22.190973Z",
         "updated_on": null,
         "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
@@ -29,7 +29,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
-        "fetched_at": "2026-12-29T10:23:00.005583Z",
+        "fetched_at": "2027-01-01T10:36:22.690722Z",
         "updated_on": null,
         "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
@@ -37,7 +37,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
-        "fetched_at": "2026-12-29T10:23:00.506951Z",
+        "fetched_at": "2027-01-01T10:36:23.189047Z",
         "updated_on": null,
         "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
@@ -46,7 +46,7 @@
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:22:58.954095Z",
+  "generated_at": "2027-01-01T10:36:20.141300Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1033,7 +1033,7 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 4,
+    "sample_size": 3,
     "sample_scope": "source_snapshot",
     "modes": [
       {
@@ -1053,7 +1053,7 @@
       {
         "mode": "as",
         "label": "Apocalyptic Shadow",
-        "phase": "4.7.1 — Navigator's Netherveil",
+        "phase": "4.8.1 — Militant Celestial",
         "sample_size": 1,
         "partners": null
       },
@@ -1061,7 +1061,7 @@
         "mode": "aa",
         "label": "Anomaly Arbitration",
         "phase": "4.7.1 — Hidden Stage",
-        "sample_size": 1,
+        "sample_size": null,
         "partners": null
       }
     ],
@@ -1071,16 +1071,16 @@
         "items": [
           {
             "item": {
-              "name": "Cruising in the Stellar Sea",
+              "name": "In the Night",
               "slug": null,
-              "official_id": 24001,
+              "official_id": 23001,
               "page_url": null,
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/cruising-in-the-stellar-sea_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/in-the-night_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/cruising-in-the-stellar-sea_icon.webp",
-                "local_name": "cruising-in-the-stellar-sea_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/cruising-in-the-stellar-sea_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/in-the-night_icon.webp",
+                "local_name": "in-the-night_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/in-the-night_icon.webp"
               }
             },
             "pieces": null,
@@ -1177,8 +1177,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critrate.webp"
             },
             "usage": {
-              "display": "87.5%",
-              "value": 87.5,
+              "display": "83.33%",
+              "value": 83.33,
               "unit": "percent"
             }
           },
@@ -1192,8 +1192,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
             },
             "usage": {
-              "display": "12.5%",
-              "value": 12.5,
+              "display": "16.67%",
+              "value": 16.67,
               "unit": "percent"
             }
           }
@@ -1219,8 +1219,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
             },
             "usage": {
-              "display": "81.25%",
-              "value": 81.25,
+              "display": "75%",
+              "value": 75.0,
               "unit": "percent"
             }
           },
@@ -1234,8 +1234,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "6.25%",
-              "value": 6.25,
+              "display": "8.33%",
+              "value": 8.33,
               "unit": "percent"
             }
           }
@@ -1288,8 +1288,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp"
             },
             "usage": {
-              "display": "81.25%",
-              "value": 81.25,
+              "display": "75%",
+              "value": 75.0,
               "unit": "percent"
             }
           },
@@ -1303,8 +1303,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "18.75%",
-              "value": 18.75,
+              "display": "8.33%",
+              "value": 8.33,
               "unit": "percent"
             }
           }
@@ -1542,12 +1542,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/dan-heng",
-    "fetched_at": "2026-12-29T10:22:58.954095Z",
+    "fetched_at": "2027-01-01T10:36:20.141300Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "2ec05773c39caec2704b2d29da048f54c2ebd540a0779e62039841bf0c207d49",
+    "html_sha256": "c737684395e92ab0db93f59d6b520fdd03cf73e19f5856fda75b02b6b59ec220",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -2546,7 +2546,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -2678,11 +2678,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3365"
+            "Avg. score (E2)": "–"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -2757,8 +2757,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3365",
-                "value": 3365.0,
+                "display": "–",
+                "value": null,
                 "unit": "score"
               }
             }
@@ -2767,7 +2767,7 @@
       ],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": "4.7.1 — Navigator's Netherveil"
+      "phase": "4.8.1 — Militant Celestial"
     },
     {
       "mode": "anomaly",

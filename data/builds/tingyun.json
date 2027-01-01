@@ -1,9 +1,9 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/tingyun",
-    "fetched_at": "2026-12-29T10:27:59.370000Z",
+    "fetched_at": "2027-01-01T10:41:25.447660Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "b3905ca12e18a6d60d51d13a839da4bef3f82e388d74695557a55e141e0185de",
+    "content_sha256": "aaac0e53e2f231e34b973c48dafbb872c88946d2d46d1f221ed18096820895bb",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
@@ -13,15 +13,15 @@
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-29T10:27:59.381138Z",
+        "fetched_at": "2027-01-01T10:41:25.475871Z",
         "updated_on": null,
-        "content_sha256": "44db613b76bc5245a34b47bc13d30152d6b0b2fc9c995697a1171ef37917372d",
+        "content_sha256": "d12563c8cad98b503df4519ee201db1492db23fad18a003709aa5433be4de9e3",
         "parser_version": 1,
         "extraction": "json"
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/character.json",
-        "fetched_at": "2026-12-29T10:27:59.881922Z",
+        "fetched_at": "2027-01-01T10:41:25.976007Z",
         "updated_on": null,
         "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
@@ -29,7 +29,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
-        "fetched_at": "2026-12-29T10:28:00.386287Z",
+        "fetched_at": "2027-01-01T10:41:26.483210Z",
         "updated_on": null,
         "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
@@ -37,7 +37,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
-        "fetched_at": "2026-12-29T10:28:00.884190Z",
+        "fetched_at": "2027-01-01T10:41:26.981341Z",
         "updated_on": null,
         "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
@@ -46,7 +46,7 @@
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:27:59.370000Z",
+  "generated_at": "2027-01-01T10:41:25.447660Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1032,35 +1032,35 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 141,
+    "sample_size": 107,
     "sample_scope": "source_snapshot",
     "modes": [
       {
         "mode": "moc",
         "label": "Memory of Chaos",
         "phase": "4.7.1 — Echo of Darkness",
-        "sample_size": 25,
+        "sample_size": 33,
         "partners": null
       },
       {
         "mode": "pf",
         "label": "Pure Fiction",
         "phase": "4.7.1 — Fiction Made Truth",
-        "sample_size": 41,
+        "sample_size": 44,
         "partners": null
       },
       {
         "mode": "as",
         "label": "Apocalyptic Shadow",
-        "phase": "4.7.1 — Navigator's Netherveil",
-        "sample_size": 51,
+        "phase": "4.8.1 — Militant Celestial",
+        "sample_size": 30,
         "partners": null
       },
       {
         "mode": "aa",
         "label": "Anomaly Arbitration",
         "phase": "4.7.1 — Hidden Stage",
-        "sample_size": 24,
+        "sample_size": null,
         "partners": null
       }
     ],
@@ -1088,8 +1088,36 @@
           }
         ],
         "usage": {
-          "display": "100%",
-          "value": 100.0,
+          "display": "78%",
+          "value": 78.0,
+          "unit": "percent"
+        },
+        "label": null
+      },
+      {
+        "items": [
+          {
+            "item": {
+              "name": "A Grounded Ascent",
+              "slug": null,
+              "official_id": 23034,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-grounded-ascent_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-grounded-ascent_icon.webp",
+                "local_name": "a-grounded-ascent_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/a-grounded-ascent_icon.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "22%",
+          "value": 22.0,
           "unit": "percent"
         },
         "label": null
@@ -1118,8 +1146,36 @@
           }
         ],
         "usage": {
-          "display": "100%",
-          "value": 100.0,
+          "display": "78%",
+          "value": 78.0,
+          "unit": "percent"
+        },
+        "label": null
+      },
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Sacerdos' Relived Ordeal",
+              "slug": null,
+              "official_id": 121,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/sacerdos-relived-ordeal.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/sacerdos-relived-ordeal.webp",
+                "local_name": "sacerdos-relived-ordeal.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/sacerdos-relived-ordeal.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "22%",
+          "value": 22.0,
           "unit": "percent"
         },
         "label": null
@@ -1148,8 +1204,36 @@
           }
         ],
         "usage": {
-          "display": "100%",
-          "value": 100.0,
+          "display": "78%",
+          "value": 78.0,
+          "unit": "percent"
+        },
+        "label": null
+      },
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Sprightly Vonwacq",
+              "slug": null,
+              "official_id": 308,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/sprightly-vonwacq.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/sprightly-vonwacq.webp",
+                "local_name": "sprightly-vonwacq.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/sprightly-vonwacq.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "22%",
+          "value": 22.0,
           "unit": "percent"
         },
         "label": null
@@ -1176,8 +1260,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_critdmg.webp"
             },
             "usage": {
-              "display": "63.46%",
-              "value": 63.46,
+              "display": "67%",
+              "value": 67.0,
               "unit": "percent"
             }
           },
@@ -1191,23 +1275,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "23.72%",
-              "value": 23.72,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "HP",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "local_name": "stat_hp.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
-            },
-            "usage": {
-              "display": "12.82%",
-              "value": 12.82,
+              "display": "33%",
+              "value": 33.0,
               "unit": "percent"
             }
           }
@@ -1260,23 +1329,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
             },
             "usage": {
-              "display": "63.46%",
-              "value": 63.46,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "HP",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "local_name": "stat_hp.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
-            },
-            "usage": {
-              "display": "23.72%",
-              "value": 23.72,
+              "display": "67%",
+              "value": 67.0,
               "unit": "percent"
             }
           },
@@ -1290,8 +1344,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "12.82%",
-              "value": 12.82,
+              "display": "33%",
+              "value": 33.0,
               "unit": "percent"
             }
           }
@@ -1374,8 +1428,8 @@
       {
         "level": 3,
         "usage": {
-          "display": "2.65%",
-          "value": 2.65,
+          "display": "2.6%",
+          "value": 2.6,
           "unit": "percent"
         },
         "icon": {
@@ -1404,8 +1458,8 @@
       {
         "level": 5,
         "usage": {
-          "display": "1.87%",
-          "value": 1.87,
+          "display": "2.6%",
+          "value": 2.6,
           "unit": "percent"
         },
         "icon": {
@@ -1419,8 +1473,8 @@
       {
         "level": 6,
         "usage": {
-          "display": "95.48%",
-          "value": 95.48,
+          "display": "94.79%",
+          "value": 94.79,
           "unit": "percent"
         },
         "icon": {
@@ -1556,12 +1610,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/tingyun",
-    "fetched_at": "2026-12-29T10:27:59.370000Z",
+    "fetched_at": "2027-01-01T10:41:25.447660Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "b3905ca12e18a6d60d51d13a839da4bef3f82e388d74695557a55e141e0185de",
+    "html_sha256": "aaac0e53e2f231e34b973c48dafbb872c88946d2d46d1f221ed18096820895bb",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -2568,6 +2622,129 @@
       "variants": [
         {
           "characters": [
+            "Himeko Nova",
+            "Trailblazer • Remembrance",
+            "Tingyun",
+            "Welt"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "local_name": "himeko-nova_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "local_name": "trailblazer-remembrance_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "local_name": "tingyun_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "local_name": "welt_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+            }
+          ],
+          "rank": 96,
+          "application_rate": "0.01%",
+          "performance": {
+            "Avg. cycles": "5",
+            "Avg. cycles (E2)": "3.67"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "himeko-nova",
+            "trailblazer-remembrance",
+            "tingyun",
+            "welt"
+          ],
+          "members": [
+            {
+              "name": "Himeko Nova",
+              "slug": "himeko-nova",
+              "official_id": 1510,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "local_name": "himeko-nova_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Remembrance",
+              "slug": "trailblazer-remembrance",
+              "official_id": 8007,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "local_name": "trailblazer-remembrance_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun",
+              "slug": "tingyun",
+              "official_id": 1202,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "local_name": "tingyun_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+              }
+            },
+            {
+              "name": "Welt",
+              "slug": "welt",
+              "official_id": 1004,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "local_name": "welt_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "5",
+                "value": 5.0,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "3.67",
+                "value": 3.67,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
             "Dan Heng • Imbibitor Lunae",
             "Trailblazer • Remembrance",
             "Tingyun",
@@ -2603,7 +2780,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 119,
+          "rank": 96,
           "application_rate": "0.01%",
           "performance": {
             "Avg. cycles": "10",
@@ -2691,32 +2868,25 @@
         },
         {
           "characters": [
-            "Dan Heng • Imbibitor Lunae",
-            "Robin",
-            "Sparkle",
-            "Tingyun"
+            "Ashveil",
+            "Trailblazer • Remembrance",
+            "Tingyun",
+            "Gallagher"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-              "local_name": "imbibitor-lunae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+              "local_name": "ashveil_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
-              "local_name": "robin_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "local_name": "sparkle_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "local_name": "trailblazer-remembrance_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
@@ -2724,59 +2894,53 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
               "local_name": "tingyun_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
+              "local_name": "gallagher_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp"
             }
           ],
-          "rank": 211,
-          "application_rate": "0%",
+          "rank": 96,
+          "application_rate": "0.01%",
           "performance": {
-            "Avg. cycles": "–",
+            "Avg. cycles": "11",
             "Avg. cycles (E2)": "–"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "imbibitor-lunae",
-            "robin",
-            "sparkle",
-            "tingyun"
+            "ashveil",
+            "trailblazer-remembrance",
+            "tingyun",
+            "gallagher"
           ],
           "members": [
             {
-              "name": "Dan Heng • Imbibitor Lunae",
-              "slug": "imbibitor-lunae",
-              "official_id": 1213,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/imbibitor-lunae",
+              "name": "Ashveil",
+              "slug": "ashveil",
+              "official_id": 1504,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "local_name": "imbibitor-lunae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
+                "local_name": "ashveil_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
               }
             },
             {
-              "name": "Robin",
-              "slug": "robin",
-              "official_id": 1309,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin",
+              "name": "Trailblazer • Remembrance",
+              "slug": "trailblazer-remembrance",
+              "official_id": 8007,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
-                "local_name": "robin_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
-              }
-            },
-            {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "local_name": "trailblazer-remembrance_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
               }
             },
             {
@@ -2791,14 +2955,27 @@
                 "local_name": "tingyun_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
               }
+            },
+            {
+              "name": "Gallagher",
+              "slug": "gallagher",
+              "official_id": 1301,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/gallagher",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
+                "local_name": "gallagher_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp"
+              }
             }
           ],
           "measurements": [
             {
               "label": "Avg. cycles",
               "value": {
-                "display": "–",
-                "value": null,
+                "display": "11",
+                "value": 11.0,
                 "unit": "cycles"
               }
             },
@@ -2814,25 +2991,32 @@
         },
         {
           "characters": [
-            "Dan Heng • Imbibitor Lunae",
-            "Sparkle",
-            "Tingyun",
-            "Welt"
+            "Himeko Nova",
+            "March 7th • The Hunt",
+            "Robin Summeretto",
+            "Tingyun"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-              "local_name": "imbibitor-lunae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "local_name": "himeko-nova_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "local_name": "sparkle_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+              "local_name": "march-7th-swordmaster_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
@@ -2840,53 +3024,59 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
               "local_name": "tingyun_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-              "local_name": "welt_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
+            "Avg. cycles (E2)": "0"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "imbibitor-lunae",
-            "sparkle",
-            "tingyun",
-            "welt"
+            "himeko-nova",
+            "march-7th-swordmaster",
+            "robin-summeretto",
+            "tingyun"
           ],
           "members": [
             {
-              "name": "Dan Heng • Imbibitor Lunae",
-              "slug": "imbibitor-lunae",
-              "official_id": 1213,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/imbibitor-lunae",
+              "name": "Himeko Nova",
+              "slug": "himeko-nova",
+              "official_id": 1510,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "local_name": "imbibitor-lunae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "local_name": "himeko-nova_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
               }
             },
             {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "name": "March 7th • The Hunt",
+              "slug": "march-7th-swordmaster",
+              "official_id": 1224,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-swordmaster",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+                "local_name": "march-7th-swordmaster_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
               }
             },
             {
@@ -2900,19 +3090,6 @@
                 "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
                 "local_name": "tingyun_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-              }
-            },
-            {
-              "name": "Welt",
-              "slug": "welt",
-              "official_id": 1004,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-                "local_name": "welt_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
               }
             }
           ],
@@ -2928,8 +3105,8 @@
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "–",
-                "value": null,
+                "display": "0",
+                "value": 0.0,
                 "unit": "cycles"
               }
             }
@@ -2972,7 +3149,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3061,6 +3238,129 @@
         {
           "characters": [
             "Himeko Nova",
+            "Ruan Mei",
+            "Tingyun",
+            "Welt"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "local_name": "himeko-nova_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
+              "local_name": "ruan-mei_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "local_name": "tingyun_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "local_name": "welt_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "himeko-nova",
+            "ruan-mei",
+            "tingyun",
+            "welt"
+          ],
+          "members": [
+            {
+              "name": "Himeko Nova",
+              "slug": "himeko-nova",
+              "official_id": 1510,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "local_name": "himeko-nova_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+              }
+            },
+            {
+              "name": "Ruan Mei",
+              "slug": "ruan-mei",
+              "official_id": 1303,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/ruan-mei",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp",
+                "local_name": "ruan-mei_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ruan-mei_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun",
+              "slug": "tingyun",
+              "official_id": 1202,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "local_name": "tingyun_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+              }
+            },
+            {
+              "name": "Welt",
+              "slug": "welt",
+              "official_id": 1004,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "local_name": "welt_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Himeko Nova",
             "Cerydra",
             "Tingyun",
             "Dan Heng • Permansor Terrae"
@@ -3095,7 +3395,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3183,129 +3483,6 @@
         },
         {
           "characters": [
-            "Dan Heng • Imbibitor Lunae",
-            "Trailblazer • Remembrance",
-            "Tingyun",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-              "local_name": "imbibitor-lunae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "local_name": "trailblazer-remembrance_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "local_name": "tingyun_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 211,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "imbibitor-lunae",
-            "trailblazer-remembrance",
-            "tingyun",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "Dan Heng • Imbibitor Lunae",
-              "slug": "imbibitor-lunae",
-              "official_id": 1213,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/imbibitor-lunae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "local_name": "imbibitor-lunae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-              }
-            },
-            {
-              "name": "Tingyun",
-              "slug": "tingyun",
-              "official_id": 1202,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "local_name": "tingyun_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
             "Himeko Nova",
             "March 7th • The Hunt",
             "Trailblazer • Remembrance",
@@ -3341,7 +3518,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3430,6 +3607,129 @@
         {
           "characters": [
             "Dan Heng • Imbibitor Lunae",
+            "Sparkle",
+            "Tingyun",
+            "Welt"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+              "local_name": "imbibitor-lunae_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "local_name": "sparkle_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "local_name": "tingyun_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "local_name": "welt_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "imbibitor-lunae",
+            "sparkle",
+            "tingyun",
+            "welt"
+          ],
+          "members": [
+            {
+              "name": "Dan Heng • Imbibitor Lunae",
+              "slug": "imbibitor-lunae",
+              "official_id": 1213,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/imbibitor-lunae",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+                "local_name": "imbibitor-lunae_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
+              }
+            },
+            {
+              "name": "Sparkle",
+              "slug": "sparkle",
+              "official_id": 1306,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "local_name": "sparkle_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun",
+              "slug": "tingyun",
+              "official_id": 1202,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "local_name": "tingyun_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+              }
+            },
+            {
+              "name": "Welt",
+              "slug": "welt",
+              "official_id": 1004,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "local_name": "welt_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Dan Heng • Imbibitor Lunae",
             "Sunday",
             "Tingyun",
             "Dan Heng • Permansor Terrae"
@@ -3464,7 +3764,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3549,252 +3849,6 @@
               }
             }
           ]
-        },
-        {
-          "characters": [
-            "Phainon",
-            "Cyrene",
-            "Trailblazer • Remembrance",
-            "Tingyun"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "local_name": "phainon_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "local_name": "cyrene_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "local_name": "trailblazer-remembrance_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "local_name": "tingyun_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            }
-          ],
-          "rank": 211,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "phainon",
-            "cyrene",
-            "trailblazer-remembrance",
-            "tingyun"
-          ],
-          "members": [
-            {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-              }
-            },
-            {
-              "name": "Cyrene",
-              "slug": "cyrene",
-              "official_id": 1415,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "local_name": "cyrene_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-              }
-            },
-            {
-              "name": "Tingyun",
-              "slug": "tingyun",
-              "official_id": 1202,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "local_name": "tingyun_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Himeko Nova",
-            "Trailblazer • Remembrance",
-            "Tingyun",
-            "Welt"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-              "local_name": "himeko-nova_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "local_name": "trailblazer-remembrance_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "local_name": "tingyun_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-              "local_name": "welt_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
-            }
-          ],
-          "rank": 211,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "0"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "himeko-nova",
-            "trailblazer-remembrance",
-            "tingyun",
-            "welt"
-          ],
-          "members": [
-            {
-              "name": "Himeko Nova",
-              "slug": "himeko-nova",
-              "official_id": 1510,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
-                "local_name": "himeko-nova_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-              }
-            },
-            {
-              "name": "Tingyun",
-              "slug": "tingyun",
-              "official_id": 1202,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "local_name": "tingyun_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-              }
-            },
-            {
-              "name": "Welt",
-              "slug": "welt",
-              "official_id": 1004,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-                "local_name": "welt_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "0",
-                "value": 0.0,
-                "unit": "cycles"
-              }
-            }
-          ]
         }
       ],
       "source_file": null,
@@ -3842,7 +3896,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "29120",
@@ -3965,7 +4019,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "28560",
@@ -4088,7 +4142,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "40000",
@@ -4211,7 +4265,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "29360",
@@ -4334,7 +4388,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "24360",
@@ -4457,7 +4511,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "33320",
@@ -4545,6 +4599,129 @@
         },
         {
           "characters": [
+            "Phainon",
+            "Bronya",
+            "Trailblazer • Remembrance",
+            "Tingyun"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "local_name": "phainon_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "local_name": "bronya_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "local_name": "trailblazer-remembrance_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "local_name": "tingyun_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+            }
+          ],
+          "rank": 615,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "phainon",
+            "bronya",
+            "trailblazer-remembrance",
+            "tingyun"
+          ],
+          "members": [
+            {
+              "name": "Phainon",
+              "slug": "phainon",
+              "official_id": 1408,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "local_name": "phainon_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+              }
+            },
+            {
+              "name": "Bronya",
+              "slug": "bronya",
+              "official_id": 1101,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "local_name": "bronya_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Trailblazer • Remembrance",
+              "slug": "trailblazer-remembrance",
+              "official_id": 8007,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "local_name": "trailblazer-remembrance_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun",
+              "slug": "tingyun",
+              "official_id": 1202,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "local_name": "tingyun_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
             "Himeko Nova",
             "March 7th • The Hunt",
             "Jade",
@@ -4580,7 +4757,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4703,7 +4880,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4826,11 +5003,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "34000"
+            "Avg. score (E2)": "37000"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -4905,131 +5082,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "34000",
-                "value": 34000.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Phainon",
-            "Cerydra",
-            "Trailblazer • Remembrance",
-            "Tingyun"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "local_name": "phainon_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-              "local_name": "cerydra_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "local_name": "trailblazer-remembrance_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "local_name": "tingyun_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            }
-          ],
-          "rank": 587,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "28200"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "phainon",
-            "cerydra",
-            "trailblazer-remembrance",
-            "tingyun"
-          ],
-          "members": [
-            {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-              }
-            },
-            {
-              "name": "Cerydra",
-              "slug": "cerydra",
-              "official_id": 1412,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cerydra",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
-                "local_name": "cerydra_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-              }
-            },
-            {
-              "name": "Tingyun",
-              "slug": "tingyun",
-              "official_id": 1202,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "local_name": "tingyun_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "28200",
-                "value": 28200.0,
+                "display": "37000",
+                "value": 37000.0,
                 "unit": "score"
               }
             }
@@ -5047,9 +5101,9 @@
         {
           "characters": [
             "Himeko Nova",
-            "Trailblazer • Remembrance",
-            "Tingyun",
-            "Welt"
+            "March 7th • The Hunt",
+            "Robin Summeretto",
+            "Tingyun"
           ],
           "character_assets": [
             {
@@ -5060,11 +5114,18 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "local_name": "trailblazer-remembrance_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+              "local_name": "march-7th-swordmaster_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
@@ -5072,27 +5133,20 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
               "local_name": "tingyun_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-              "local_name": "welt_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
             }
           ],
-          "rank": 237,
-          "application_rate": "0.01%",
+          "rank": 351,
+          "application_rate": "0%",
           "performance": {
-            "Avg. score": "3813",
-            "Avg. score (E2)": "–"
+            "Avg. score": "–",
+            "Avg. score (E2)": "3985"
           },
           "raw_metrics": {},
           "character_slugs": [
             "himeko-nova",
-            "trailblazer-remembrance",
-            "tingyun",
-            "welt"
+            "march-7th-swordmaster",
+            "robin-summeretto",
+            "tingyun"
           ],
           "members": [
             {
@@ -5109,16 +5163,29 @@
               }
             },
             {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
+              "name": "March 7th • The Hunt",
+              "slug": "march-7th-swordmaster",
+              "official_id": 1224,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-swordmaster",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+                "local_name": "march-7th-swordmaster_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
               }
             },
             {
@@ -5133,35 +5200,22 @@
                 "local_name": "tingyun_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
               }
-            },
-            {
-              "name": "Welt",
-              "slug": "welt",
-              "official_id": 1004,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
-                "local_name": "welt_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
-              }
             }
           ],
           "measurements": [
             {
               "label": "Avg. score",
               "value": {
-                "display": "3813",
-                "value": 3813.0,
+                "display": "–",
+                "value": null,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "–",
-                "value": null,
+                "display": "3985",
+                "value": 3985.0,
                 "unit": "score"
               }
             }
@@ -5204,10 +5258,10 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
             }
           ],
-          "rank": 237,
-          "application_rate": "0.01%",
+          "rank": 351,
+          "application_rate": "0%",
           "performance": {
-            "Avg. score": "3541",
+            "Avg. score": "–",
             "Avg. score (E2)": "–"
           },
           "raw_metrics": {},
@@ -5275,129 +5329,6 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3541",
-                "value": 3541.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Phainon",
-            "Trailblazer • Remembrance",
-            "Tingyun",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "local_name": "phainon_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "local_name": "trailblazer-remembrance_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "local_name": "tingyun_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "phainon",
-            "trailblazer-remembrance",
-            "tingyun",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
-              }
-            },
-            {
-              "name": "Tingyun",
-              "slug": "tingyun",
-              "official_id": 1202,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "local_name": "tingyun_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
                 "display": "–",
                 "value": null,
                 "unit": "score"
@@ -5416,140 +5347,24 @@
         {
           "characters": [
             "Phainon",
-            "Sparkle",
-            "Tingyun",
-            "Dan Heng • Permansor Terrae"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-              "local_name": "phainon_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "local_name": "sparkle_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "local_name": "tingyun_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-              "local_name": "dan-heng-permansor-terrae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3650"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "phainon",
-            "sparkle",
-            "tingyun",
-            "dan-heng-permansor-terrae"
-          ],
-          "members": [
-            {
-              "name": "Phainon",
-              "slug": "phainon",
-              "official_id": 1408,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
-                "local_name": "phainon_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
-              }
-            },
-            {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-              }
-            },
-            {
-              "name": "Tingyun",
-              "slug": "tingyun",
-              "official_id": 1202,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "local_name": "tingyun_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-              }
-            },
-            {
-              "name": "Dan Heng • Permansor Terrae",
-              "slug": "dan-heng-permansor-terrae",
-              "official_id": 1414,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/dan-heng-permansor-terrae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp",
-                "local_name": "dan-heng-permansor-terrae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3650",
-                "value": 3650.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Evanescia",
+            "Cerydra",
             "Cyrene",
-            "Sunday",
             "Tingyun"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-              "local_name": "evanescia_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+              "local_name": "phainon_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+              "local_name": "cerydra_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
@@ -5559,13 +5374,6 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-              "local_name": "sunday_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
-            },
-            {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
               "provider": "prydwen",
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
@@ -5573,31 +5381,44 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "4000"
+            "Avg. score (E2)": "3225"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "evanescia",
+            "phainon",
+            "cerydra",
             "cyrene",
-            "sunday",
             "tingyun"
           ],
           "members": [
             {
-              "name": "Evanescia",
-              "slug": "evanescia",
-              "official_id": 1505,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/evanescia",
+              "name": "Phainon",
+              "slug": "phainon",
+              "official_id": 1408,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/phainon",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-                "local_name": "evanescia_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp",
+                "local_name": "phainon_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/phainon_icon.webp"
+              }
+            },
+            {
+              "name": "Cerydra",
+              "slug": "cerydra",
+              "official_id": 1412,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cerydra",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp",
+                "local_name": "cerydra_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cerydra_icon.webp"
               }
             },
             {
@@ -5614,16 +5435,126 @@
               }
             },
             {
-              "name": "Sunday",
-              "slug": "sunday",
-              "official_id": 1313,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
+              "name": "Tingyun",
+              "slug": "tingyun",
+              "official_id": 1202,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "local_name": "sunday_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "local_name": "tingyun_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3225",
+                "value": 3225.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Himeko Nova",
+            "March 7th • The Hunt",
+            "Robin",
+            "Tingyun"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "local_name": "himeko-nova_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+              "local_name": "march-7th-swordmaster_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+              "local_name": "robin_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "local_name": "tingyun_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "himeko-nova",
+            "march-7th-swordmaster",
+            "robin",
+            "tingyun"
+          ],
+          "members": [
+            {
+              "name": "Himeko Nova",
+              "slug": "himeko-nova",
+              "official_id": 1510,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "local_name": "himeko-nova_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+              }
+            },
+            {
+              "name": "March 7th • The Hunt",
+              "slug": "march-7th-swordmaster",
+              "official_id": 1224,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-swordmaster",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+                "local_name": "march-7th-swordmaster_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
+              }
+            },
+            {
+              "name": "Robin",
+              "slug": "robin",
+              "official_id": 1309,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp",
+                "local_name": "robin_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin_icon.webp"
               }
             },
             {
@@ -5652,8 +5583,254 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "4000",
-                "value": 4000.0,
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Himeko Nova",
+            "March 7th • The Hunt",
+            "Tingyun",
+            "Tribbie"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "local_name": "himeko-nova_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+              "local_name": "march-7th-swordmaster_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "local_name": "tingyun_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3993"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "himeko-nova",
+            "march-7th-swordmaster",
+            "tingyun",
+            "tribbie"
+          ],
+          "members": [
+            {
+              "name": "Himeko Nova",
+              "slug": "himeko-nova",
+              "official_id": 1510,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "local_name": "himeko-nova_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+              }
+            },
+            {
+              "name": "March 7th • The Hunt",
+              "slug": "march-7th-swordmaster",
+              "official_id": 1224,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-swordmaster",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+                "local_name": "march-7th-swordmaster_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun",
+              "slug": "tingyun",
+              "official_id": 1202,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "local_name": "tingyun_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3993",
+                "value": 3993.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Evanescia",
+            "Robin Summeretto",
+            "Tingyun",
+            "Yao Guang"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
+              "local_name": "evanescia_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+              "local_name": "tingyun_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "local_name": "yao-guang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "evanescia",
+            "robin-summeretto",
+            "tingyun",
+            "yao-guang"
+          ],
+          "members": [
+            {
+              "name": "Evanescia",
+              "slug": "evanescia",
+              "official_id": 1505,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/evanescia",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
+                "local_name": "evanescia_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            {
+              "name": "Tingyun",
+              "slug": "tingyun",
+              "official_id": 1202,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
+                "local_name": "tingyun_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
+              }
+            },
+            {
+              "name": "Yao Guang",
+              "slug": "yao-guang",
+              "official_id": 1502,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "local_name": "yao-guang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
                 "unit": "score"
               }
             }
@@ -5696,7 +5873,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5784,25 +5961,32 @@
         },
         {
           "characters": [
-            "Castorice",
-            "Robin Summeretto",
-            "Tingyun",
-            "Hyacine"
+            "Lingsha",
+            "Tingyun • Fugue",
+            "The Dahlia",
+            "Tingyun"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
-              "local_name": "castorice_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
+              "local_name": "lingsha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+              "local_name": "tingyun-fugue_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+              "local_name": "the-dahlia_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
@@ -5810,16 +5994,9 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
               "local_name": "tingyun_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "local_name": "hyacine_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5827,36 +6004,49 @@
           },
           "raw_metrics": {},
           "character_slugs": [
-            "castorice",
-            "robin-summeretto",
-            "tingyun",
-            "hyacine"
+            "lingsha",
+            "tingyun-fugue",
+            "the-dahlia",
+            "tingyun"
           ],
           "members": [
             {
-              "name": "Castorice",
-              "slug": "castorice",
-              "official_id": 1407,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/castorice",
+              "name": "Lingsha",
+              "slug": "lingsha",
+              "official_id": 1222,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/lingsha",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
-                "local_name": "castorice_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp",
+                "local_name": "lingsha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/lingsha_icon.webp"
               }
             },
             {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "name": "Tingyun • Fugue",
+              "slug": "tingyun-fugue",
+              "official_id": 1225,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun-fugue",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp",
+                "local_name": "tingyun-fugue_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun-fugue_icon.webp"
+              }
+            },
+            {
+              "name": "The Dahlia",
+              "slug": "the-dahlia",
+              "official_id": 1321,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/the-dahlia",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp",
+                "local_name": "the-dahlia_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/the-dahlia_icon.webp"
               }
             },
             {
@@ -5870,19 +6060,6 @@
                 "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
                 "local_name": "tingyun_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-              }
-            },
-            {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
               }
             }
           ],
@@ -5907,25 +6084,25 @@
         },
         {
           "characters": [
-            "Evanescia",
-            "Trailblazer • Remembrance",
+            "Silver Wolf • Lv. 999",
+            "Aha",
             "Tingyun",
             "Yao Guang"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-              "local_name": "evanescia_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+              "local_name": "silver-wolf-lv-999_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-              "local_name": "trailblazer-remembrance_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
@@ -5942,44 +6119,44 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "4000"
+            "Avg. score (E2)": "–"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "evanescia",
-            "trailblazer-remembrance",
+            "silver-wolf-lv-999",
+            "aha",
             "tingyun",
             "yao-guang"
           ],
           "members": [
             {
-              "name": "Evanescia",
-              "slug": "evanescia",
-              "official_id": 1505,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/evanescia",
+              "name": "Silver Wolf • Lv. 999",
+              "slug": "silver-wolf-lv-999",
+              "official_id": 1506,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-                "local_name": "evanescia_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
+                "local_name": "silver-wolf-lv-999_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
               }
             },
             {
-              "name": "Trailblazer • Remembrance",
-              "slug": "trailblazer-remembrance",
-              "official_id": 8007,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-remembrance",
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
-                "local_name": "trailblazer-remembrance_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
               }
             },
             {
@@ -6021,150 +6198,34 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "4000",
-                "value": 4000.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Evanescia",
-            "Sparxie",
-            "Tingyun",
-            "Yao Guang"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-              "local_name": "evanescia_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "local_name": "sparxie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-              "local_name": "tingyun_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "local_name": "yao-guang_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "4000"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "evanescia",
-            "sparxie",
-            "tingyun",
-            "yao-guang"
-          ],
-          "members": [
-            {
-              "name": "Evanescia",
-              "slug": "evanescia",
-              "official_id": 1505,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/evanescia",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-                "local_name": "evanescia_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
-              }
-            },
-            {
-              "name": "Sparxie",
-              "slug": "sparxie",
-              "official_id": 1501,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparxie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "local_name": "sparxie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-              }
-            },
-            {
-              "name": "Tingyun",
-              "slug": "tingyun",
-              "official_id": 1202,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tingyun",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
-                "local_name": "tingyun_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-              }
-            },
-            {
-              "name": "Yao Guang",
-              "slug": "yao-guang",
-              "official_id": 1502,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "local_name": "yao-guang_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
                 "display": "–",
                 "value": null,
                 "unit": "score"
               }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "4000",
-                "value": 4000.0,
-                "unit": "score"
-              }
             }
           ]
         },
         {
           "characters": [
-            "Dan Heng • Imbibitor Lunae",
+            "Himeko Nova",
+            "March 7th • The Hunt",
             "Trailblazer • Remembrance",
-            "Tingyun",
-            "Gallagher"
+            "Tingyun"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-              "local_name": "imbibitor-lunae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "local_name": "himeko-nova_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+              "local_name": "march-7th-swordmaster_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
@@ -6179,40 +6240,46 @@
               "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp",
               "local_name": "tingyun_icon.webp",
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-              "local_name": "gallagher_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3429"
+            "Avg. score (E2)": "3950"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "imbibitor-lunae",
+            "himeko-nova",
+            "march-7th-swordmaster",
             "trailblazer-remembrance",
-            "tingyun",
-            "gallagher"
+            "tingyun"
           ],
           "members": [
             {
-              "name": "Dan Heng • Imbibitor Lunae",
-              "slug": "imbibitor-lunae",
-              "official_id": 1213,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/imbibitor-lunae",
+              "name": "Himeko Nova",
+              "slug": "himeko-nova",
+              "official_id": 1510,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "local_name": "imbibitor-lunae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "local_name": "himeko-nova_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+              }
+            },
+            {
+              "name": "March 7th • The Hunt",
+              "slug": "march-7th-swordmaster",
+              "official_id": 1224,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-swordmaster",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+                "local_name": "march-7th-swordmaster_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
               }
             },
             {
@@ -6240,19 +6307,6 @@
                 "local_name": "tingyun_icon.webp",
                 "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tingyun_icon.webp"
               }
-            },
-            {
-              "name": "Gallagher",
-              "slug": "gallagher",
-              "official_id": 1301,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/gallagher",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp",
-                "local_name": "gallagher_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gallagher_icon.webp"
-              }
             }
           ],
           "measurements": [
@@ -6267,8 +6321,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3429",
-                "value": 3429.0,
+                "display": "3950",
+                "value": 3950.0,
                 "unit": "score"
               }
             }
@@ -6277,7 +6331,7 @@
       ],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": "4.7.1 — Navigator's Netherveil"
+      "phase": "4.8.1 — Militant Celestial"
     },
     {
       "mode": "anomaly",

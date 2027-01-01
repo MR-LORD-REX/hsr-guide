@@ -1,9 +1,9 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/yukong",
-    "fetched_at": "2026-12-29T10:29:01.577146Z",
+    "fetched_at": "2027-01-01T10:42:28.962938Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "0e5626b0876ae43178544fde6d2c093d5fcc6ca0920ea01901f7776649d53a2d",
+    "content_sha256": "15203ba51f312d032d6983a0bc49a3bf794dd1f8856cf099d9fbf1db32854be6",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
@@ -13,15 +13,15 @@
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-29T10:29:01.586853Z",
+        "fetched_at": "2027-01-01T10:42:28.988008Z",
         "updated_on": null,
-        "content_sha256": "44db613b76bc5245a34b47bc13d30152d6b0b2fc9c995697a1171ef37917372d",
+        "content_sha256": "d12563c8cad98b503df4519ee201db1492db23fad18a003709aa5433be4de9e3",
         "parser_version": 1,
         "extraction": "json"
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/character.json",
-        "fetched_at": "2026-12-29T10:29:02.090359Z",
+        "fetched_at": "2027-01-01T10:42:29.492469Z",
         "updated_on": null,
         "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
@@ -29,7 +29,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
-        "fetched_at": "2026-12-29T10:29:02.648953Z",
+        "fetched_at": "2027-01-01T10:42:29.997730Z",
         "updated_on": null,
         "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
@@ -37,7 +37,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
-        "fetched_at": "2026-12-29T10:29:03.150777Z",
+        "fetched_at": "2027-01-01T10:42:30.496992Z",
         "updated_on": null,
         "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
@@ -46,7 +46,7 @@
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:29:01.577146Z",
+  "generated_at": "2027-01-01T10:42:28.962938Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1022,239 +1022,17 @@
     ]
   },
   "analytics": {
-    "available": true,
-    "unavailable_reason": null,
-    "sample_size": 2,
+    "available": false,
+    "unavailable_reason": "Yukong usage statistics aren't available yet.",
+    "sample_size": null,
     "sample_scope": "source_snapshot",
-    "modes": [
-      {
-        "mode": "moc",
-        "label": "Memory of Chaos",
-        "phase": "4.7.1 — Echo of Darkness",
-        "sample_size": null,
-        "partners": null
-      },
-      {
-        "mode": "pf",
-        "label": "Pure Fiction",
-        "phase": "4.7.1 — Fiction Made Truth",
-        "sample_size": null,
-        "partners": null
-      },
-      {
-        "mode": "as",
-        "label": "Apocalyptic Shadow",
-        "phase": "4.7.1 — Navigator's Netherveil",
-        "sample_size": 2,
-        "partners": null
-      },
-      {
-        "mode": "aa",
-        "label": "Anomaly Arbitration",
-        "phase": "4.7.1 — Hidden Stage",
-        "sample_size": null,
-        "partners": null
-      }
-    ],
+    "modes": [],
     "equipment_scope": "combined",
-    "light_cones": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Flowing Nightglow",
-              "slug": null,
-              "official_id": 23026,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/flowing-nightglow_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/flowing-nightglow_icon.webp",
-                "local_name": "flowing-nightglow_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/flowing-nightglow_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "100%",
-          "value": 100.0,
-          "unit": "percent"
-        },
-        "label": null
-      }
-    ],
-    "relic_sets": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Eagle of Twilight Line",
-              "slug": null,
-              "official_id": 110,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/eagle-of-twilight-line.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/eagle-of-twilight-line.webp",
-                "local_name": "eagle-of-twilight-line.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/eagle-of-twilight-line.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "100%",
-          "value": 100.0,
-          "unit": "percent"
-        },
-        "label": null
-      }
-    ],
-    "planar_sets": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Sprightly Vonwacq",
-              "slug": null,
-              "official_id": 308,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/sprightly-vonwacq.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/sprightly-vonwacq.webp",
-                "local_name": "sprightly-vonwacq.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/sprightly-vonwacq.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "100%",
-          "value": 100.0,
-          "unit": "percent"
-        },
-        "label": null
-      }
-    ],
+    "light_cones": [],
+    "relic_sets": [],
+    "planar_sets": [],
     "main_stats": [],
-    "eidolons": [
-      {
-        "level": 0,
-        "usage": {
-          "display": "0%",
-          "value": 0.0,
-          "unit": "percent"
-        },
-        "icon": {
-          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp",
-          "provider": "prydwen",
-          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp",
-          "local_name": "yukong_icon.webp",
-          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp"
-        }
-      },
-      {
-        "level": 1,
-        "usage": {
-          "display": "0%",
-          "value": 0.0,
-          "unit": "percent"
-        },
-        "icon": {
-          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120701.webp",
-          "provider": "prydwen",
-          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120701.webp",
-          "local_name": "120701.webp",
-          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120701.webp"
-        }
-      },
-      {
-        "level": 2,
-        "usage": {
-          "display": "0%",
-          "value": 0.0,
-          "unit": "percent"
-        },
-        "icon": {
-          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120702.webp",
-          "provider": "prydwen",
-          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120702.webp",
-          "local_name": "120702.webp",
-          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120702.webp"
-        }
-      },
-      {
-        "level": 3,
-        "usage": {
-          "display": "0%",
-          "value": 0.0,
-          "unit": "percent"
-        },
-        "icon": {
-          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120703.webp",
-          "provider": "prydwen",
-          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120703.webp",
-          "local_name": "120703.webp",
-          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120703.webp"
-        }
-      },
-      {
-        "level": 4,
-        "usage": {
-          "display": "0%",
-          "value": 0.0,
-          "unit": "percent"
-        },
-        "icon": {
-          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120704.webp",
-          "provider": "prydwen",
-          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120704.webp",
-          "local_name": "120704.webp",
-          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120704.webp"
-        }
-      },
-      {
-        "level": 5,
-        "usage": {
-          "display": "0%",
-          "value": 0.0,
-          "unit": "percent"
-        },
-        "icon": {
-          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120705.webp",
-          "provider": "prydwen",
-          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120705.webp",
-          "local_name": "120705.webp",
-          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120705.webp"
-        }
-      },
-      {
-        "level": 6,
-        "usage": {
-          "display": "100%",
-          "value": 100.0,
-          "unit": "percent"
-        },
-        "icon": {
-          "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/eidolons/120706.webp",
-          "provider": "prydwen",
-          "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/eidolons/120706.webp",
-          "local_name": "120706.webp",
-          "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/eidolons/120706.webp"
-        }
-      }
-    ]
+    "eidolons": []
   },
   "page_sections": [],
   "review_sections": [],
@@ -1379,12 +1157,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/yukong",
-    "fetched_at": "2026-12-29T10:29:01.577146Z",
+    "fetched_at": "2027-01-01T10:42:28.962938Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "0e5626b0876ae43178544fde6d2c093d5fcc6ca0920ea01901f7776649d53a2d",
+    "html_sha256": "15203ba51f312d032d6983a0bc49a3bf794dd1f8856cf099d9fbf1db32854be6",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -2211,7 +1989,7 @@
       "variants": [],
       "source_file": null,
       "source_path": "embedded.teams.moc",
-      "phase": "4.7.1 — Echo of Darkness"
+      "phase": null
     },
     {
       "mode": "pf",
@@ -2219,262 +1997,15 @@
       "variants": [],
       "source_file": null,
       "source_path": "embedded.teams.pf",
-      "phase": "4.7.1 — Fiction Made Truth"
+      "phase": null
     },
     {
       "mode": "as",
       "label": "Apocalyptic Shadow",
-      "variants": [
-        {
-          "characters": [
-            "Dan Heng • Imbibitor Lunae",
-            "Sparkle",
-            "Yukong",
-            "Huohuo"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-              "local_name": "imbibitor-lunae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "local_name": "sparkle_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp",
-              "local_name": "yukong_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-              "local_name": "huohuo_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3440"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "imbibitor-lunae",
-            "sparkle",
-            "yukong",
-            "huohuo"
-          ],
-          "members": [
-            {
-              "name": "Dan Heng • Imbibitor Lunae",
-              "slug": "imbibitor-lunae",
-              "official_id": 1213,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/imbibitor-lunae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "local_name": "imbibitor-lunae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
-              }
-            },
-            {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-              }
-            },
-            {
-              "name": "Yukong",
-              "slug": "yukong",
-              "official_id": 1207,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yukong",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp",
-                "local_name": "yukong_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp"
-              }
-            },
-            {
-              "name": "Huohuo",
-              "slug": "huohuo",
-              "official_id": 1217,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/huohuo",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp",
-                "local_name": "huohuo_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/huohuo_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3440",
-                "value": 3440.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "March 7th • Evernight",
-            "Cyrene",
-            "Yukong",
-            "Hyacine"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
-              "local_name": "march-7th-evernight_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "local_name": "cyrene_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp",
-              "local_name": "yukong_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-              "local_name": "hyacine_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3643"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "march-7th-evernight",
-            "cyrene",
-            "yukong",
-            "hyacine"
-          ],
-          "members": [
-            {
-              "name": "March 7th • Evernight",
-              "slug": "march-7th-evernight",
-              "official_id": 1413,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-evernight",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
-                "local_name": "march-7th-evernight_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
-              }
-            },
-            {
-              "name": "Cyrene",
-              "slug": "cyrene",
-              "official_id": 1415,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "local_name": "cyrene_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
-              }
-            },
-            {
-              "name": "Yukong",
-              "slug": "yukong",
-              "official_id": 1207,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yukong",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp",
-                "local_name": "yukong_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yukong_icon.webp"
-              }
-            },
-            {
-              "name": "Hyacine",
-              "slug": "hyacine",
-              "official_id": 1409,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/hyacine",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp",
-                "local_name": "hyacine_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hyacine_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3643",
-                "value": 3643.0,
-                "unit": "score"
-              }
-            }
-          ]
-        }
-      ],
+      "variants": [],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": "4.7.1 — Navigator's Netherveil"
+      "phase": null
     },
     {
       "mode": "anomaly",
@@ -2482,7 +2013,7 @@
       "variants": [],
       "source_file": null,
       "source_path": "embedded.teams.aa",
-      "phase": "4.7.1 — Hidden Stage"
+      "phase": null
     }
   ],
   "team_comments": [],
@@ -2499,10 +2030,10 @@
     "has_trace_priority": true,
     "has_trace_bonuses": true,
     "has_skills": true,
-    "has_teams": true,
+    "has_teams": false,
     "has_editorial_teams": false,
     "has_synergies": true,
     "has_source_updated": true,
-    "has_analytics": true
+    "has_analytics": false
   }
 }

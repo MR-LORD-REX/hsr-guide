@@ -1,9 +1,9 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/yanqing",
-    "fetched_at": "2026-12-29T10:28:54.205671Z",
+    "fetched_at": "2027-01-01T10:42:21.485303Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "254a39973fc1002d8c997d9b0906ed20cfd284503e73a866cf230d856b5bde74",
+    "content_sha256": "988aab8f8af57f26a81ac3853b8fa5265da62f62ff6275a2561006b8e218bc99",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
@@ -13,15 +13,15 @@
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-29T10:28:54.216778Z",
+        "fetched_at": "2027-01-01T10:42:21.512863Z",
         "updated_on": null,
-        "content_sha256": "44db613b76bc5245a34b47bc13d30152d6b0b2fc9c995697a1171ef37917372d",
+        "content_sha256": "d12563c8cad98b503df4519ee201db1492db23fad18a003709aa5433be4de9e3",
         "parser_version": 1,
         "extraction": "json"
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/character.json",
-        "fetched_at": "2026-12-29T10:28:54.717138Z",
+        "fetched_at": "2027-01-01T10:42:22.013818Z",
         "updated_on": null,
         "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
@@ -29,7 +29,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
-        "fetched_at": "2026-12-29T10:28:55.220994Z",
+        "fetched_at": "2027-01-01T10:42:22.524958Z",
         "updated_on": null,
         "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
@@ -37,7 +37,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
-        "fetched_at": "2026-12-29T10:28:55.721482Z",
+        "fetched_at": "2027-01-01T10:42:23.018472Z",
         "updated_on": null,
         "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
@@ -46,7 +46,7 @@
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:28:54.205671Z",
+  "generated_at": "2027-01-01T10:42:21.485303Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1090,7 +1090,7 @@
       {
         "mode": "as",
         "label": "Apocalyptic Shadow",
-        "phase": "4.7.1 — Navigator's Netherveil",
+        "phase": "4.8.1 — Militant Celestial",
         "sample_size": null,
         "partners": null
       },
@@ -1108,16 +1108,16 @@
         "items": [
           {
             "item": {
-              "name": "Baptism of Pure Thought",
+              "name": "Only Silence Remains",
               "slug": null,
-              "official_id": 23020,
+              "official_id": 21003,
               "page_url": null,
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/baptism-of-pure-thought_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/only-silence-remains_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/baptism-of-pure-thought_icon.webp",
-                "local_name": "baptism-of-pure-thought_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/baptism-of-pure-thought_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/only-silence-remains_icon.webp",
+                "local_name": "only-silence-remains_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/only-silence-remains_icon.webp"
               }
             },
             "pieces": null,
@@ -1134,36 +1134,7 @@
       }
     ],
     "relic_sets": [],
-    "planar_sets": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "The Wondrous BananAmusement Park",
-              "slug": null,
-              "official_id": 318,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/the-wondrous-bananamusement-park.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/the-wondrous-bananamusement-park.webp",
-                "local_name": "the-wondrous-bananamusement-park.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/the-wondrous-bananamusement-park.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "100%",
-          "value": 100.0,
-          "unit": "percent"
-        },
-        "label": null
-      }
-    ],
+    "planar_sets": [],
     "main_stats": [
       {
         "slot": "Body",
@@ -1203,6 +1174,21 @@
         },
         "stats": [
           {
+            "stat": "Speed",
+            "icon": {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
+              "local_name": "stat_speed.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
+            },
+            "usage": {
+              "display": "33.33%",
+              "value": 33.33,
+              "unit": "percent"
+            }
+          },
+          {
             "stat": "ATK",
             "icon": {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp",
@@ -1212,8 +1198,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_atk.webp"
             },
             "usage": {
-              "display": "66.67%",
-              "value": 66.67,
+              "display": "33.33%",
+              "value": 33.33,
               "unit": "percent"
             }
           }
@@ -1268,21 +1254,6 @@
             "usage": {
               "display": "66.67%",
               "value": 66.67,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "Energy Regen Rate",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp",
-              "local_name": "stat_energy.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp"
-            },
-            "usage": {
-              "display": "33.33%",
-              "value": 33.33,
               "unit": "percent"
             }
           }
@@ -1502,12 +1473,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/yanqing",
-    "fetched_at": "2026-12-29T10:28:54.205671Z",
+    "fetched_at": "2027-01-01T10:42:21.485303Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "254a39973fc1002d8c997d9b0906ed20cfd284503e73a866cf230d856b5bde74",
+    "html_sha256": "988aab8f8af57f26a81ac3853b8fa5265da62f62ff6275a2561006b8e218bc99",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -2504,7 +2475,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -2627,7 +2598,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/dan-heng-permansor-terrae_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -2732,7 +2703,7 @@
       "variants": [],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": "4.7.1 — Navigator's Netherveil"
+      "phase": "4.8.1 — Militant Celestial"
     },
     {
       "mode": "anomaly",

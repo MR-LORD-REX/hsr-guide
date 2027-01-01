@@ -1,9 +1,9 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/bailu",
-    "fetched_at": "2026-12-29T10:22:10.709051Z",
+    "fetched_at": "2027-01-01T10:35:29.314608Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "17962b273bf3a553283d37a3db4b9e0e9936006752e72f0f4b4cbf008b31f5f9",
+    "content_sha256": "ee8a4c3a5abc2beb1e221fb91c8679e410043afa332feb0e8205132baba95397",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
@@ -13,15 +13,15 @@
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-29T10:22:10.724435Z",
+        "fetched_at": "2027-01-01T10:35:29.340752Z",
         "updated_on": null,
-        "content_sha256": "44db613b76bc5245a34b47bc13d30152d6b0b2fc9c995697a1171ef37917372d",
+        "content_sha256": "d12563c8cad98b503df4519ee201db1492db23fad18a003709aa5433be4de9e3",
         "parser_version": 1,
         "extraction": "json"
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/character.json",
-        "fetched_at": "2026-12-29T10:22:11.221152Z",
+        "fetched_at": "2027-01-01T10:35:29.844548Z",
         "updated_on": null,
         "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
@@ -29,7 +29,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
-        "fetched_at": "2026-12-29T10:22:11.726000Z",
+        "fetched_at": "2027-01-01T10:35:30.356825Z",
         "updated_on": null,
         "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
@@ -37,7 +37,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
-        "fetched_at": "2026-12-29T10:22:12.228478Z",
+        "fetched_at": "2027-01-01T10:35:30.849642Z",
         "updated_on": null,
         "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
@@ -46,7 +46,7 @@
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:22:10.709051Z",
+  "generated_at": "2027-01-01T10:35:29.314608Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1075,40 +1075,68 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 146,
+    "sample_size": 73,
     "sample_scope": "source_snapshot",
     "modes": [
       {
         "mode": "moc",
         "label": "Memory of Chaos",
         "phase": "4.7.1 — Echo of Darkness",
-        "sample_size": 26,
+        "sample_size": 32,
         "partners": null
       },
       {
         "mode": "pf",
         "label": "Pure Fiction",
         "phase": "4.7.1 — Fiction Made Truth",
-        "sample_size": 21,
+        "sample_size": 23,
         "partners": null
       },
       {
         "mode": "as",
         "label": "Apocalyptic Shadow",
-        "phase": "4.7.1 — Navigator's Netherveil",
-        "sample_size": 53,
+        "phase": "4.8.1 — Militant Celestial",
+        "sample_size": 18,
         "partners": null
       },
       {
         "mode": "aa",
         "label": "Anomaly Arbitration",
         "phase": "4.7.1 — Hidden Stage",
-        "sample_size": 46,
+        "sample_size": null,
         "partners": null
       }
     ],
     "equipment_scope": "combined",
     "light_cones": [
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Quid Pro Quo",
+              "slug": null,
+              "official_id": 21021,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/quid-pro-quo_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/quid-pro-quo_icon.webp",
+                "local_name": "quid-pro-quo_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/quid-pro-quo_icon.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "71.7%",
+          "value": 71.7,
+          "unit": "percent"
+        },
+        "label": null
+      },
       {
         "items": [
           {
@@ -1131,70 +1159,14 @@
           }
         ],
         "usage": {
-          "display": "68.66%",
-          "value": 68.66,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Night of Fright",
-              "slug": null,
-              "official_id": 23017,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/night-of-fright_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/night-of-fright_icon.webp",
-                "local_name": "night-of-fright_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/night-of-fright_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "31.34%",
-          "value": 31.34,
+          "display": "28.3%",
+          "value": 28.3,
           "unit": "percent"
         },
         "label": null
       }
     ],
     "relic_sets": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Dreamlit Actor",
-              "slug": null,
-              "official_id": 133,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/dreamlit-actor.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/dreamlit-actor.webp",
-                "local_name": "dreamlit-actor.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/dreamlit-actor.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "47.76%",
-          "value": 47.76,
-          "unit": "percent"
-        },
-        "label": null
-      },
       {
         "items": [
           {
@@ -1217,8 +1189,8 @@
           }
         ],
         "usage": {
-          "display": "31.34%",
-          "value": 31.34,
+          "display": "71.7%",
+          "value": 71.7,
           "unit": "percent"
         },
         "label": null
@@ -1245,8 +1217,8 @@
           }
         ],
         "usage": {
-          "display": "20.9%",
-          "value": 20.9,
+          "display": "28.3%",
+          "value": 28.3,
           "unit": "percent"
         },
         "label": null
@@ -1275,8 +1247,8 @@
           }
         ],
         "usage": {
-          "display": "31.34%",
-          "value": 31.34,
+          "display": "71.7%",
+          "value": 71.7,
           "unit": "percent"
         },
         "label": null
@@ -1303,8 +1275,8 @@
           }
         ],
         "usage": {
-          "display": "20.9%",
-          "value": 20.9,
+          "display": "28.3%",
+          "value": 28.3,
           "unit": "percent"
         },
         "label": null
@@ -1322,21 +1294,6 @@
         },
         "stats": [
           {
-            "stat": "Outgoing Healing",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_healing.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_healing.webp",
-              "local_name": "stat_healing.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_healing.webp"
-            },
-            "usage": {
-              "display": "68.66%",
-              "value": 68.66,
-              "unit": "percent"
-            }
-          },
-          {
             "stat": "HP",
             "icon": {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
@@ -1346,8 +1303,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
             },
             "usage": {
-              "display": "31.34%",
-              "value": 31.34,
+              "display": "71.7%",
+              "value": 71.7,
               "unit": "percent"
             }
           }
@@ -1364,21 +1321,6 @@
         },
         "stats": [
           {
-            "stat": "HP",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "local_name": "stat_hp.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
-            },
-            "usage": {
-              "display": "60.45%",
-              "value": 60.45,
-              "unit": "percent"
-            }
-          },
-          {
             "stat": "Speed",
             "icon": {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp",
@@ -1388,8 +1330,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
             },
             "usage": {
-              "display": "39.55%",
-              "value": 39.55,
+              "display": "71.7%",
+              "value": 71.7,
               "unit": "percent"
             }
           }
@@ -1415,8 +1357,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
             },
             "usage": {
-              "display": "76.12%",
-              "value": 76.12,
+              "display": "71.7%",
+              "value": 71.7,
               "unit": "percent"
             }
           }
@@ -1442,23 +1384,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp"
             },
             "usage": {
-              "display": "55.22%",
-              "value": 55.22,
-              "unit": "percent"
-            }
-          },
-          {
-            "stat": "HP",
-            "icon": {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp",
-              "local_name": "stat_hp.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_hp.webp"
-            },
-            "usage": {
-              "display": "44.78%",
-              "value": 44.78,
+              "display": "71.7%",
+              "value": 71.7,
               "unit": "percent"
             }
           }
@@ -1469,8 +1396,8 @@
       {
         "level": 0,
         "usage": {
-          "display": "13.81%",
-          "value": 13.81,
+          "display": "12.21%",
+          "value": 12.21,
           "unit": "percent"
         },
         "icon": {
@@ -1484,8 +1411,8 @@
       {
         "level": 1,
         "usage": {
-          "display": "4.5%",
-          "value": 4.5,
+          "display": "4.25%",
+          "value": 4.25,
           "unit": "percent"
         },
         "icon": {
@@ -1499,8 +1426,8 @@
       {
         "level": 2,
         "usage": {
-          "display": "23.31%",
-          "value": 23.31,
+          "display": "16.45%",
+          "value": 16.45,
           "unit": "percent"
         },
         "icon": {
@@ -1514,8 +1441,8 @@
       {
         "level": 3,
         "usage": {
-          "display": "13.42%",
-          "value": 13.42,
+          "display": "13.46%",
+          "value": 13.46,
           "unit": "percent"
         },
         "icon": {
@@ -1529,8 +1456,8 @@
       {
         "level": 4,
         "usage": {
-          "display": "15.92%",
-          "value": 15.92,
+          "display": "15.77%",
+          "value": 15.77,
           "unit": "percent"
         },
         "icon": {
@@ -1544,8 +1471,8 @@
       {
         "level": 5,
         "usage": {
-          "display": "6.11%",
-          "value": 6.11,
+          "display": "5.49%",
+          "value": 5.49,
           "unit": "percent"
         },
         "icon": {
@@ -1559,8 +1486,8 @@
       {
         "level": 6,
         "usage": {
-          "display": "22.92%",
-          "value": 22.92,
+          "display": "32.38%",
+          "value": 32.38,
           "unit": "percent"
         },
         "icon": {
@@ -1678,12 +1605,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/bailu",
-    "fetched_at": "2026-12-29T10:22:10.709051Z",
+    "fetched_at": "2027-01-01T10:35:29.314608Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "17962b273bf3a553283d37a3db4b9e0e9936006752e72f0f4b4cbf008b31f5f9",
+    "html_sha256": "ee8a4c3a5abc2beb1e221fb91c8679e410043afa332feb0e8205132baba95397",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -2639,11 +2566,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
-            "Avg. cycles (E2)": "8"
+            "Avg. cycles (E2)": "7"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -2718,8 +2645,131 @@
             {
               "label": "Avg. cycles (E2)",
               "value": {
-                "display": "8",
-                "value": 8.0,
+                "display": "7",
+                "value": 7.0,
+                "unit": "cycles"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Acheron",
+            "Mortenax Blade",
+            "Tribbie",
+            "Bailu"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+              "local_name": "acheron_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+              "local_name": "tribbie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "local_name": "bailu_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+            }
+          ],
+          "rank": 250,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. cycles": "–",
+            "Avg. cycles (E2)": "7"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "acheron",
+            "blade-mortenax",
+            "tribbie",
+            "bailu"
+          ],
+          "members": [
+            {
+              "name": "Acheron",
+              "slug": "acheron",
+              "official_id": 1308,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/acheron",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+                "local_name": "acheron_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
+              }
+            },
+            {
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+              }
+            },
+            {
+              "name": "Tribbie",
+              "slug": "tribbie",
+              "official_id": 1403,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
+                "local_name": "tribbie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
+              }
+            },
+            {
+              "name": "Bailu",
+              "slug": "bailu",
+              "official_id": 1211,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "local_name": "bailu_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. cycles",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "cycles"
+              }
+            },
+            {
+              "label": "Avg. cycles (E2)",
+              "value": {
+                "display": "7",
+                "value": 7.0,
                 "unit": "cycles"
               }
             }
@@ -2762,7 +2812,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -2885,7 +2935,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3008,7 +3058,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3131,7 +3181,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3254,7 +3304,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3377,7 +3427,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3500,7 +3550,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3623,7 +3673,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -3708,129 +3758,6 @@
               }
             }
           ]
-        },
-        {
-          "characters": [
-            "Aventurine Waveflair",
-            "Ashveil",
-            "Tribbie",
-            "Bailu"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
-              "local_name": "aventurine-waveflair_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-              "local_name": "ashveil_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "local_name": "tribbie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "local_name": "bailu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-            }
-          ],
-          "rank": 211,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. cycles": "–",
-            "Avg. cycles (E2)": "8"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "aventurine-waveflair",
-            "ashveil",
-            "tribbie",
-            "bailu"
-          ],
-          "members": [
-            {
-              "name": "Aventurine Waveflair",
-              "slug": "aventurine-waveflair",
-              "official_id": 1513,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aventurine-waveflair",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp",
-                "local_name": "aventurine-waveflair_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
-              }
-            },
-            {
-              "name": "Ashveil",
-              "slug": "ashveil",
-              "official_id": 1504,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/ashveil",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp",
-                "local_name": "ashveil_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/ashveil_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            },
-            {
-              "name": "Bailu",
-              "slug": "bailu",
-              "official_id": 1211,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "local_name": "bailu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. cycles",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "cycles"
-              }
-            },
-            {
-              "label": "Avg. cycles (E2)",
-              "value": {
-                "display": "8",
-                "value": 8.0,
-                "unit": "cycles"
-              }
-            }
-          ]
         }
       ],
       "source_file": null,
@@ -3878,7 +3805,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 217,
+          "rank": 226,
           "application_rate": "0.01%",
           "performance": {
             "Avg. score": "31680",
@@ -4001,7 +3928,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4124,7 +4051,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4247,7 +4174,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4370,7 +4297,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4493,7 +4420,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4616,7 +4543,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4739,7 +4666,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4862,7 +4789,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -4985,7 +4912,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -5082,32 +5009,32 @@
       "variants": [
         {
           "characters": [
-            "Castorice",
-            "March 7th • Evernight",
-            "Cyrene",
+            "Hysilens",
+            "Black Swan",
+            "Kafka",
             "Bailu"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
-              "local_name": "castorice_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
+              "local_name": "hysilens_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
-              "local_name": "march-7th-evernight_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+              "local_name": "black-swan_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-              "local_name": "cyrene_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+              "local_name": "kafka_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
@@ -5117,57 +5044,57 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 237,
-          "application_rate": "0.01%",
+          "rank": 351,
+          "application_rate": "0%",
           "performance": {
-            "Avg. score": "3079",
-            "Avg. score (E2)": "3708"
+            "Avg. score": "–",
+            "Avg. score (E2)": "3062"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "castorice",
-            "march-7th-evernight",
-            "cyrene",
+            "hysilens",
+            "black-swan",
+            "kafka",
             "bailu"
           ],
           "members": [
             {
-              "name": "Castorice",
-              "slug": "castorice",
-              "official_id": 1407,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/castorice",
+              "name": "Hysilens",
+              "slug": "hysilens",
+              "official_id": 1410,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/hysilens",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
-                "local_name": "castorice_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp",
+                "local_name": "hysilens_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/hysilens_icon.webp"
               }
             },
             {
-              "name": "March 7th • Evernight",
-              "slug": "march-7th-evernight",
-              "official_id": 1413,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-evernight",
+              "name": "Black Swan",
+              "slug": "black-swan",
+              "official_id": 1307,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/black-swan",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
-                "local_name": "march-7th-evernight_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp",
+                "local_name": "black-swan_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/black-swan_icon.webp"
               }
             },
             {
-              "name": "Cyrene",
-              "slug": "cyrene",
-              "official_id": 1415,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
+              "name": "Kafka",
+              "slug": "kafka",
+              "official_id": 1005,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/kafka",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
-                "local_name": "cyrene_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp",
+                "local_name": "kafka_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/kafka_icon.webp"
               }
             },
             {
@@ -5188,16 +5115,508 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3079",
-                "value": 3079.0,
+                "display": "–",
+                "value": null,
                 "unit": "score"
               }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3708",
-                "value": 3708.0,
+                "display": "3062",
+                "value": 3062.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Acheron",
+            "Mortenax Blade",
+            "Welt",
+            "Bailu"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+              "local_name": "acheron_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "local_name": "welt_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "local_name": "bailu_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3072"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "acheron",
+            "blade-mortenax",
+            "welt",
+            "bailu"
+          ],
+          "members": [
+            {
+              "name": "Acheron",
+              "slug": "acheron",
+              "official_id": 1308,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/acheron",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+                "local_name": "acheron_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
+              }
+            },
+            {
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+              }
+            },
+            {
+              "name": "Welt",
+              "slug": "welt",
+              "official_id": 1004,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "local_name": "welt_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+              }
+            },
+            {
+              "name": "Bailu",
+              "slug": "bailu",
+              "official_id": 1211,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "local_name": "bailu_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3072",
+                "value": 3072.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Jing Yuan",
+            "Cyrene",
+            "Sunday",
+            "Bailu"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp",
+              "local_name": "jing-yuan_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+              "local_name": "cyrene_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+              "local_name": "sunday_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "local_name": "bailu_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "jing-yuan",
+            "cyrene",
+            "sunday",
+            "bailu"
+          ],
+          "members": [
+            {
+              "name": "Jing Yuan",
+              "slug": "jing-yuan",
+              "official_id": 1204,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/jing-yuan",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp",
+                "local_name": "jing-yuan_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp"
+              }
+            },
+            {
+              "name": "Cyrene",
+              "slug": "cyrene",
+              "official_id": 1415,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cyrene",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp",
+                "local_name": "cyrene_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cyrene_icon.webp"
+              }
+            },
+            {
+              "name": "Sunday",
+              "slug": "sunday",
+              "official_id": 1313,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
+                "local_name": "sunday_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
+              }
+            },
+            {
+              "name": "Bailu",
+              "slug": "bailu",
+              "official_id": 1211,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "local_name": "bailu_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Sparxie",
+            "Aha",
+            "Sparkle",
+            "Bailu"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+              "local_name": "sparxie_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "local_name": "sparkle_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "local_name": "bailu_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3712"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "sparxie",
+            "aha",
+            "sparkle",
+            "bailu"
+          ],
+          "members": [
+            {
+              "name": "Sparxie",
+              "slug": "sparxie",
+              "official_id": 1501,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparxie",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
+                "local_name": "sparxie_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
+              }
+            },
+            {
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
+              }
+            },
+            {
+              "name": "Sparkle",
+              "slug": "sparkle",
+              "official_id": 1306,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "local_name": "sparkle_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              }
+            },
+            {
+              "name": "Bailu",
+              "slug": "bailu",
+              "official_id": 1211,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "local_name": "bailu_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3712",
+                "value": 3712.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Himeko Nova",
+            "Mortenax Blade",
+            "Welt",
+            "Bailu"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+              "local_name": "himeko-nova_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+              "local_name": "welt_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "local_name": "bailu_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3748"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "himeko-nova",
+            "blade-mortenax",
+            "welt",
+            "bailu"
+          ],
+          "members": [
+            {
+              "name": "Himeko Nova",
+              "slug": "himeko-nova",
+              "official_id": 1510,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/himeko-nova",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp",
+                "local_name": "himeko-nova_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/himeko-nova_icon.webp"
+              }
+            },
+            {
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+              }
+            },
+            {
+              "name": "Welt",
+              "slug": "welt",
+              "official_id": 1004,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/welt",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp",
+                "local_name": "welt_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/welt_icon.webp"
+              }
+            },
+            {
+              "name": "Bailu",
+              "slug": "bailu",
+              "official_id": 1211,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "local_name": "bailu_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3748",
+                "value": 3748.0,
                 "unit": "score"
               }
             }
@@ -5240,11 +5659,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 237,
-          "application_rate": "0.01%",
+          "rank": 351,
+          "application_rate": "0%",
           "performance": {
-            "Avg. score": "3231",
-            "Avg. score (E2)": "3475"
+            "Avg. score": "–",
+            "Avg. score (E2)": "3546"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -5311,754 +5730,16 @@
             {
               "label": "Avg. score",
               "value": {
-                "display": "3231",
-                "value": 3231.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3475",
-                "value": 3475.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Silver Wolf • Lv. 999",
-            "Aha",
-            "Yao Guang",
-            "Bailu"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "local_name": "silver-wolf-lv-999_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "local_name": "aha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "local_name": "yao-guang_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "local_name": "bailu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3576",
-            "Avg. score (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "silver-wolf-lv-999",
-            "aha",
-            "yao-guang",
-            "bailu"
-          ],
-          "members": [
-            {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-              }
-            },
-            {
-              "name": "Aha",
-              "slug": "aha",
-              "official_id": 1511,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "local_name": "aha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-              }
-            },
-            {
-              "name": "Yao Guang",
-              "slug": "yao-guang",
-              "official_id": 1502,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "local_name": "yao-guang_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-              }
-            },
-            {
-              "name": "Bailu",
-              "slug": "bailu",
-              "official_id": 1211,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "local_name": "bailu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3576",
-                "value": 3576.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
                 "display": "–",
                 "value": null,
                 "unit": "score"
               }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Silver Wolf • Lv. 999",
-            "Sparxie",
-            "Aha",
-            "Bailu"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "local_name": "silver-wolf-lv-999_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-              "local_name": "sparxie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-              "local_name": "aha_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "local_name": "bailu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3614",
-            "Avg. score (E2)": "3624"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "silver-wolf-lv-999",
-            "sparxie",
-            "aha",
-            "bailu"
-          ],
-          "members": [
-            {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-              }
-            },
-            {
-              "name": "Sparxie",
-              "slug": "sparxie",
-              "official_id": 1501,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparxie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp",
-                "local_name": "sparxie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparxie_icon.webp"
-              }
-            },
-            {
-              "name": "Aha",
-              "slug": "aha",
-              "official_id": 1511,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
-                "local_name": "aha_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
-              }
-            },
-            {
-              "name": "Bailu",
-              "slug": "bailu",
-              "official_id": 1211,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "local_name": "bailu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3614",
-                "value": 3614.0,
-                "unit": "score"
-              }
             },
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3624",
-                "value": 3624.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Evanescia",
-            "Sunday",
-            "Yao Guang",
-            "Bailu"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-              "local_name": "evanescia_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-              "local_name": "sunday_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "local_name": "yao-guang_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "local_name": "bailu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3471",
-            "Avg. score (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "evanescia",
-            "sunday",
-            "yao-guang",
-            "bailu"
-          ],
-          "members": [
-            {
-              "name": "Evanescia",
-              "slug": "evanescia",
-              "official_id": 1505,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/evanescia",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-                "local_name": "evanescia_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
-              }
-            },
-            {
-              "name": "Sunday",
-              "slug": "sunday",
-              "official_id": 1313,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sunday",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp",
-                "local_name": "sunday_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sunday_icon.webp"
-              }
-            },
-            {
-              "name": "Yao Guang",
-              "slug": "yao-guang",
-              "official_id": 1502,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "local_name": "yao-guang_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-              }
-            },
-            {
-              "name": "Bailu",
-              "slug": "bailu",
-              "official_id": 1211,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "local_name": "bailu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3471",
-                "value": 3471.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Silver Wolf • Lv. 999",
-            "Trailblazer • Elation",
-            "Yao Guang",
-            "Bailu"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-              "local_name": "silver-wolf-lv-999_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-              "local_name": "trailblazer-elation_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "local_name": "yao-guang_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "local_name": "bailu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3397",
-            "Avg. score (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "silver-wolf-lv-999",
-            "trailblazer-elation",
-            "yao-guang",
-            "bailu"
-          ],
-          "members": [
-            {
-              "name": "Silver Wolf • Lv. 999",
-              "slug": "silver-wolf-lv-999",
-              "official_id": 1506,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf-lv-999",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp",
-                "local_name": "silver-wolf-lv-999_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf-lv-999_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Elation",
-              "slug": "trailblazer-elation",
-              "official_id": 8009,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-                "local_name": "trailblazer-elation_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
-              }
-            },
-            {
-              "name": "Yao Guang",
-              "slug": "yao-guang",
-              "official_id": 1502,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "local_name": "yao-guang_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-              }
-            },
-            {
-              "name": "Bailu",
-              "slug": "bailu",
-              "official_id": 1211,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "local_name": "bailu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3397",
-                "value": 3397.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Evanescia",
-            "Trailblazer • Elation",
-            "Yao Guang",
-            "Bailu"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-              "local_name": "evanescia_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-              "local_name": "trailblazer-elation_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-              "local_name": "yao-guang_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "local_name": "bailu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3457",
-            "Avg. score (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "evanescia",
-            "trailblazer-elation",
-            "yao-guang",
-            "bailu"
-          ],
-          "members": [
-            {
-              "name": "Evanescia",
-              "slug": "evanescia",
-              "official_id": 1505,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/evanescia",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
-                "local_name": "evanescia_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
-              }
-            },
-            {
-              "name": "Trailblazer • Elation",
-              "slug": "trailblazer-elation",
-              "official_id": 8009,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/trailblazer-elation",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp",
-                "local_name": "trailblazer-elation_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-elation_icon.webp"
-              }
-            },
-            {
-              "name": "Yao Guang",
-              "slug": "yao-guang",
-              "official_id": 1502,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
-                "local_name": "yao-guang_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
-              }
-            },
-            {
-              "name": "Bailu",
-              "slug": "bailu",
-              "official_id": 1211,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "local_name": "bailu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3457",
-                "value": 3457.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Dan Heng • Imbibitor Lunae",
-            "Robin Summeretto",
-            "Sparkle",
-            "Bailu"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-              "local_name": "imbibitor-lunae_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-              "local_name": "robin-summeretto_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "local_name": "sparkle_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-              "local_name": "bailu_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-            }
-          ],
-          "rank": 237,
-          "application_rate": "0.01%",
-          "performance": {
-            "Avg. score": "3259",
-            "Avg. score (E2)": "–"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "imbibitor-lunae",
-            "robin-summeretto",
-            "sparkle",
-            "bailu"
-          ],
-          "members": [
-            {
-              "name": "Dan Heng • Imbibitor Lunae",
-              "slug": "imbibitor-lunae",
-              "official_id": 1213,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/imbibitor-lunae",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp",
-                "local_name": "imbibitor-lunae_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/imbibitor-lunae_icon.webp"
-              }
-            },
-            {
-              "name": "Robin Summeretto",
-              "slug": "robin-summeretto",
-              "official_id": 1512,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
-                "local_name": "robin-summeretto_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
-              }
-            },
-            {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
-              }
-            },
-            {
-              "name": "Bailu",
-              "slug": "bailu",
-              "official_id": 1211,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
-                "local_name": "bailu_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "3259",
-                "value": 3259.0,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "–",
-                "value": null,
+                "display": "3546",
+                "value": 3546.0,
                 "unit": "score"
               }
             }
@@ -6101,11 +5782,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3438"
+            "Avg. score (E2)": "3151"
           },
           "raw_metrics": {},
           "character_slugs": [
@@ -6180,8 +5861,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3438",
-                "value": 3438.0,
+                "display": "3151",
+                "value": 3151.0,
                 "unit": "score"
               }
             }
@@ -6189,32 +5870,32 @@
         },
         {
           "characters": [
-            "Castorice",
-            "March 7th • Evernight",
-            "Silver Wolf",
+            "Acheron",
+            "Cipher",
+            "Mortenax Blade",
             "Bailu"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
-              "local_name": "castorice_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+              "local_name": "acheron_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
-              "local_name": "march-7th-evernight_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+              "local_name": "cipher_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf_icon.webp",
-              "local_name": "silver-wolf_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+              "local_name": "blade-mortenax_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
@@ -6224,7 +5905,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -6232,49 +5913,295 @@
           },
           "raw_metrics": {},
           "character_slugs": [
-            "castorice",
-            "march-7th-evernight",
-            "silver-wolf",
+            "acheron",
+            "cipher",
+            "blade-mortenax",
             "bailu"
           ],
           "members": [
             {
-              "name": "Castorice",
-              "slug": "castorice",
-              "official_id": 1407,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/castorice",
+              "name": "Acheron",
+              "slug": "acheron",
+              "official_id": 1308,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/acheron",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp",
-                "local_name": "castorice_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/castorice_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+                "local_name": "acheron_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
               }
             },
             {
-              "name": "March 7th • Evernight",
-              "slug": "march-7th-evernight",
-              "official_id": 1413,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-evernight",
+              "name": "Cipher",
+              "slug": "cipher",
+              "official_id": 1406,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cipher",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp",
-                "local_name": "march-7th-evernight_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-evernight_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+                "local_name": "cipher_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
               }
             },
             {
-              "name": "Silver Wolf",
-              "slug": "silver-wolf",
-              "official_id": 1006,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/silver-wolf",
+              "name": "Mortenax Blade",
+              "slug": "blade-mortenax",
+              "official_id": 1507,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf_icon.webp",
-                "local_name": "silver-wolf_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/silver-wolf_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
+                "local_name": "blade-mortenax_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
+              }
+            },
+            {
+              "name": "Bailu",
+              "slug": "bailu",
+              "official_id": 1211,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "local_name": "bailu_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Archer",
+            "Robin Summeretto",
+            "Sparkle",
+            "Bailu"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp",
+              "local_name": "archer_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "local_name": "sparkle_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "local_name": "bailu_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "3294"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "archer",
+            "robin-summeretto",
+            "sparkle",
+            "bailu"
+          ],
+          "members": [
+            {
+              "name": "Archer",
+              "slug": "archer",
+              "official_id": 1015,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/archer",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp",
+                "local_name": "archer_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+              }
+            },
+            {
+              "name": "Sparkle",
+              "slug": "sparkle",
+              "official_id": 1306,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "local_name": "sparkle_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              }
+            },
+            {
+              "name": "Bailu",
+              "slug": "bailu",
+              "official_id": 1211,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bailu",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+                "local_name": "bailu_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "3294",
+                "value": 3294.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
+            "Jing Yuan",
+            "Bronya",
+            "Robin Summeretto",
+            "Bailu"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp",
+              "local_name": "jing-yuan_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+              "local_name": "bronya_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+              "local_name": "robin-summeretto_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp",
+              "local_name": "bailu_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bailu_icon.webp"
+            }
+          ],
+          "rank": 351,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "–"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "jing-yuan",
+            "bronya",
+            "robin-summeretto",
+            "bailu"
+          ],
+          "members": [
+            {
+              "name": "Jing Yuan",
+              "slug": "jing-yuan",
+              "official_id": 1204,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/jing-yuan",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp",
+                "local_name": "jing-yuan_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/jing-yuan_icon.webp"
+              }
+            },
+            {
+              "name": "Bronya",
+              "slug": "bronya",
+              "official_id": 1101,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/bronya",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp",
+                "local_name": "bronya_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/bronya_icon.webp"
+              }
+            },
+            {
+              "name": "Robin Summeretto",
+              "slug": "robin-summeretto",
+              "official_id": 1512,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/robin-summeretto",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp",
+                "local_name": "robin-summeretto_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/robin-summeretto_icon.webp"
               }
             },
             {
@@ -6313,7 +6240,7 @@
       ],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": "4.7.1 — Navigator's Netherveil"
+      "phase": "4.8.1 — Militant Celestial"
     },
     {
       "mode": "anomaly",

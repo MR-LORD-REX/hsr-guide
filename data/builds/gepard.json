@@ -1,9 +1,9 @@
 {
   "source": {
     "url": "https://www.prydwen.gg/star-rail/characters/gepard",
-    "fetched_at": "2026-12-29T10:23:47.378357Z",
+    "fetched_at": "2027-01-01T10:37:14.541461Z",
     "updated_on": "2026-05-31",
-    "content_sha256": "4fa27becc9bcf7ee49a9cdcb0dc57ec615ff80efef83e2c9eebc90e2327bbfd8",
+    "content_sha256": "2aa24912a4e04c69348c0ce8143cda39d1e19561ba0a65a3e3024dde0ba87788",
     "parser_version": 1,
     "extraction": "dom+embedded"
   },
@@ -13,15 +13,15 @@
     "sources": [
       {
         "url": "https://static.nanoka.cc/manifest.json",
-        "fetched_at": "2026-12-29T10:23:49.007480Z",
+        "fetched_at": "2027-01-01T10:37:14.567192Z",
         "updated_on": null,
-        "content_sha256": "44db613b76bc5245a34b47bc13d30152d6b0b2fc9c995697a1171ef37917372d",
+        "content_sha256": "d12563c8cad98b503df4519ee201db1492db23fad18a003709aa5433be4de9e3",
         "parser_version": 1,
         "extraction": "json"
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/character.json",
-        "fetched_at": "2026-12-29T10:23:49.525727Z",
+        "fetched_at": "2027-01-01T10:37:15.070577Z",
         "updated_on": null,
         "content_sha256": "9893fe7c603ad92bf828dcce92f042612eab48a8bba03ae1cd1b37522181bbc8",
         "parser_version": 1,
@@ -29,7 +29,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/lightcone.json",
-        "fetched_at": "2026-12-29T10:23:50.029583Z",
+        "fetched_at": "2027-01-01T10:37:15.584561Z",
         "updated_on": null,
         "content_sha256": "abf717f994c3d865926b34fdd633d061366371516b91f0005abd6bc71c39e393",
         "parser_version": 1,
@@ -37,7 +37,7 @@
       },
       {
         "url": "https://static.nanoka.cc/hsr/4.8/relicset.json",
-        "fetched_at": "2026-12-29T10:23:50.530205Z",
+        "fetched_at": "2027-01-01T10:37:16.075977Z",
         "updated_on": null,
         "content_sha256": "1d26eb46d4d1562cb08b28ff01c984f26cd23e6a3c9c78098df921e5c1679fac",
         "parser_version": 1,
@@ -46,7 +46,7 @@
     ]
   },
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:23:47.378357Z",
+  "generated_at": "2027-01-01T10:37:14.541461Z",
   "detailed": false,
   "profile": {
     "level_label": "80/80",
@@ -1038,7 +1038,7 @@
   "analytics": {
     "available": true,
     "unavailable_reason": null,
-    "sample_size": 12,
+    "sample_size": 6,
     "sample_scope": "source_snapshot",
     "modes": [
       {
@@ -1052,54 +1052,26 @@
         "mode": "pf",
         "label": "Pure Fiction",
         "phase": "4.7.1 — Fiction Made Truth",
-        "sample_size": 2,
+        "sample_size": 3,
         "partners": null
       },
       {
         "mode": "as",
         "label": "Apocalyptic Shadow",
-        "phase": "4.7.1 — Navigator's Netherveil",
-        "sample_size": 2,
+        "phase": "4.8.1 — Militant Celestial",
+        "sample_size": 1,
         "partners": null
       },
       {
         "mode": "aa",
         "label": "Anomaly Arbitration",
         "phase": "4.7.1 — Hidden Stage",
-        "sample_size": 6,
+        "sample_size": null,
         "partners": null
       }
     ],
     "equipment_scope": "combined",
     "light_cones": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Moment of Victory",
-              "slug": null,
-              "official_id": 23005,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/moment-of-victory_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/moment-of-victory_icon.webp",
-                "local_name": "moment-of-victory_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/moment-of-victory_icon.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "71.43%",
-          "value": 71.43,
-          "unit": "percent"
-        },
-        "label": null
-      },
       {
         "items": [
           {
@@ -1122,8 +1094,36 @@
           }
         ],
         "usage": {
-          "display": "28.57%",
-          "value": 28.57,
+          "display": "62.5%",
+          "value": 62.5,
+          "unit": "percent"
+        },
+        "label": null
+      },
+      {
+        "items": [
+          {
+            "item": {
+              "name": "Moment of Victory",
+              "slug": null,
+              "official_id": 23005,
+              "page_url": null,
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/light-cones/moment-of-victory_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/light-cones/moment-of-victory_icon.webp",
+                "local_name": "moment-of-victory_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/light-cones/moment-of-victory_icon.webp"
+              }
+            },
+            "pieces": null,
+            "label": null,
+            "flex": false
+          }
+        ],
+        "usage": {
+          "display": "37.5%",
+          "value": 37.5,
           "unit": "percent"
         },
         "label": null
@@ -1152,70 +1152,14 @@
           }
         ],
         "usage": {
-          "display": "71.43%",
-          "value": 71.43,
-          "unit": "percent"
-        },
-        "label": null
-      },
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Musketeer of Wild Wheat",
-              "slug": null,
-              "official_id": 102,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/musketeer-of-wild-wheat.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/musketeer-of-wild-wheat.webp",
-                "local_name": "musketeer-of-wild-wheat.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/musketeer-of-wild-wheat.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "28.57%",
-          "value": 28.57,
+          "display": "100%",
+          "value": 100.0,
           "unit": "percent"
         },
         "label": null
       }
     ],
     "planar_sets": [
-      {
-        "items": [
-          {
-            "item": {
-              "name": "Lushaka, the Sunken Seas",
-              "slug": null,
-              "official_id": 317,
-              "page_url": null,
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
-                "local_name": "lushaka-the-sunken-seas.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp"
-              }
-            },
-            "pieces": null,
-            "label": null,
-            "flex": false
-          }
-        ],
-        "usage": {
-          "display": "42.86%",
-          "value": 42.86,
-          "unit": "percent"
-        },
-        "label": null
-      },
       {
         "items": [
           {
@@ -1238,8 +1182,8 @@
           }
         ],
         "usage": {
-          "display": "28.57%",
-          "value": 28.57,
+          "display": "62.5%",
+          "value": 62.5,
           "unit": "percent"
         },
         "label": null
@@ -1248,16 +1192,16 @@
         "items": [
           {
             "item": {
-              "name": "Belobog of the Architects",
+              "name": "Lushaka, the Sunken Seas",
               "slug": null,
-              "official_id": 304,
+              "official_id": 317,
               "page_url": null,
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/belobog-of-the-architects.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/belobog-of-the-architects.webp",
-                "local_name": "belobog-of-the-architects.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/belobog-of-the-architects.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp",
+                "local_name": "lushaka-the-sunken-seas.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/relics/lushaka-the-sunken-seas.webp"
               }
             },
             "pieces": null,
@@ -1266,8 +1210,8 @@
           }
         ],
         "usage": {
-          "display": "28.57%",
-          "value": 28.57,
+          "display": "37.5%",
+          "value": 37.5,
           "unit": "percent"
         },
         "label": null
@@ -1294,8 +1238,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
             },
             "usage": {
-              "display": "85.71%",
-              "value": 85.71,
+              "display": "50%",
+              "value": 50.0,
               "unit": "percent"
             }
           }
@@ -1321,8 +1265,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_speed.webp"
             },
             "usage": {
-              "display": "85.71%",
-              "value": 85.71,
+              "display": "50%",
+              "value": 50.0,
               "unit": "percent"
             }
           }
@@ -1348,8 +1292,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_def.webp"
             },
             "usage": {
-              "display": "85.71%",
-              "value": 85.71,
+              "display": "50%",
+              "value": 50.0,
               "unit": "percent"
             }
           }
@@ -1375,8 +1319,8 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/icons/stat_energy.webp"
             },
             "usage": {
-              "display": "85.71%",
-              "value": 85.71,
+              "display": "50%",
+              "value": 50.0,
               "unit": "percent"
             }
           }
@@ -1402,8 +1346,8 @@
       {
         "level": 1,
         "usage": {
-          "display": "16.67%",
-          "value": 16.67,
+          "display": "16.66%",
+          "value": 16.66,
           "unit": "percent"
         },
         "icon": {
@@ -1417,8 +1361,8 @@
       {
         "level": 2,
         "usage": {
-          "display": "9.53%",
-          "value": 9.53,
+          "display": "16.66%",
+          "value": 16.66,
           "unit": "percent"
         },
         "icon": {
@@ -1432,8 +1376,8 @@
       {
         "level": 3,
         "usage": {
-          "display": "33.33%",
-          "value": 33.33,
+          "display": "37.5%",
+          "value": 37.5,
           "unit": "percent"
         },
         "icon": {
@@ -1447,8 +1391,8 @@
       {
         "level": 4,
         "usage": {
-          "display": "40.47%",
-          "value": 40.47,
+          "display": "29.16%",
+          "value": 29.16,
           "unit": "percent"
         },
         "icon": {
@@ -1596,12 +1540,12 @@
   "calculations": [],
   "source_meta": {
     "url": "https://www.prydwen.gg/star-rail/characters/gepard",
-    "fetched_at": "2026-12-29T10:23:47.378357Z",
+    "fetched_at": "2027-01-01T10:37:14.541461Z",
     "last_updated": "May 31, 2026",
     "last_review_update": null,
     "last_major_build_update": null,
     "primary_mode": "moc",
-    "html_sha256": "4fa27becc9bcf7ee49a9cdcb0dc57ec615ff80efef83e2c9eebc90e2327bbfd8",
+    "html_sha256": "2aa24912a4e04c69348c0ce8143cda39d1e19561ba0a65a3e3024dde0ba87788",
     "raw_file": null,
     "parser_version": "3",
     "website_updates": {}
@@ -2477,7 +2421,7 @@
         {
           "characters": [
             "Aventurine Waveflair",
-            "March 7th • The Hunt",
+            "Aha",
             "Trailblazer • Remembrance",
             "Gepard"
           ],
@@ -2490,11 +2434,11 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aventurine-waveflair_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
-              "local_name": "march-7th-swordmaster_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/trailblazer-remembrance_icon.webp",
@@ -2511,7 +2455,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -2520,7 +2464,7 @@
           "raw_metrics": {},
           "character_slugs": [
             "aventurine-waveflair",
-            "march-7th-swordmaster",
+            "aha",
             "trailblazer-remembrance",
             "gepard"
           ],
@@ -2539,16 +2483,16 @@
               }
             },
             {
-              "name": "March 7th • The Hunt",
-              "slug": "march-7th-swordmaster",
-              "official_id": 1224,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/march-7th-swordmaster",
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp",
-                "local_name": "march-7th-swordmaster_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/march-7th-swordmaster_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
               }
             },
             {
@@ -2634,7 +2578,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
             }
           ],
-          "rank": 211,
+          "rank": 250,
           "application_rate": "0%",
           "performance": {
             "Avg. cycles": "–",
@@ -2766,7 +2710,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -2854,6 +2798,129 @@
         },
         {
           "characters": [
+            "Acheron",
+            "Cipher",
+            "Sparkle",
+            "Gepard"
+          ],
+          "character_assets": [
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+              "local_name": "acheron_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+              "local_name": "cipher_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "local_name": "sparkle_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+            },
+            {
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
+              "provider": "prydwen",
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
+              "local_name": "gepard_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
+            }
+          ],
+          "rank": 615,
+          "application_rate": "0%",
+          "performance": {
+            "Avg. score": "–",
+            "Avg. score (E2)": "27000"
+          },
+          "raw_metrics": {},
+          "character_slugs": [
+            "acheron",
+            "cipher",
+            "sparkle",
+            "gepard"
+          ],
+          "members": [
+            {
+              "name": "Acheron",
+              "slug": "acheron",
+              "official_id": 1308,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/acheron",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
+                "local_name": "acheron_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
+              }
+            },
+            {
+              "name": "Cipher",
+              "slug": "cipher",
+              "official_id": 1406,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/cipher",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp",
+                "local_name": "cipher_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/cipher_icon.webp"
+              }
+            },
+            {
+              "name": "Sparkle",
+              "slug": "sparkle",
+              "official_id": 1306,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "local_name": "sparkle_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              }
+            },
+            {
+              "name": "Gepard",
+              "slug": "gepard",
+              "official_id": 1104,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/gepard",
+              "icon": {
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
+                "provider": "prydwen",
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
+                "local_name": "gepard_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
+              }
+            }
+          ],
+          "measurements": [
+            {
+              "label": "Avg. score",
+              "value": {
+                "display": "–",
+                "value": null,
+                "unit": "score"
+              }
+            },
+            {
+              "label": "Avg. score (E2)",
+              "value": {
+                "display": "27000",
+                "value": 27000.0,
+                "unit": "score"
+              }
+            }
+          ]
+        },
+        {
+          "characters": [
             "Phainon",
             "Bronya",
             "Cerydra",
@@ -2889,7 +2956,7 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
             }
           ],
-          "rank": 587,
+          "rank": 615,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
@@ -2986,32 +3053,32 @@
       "variants": [
         {
           "characters": [
-            "Archer",
-            "Rin Tohsaka",
-            "Sparkle",
+            "Evanescia",
+            "Aha",
+            "Yao Guang",
             "Gepard"
           ],
           "character_assets": [
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp",
-              "local_name": "archer_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
+              "local_name": "evanescia_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
-              "local_name": "rin-tohsaka_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+              "local_name": "aha_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
             },
             {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
               "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-              "local_name": "sparkle_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+              "local_name": "yao-guang_icon.webp",
+              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
             },
             {
               "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
@@ -3021,57 +3088,57 @@
               "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
             }
           ],
-          "rank": 576,
+          "rank": 351,
           "application_rate": "0%",
           "performance": {
             "Avg. score": "–",
-            "Avg. score (E2)": "3411"
+            "Avg. score (E2)": "3247"
           },
           "raw_metrics": {},
           "character_slugs": [
-            "archer",
-            "rin-tohsaka",
-            "sparkle",
+            "evanescia",
+            "aha",
+            "yao-guang",
             "gepard"
           ],
           "members": [
             {
-              "name": "Archer",
-              "slug": "archer",
-              "official_id": 1015,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/archer",
+              "name": "Evanescia",
+              "slug": "evanescia",
+              "official_id": 1505,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/evanescia",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp",
-                "local_name": "archer_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/archer_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp",
+                "local_name": "evanescia_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/evanescia_icon.webp"
               }
             },
             {
-              "name": "Rin Tohsaka",
-              "slug": "rin-tohsaka",
-              "official_id": 1508,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/rin-tohsaka",
+              "name": "Aha",
+              "slug": "aha",
+              "official_id": 1511,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/aha",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp",
-                "local_name": "rin-tohsaka_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/rin-tohsaka_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp",
+                "local_name": "aha_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/aha_icon.webp"
               }
             },
             {
-              "name": "Sparkle",
-              "slug": "sparkle",
-              "official_id": 1306,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/sparkle",
+              "name": "Yao Guang",
+              "slug": "yao-guang",
+              "official_id": 1502,
+              "page_url": "https://www.prydwen.gg/star-rail/characters/yao-guang",
               "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
+                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
                 "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp",
-                "local_name": "sparkle_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/sparkle_icon.webp"
+                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp",
+                "local_name": "yao-guang_icon.webp",
+                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/yao-guang_icon.webp"
               }
             },
             {
@@ -3100,131 +3167,8 @@
             {
               "label": "Avg. score (E2)",
               "value": {
-                "display": "3411",
-                "value": 3411.0,
-                "unit": "score"
-              }
-            }
-          ]
-        },
-        {
-          "characters": [
-            "Acheron",
-            "Mortenax Blade",
-            "Tribbie",
-            "Gepard"
-          ],
-          "character_assets": [
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-              "local_name": "acheron_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-              "local_name": "blade-mortenax_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-              "local_name": "tribbie_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-            },
-            {
-              "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
-              "provider": "prydwen",
-              "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
-              "local_name": "gepard_icon.webp",
-              "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
-            }
-          ],
-          "rank": 576,
-          "application_rate": "0%",
-          "performance": {
-            "Avg. score": "–",
-            "Avg. score (E2)": "3407"
-          },
-          "raw_metrics": {},
-          "character_slugs": [
-            "acheron",
-            "blade-mortenax",
-            "tribbie",
-            "gepard"
-          ],
-          "members": [
-            {
-              "name": "Acheron",
-              "slug": "acheron",
-              "official_id": 1308,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/acheron",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp",
-                "local_name": "acheron_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/acheron_icon.webp"
-              }
-            },
-            {
-              "name": "Mortenax Blade",
-              "slug": "blade-mortenax",
-              "official_id": 1507,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/blade-mortenax",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp",
-                "local_name": "blade-mortenax_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/blade-mortenax_icon.webp"
-              }
-            },
-            {
-              "name": "Tribbie",
-              "slug": "tribbie",
-              "official_id": 1403,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/tribbie",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp",
-                "local_name": "tribbie_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/tribbie_icon.webp"
-              }
-            },
-            {
-              "name": "Gepard",
-              "slug": "gepard",
-              "official_id": 1104,
-              "page_url": "https://www.prydwen.gg/star-rail/characters/gepard",
-              "icon": {
-                "ref": "prydwen:cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
-                "provider": "prydwen",
-                "relative_path": "prydwen/cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp",
-                "local_name": "gepard_icon.webp",
-                "source_url": "https://cdn.prydwen.gg/images/honkai-star-rail/characters/gepard_icon.webp"
-              }
-            }
-          ],
-          "measurements": [
-            {
-              "label": "Avg. score",
-              "value": {
-                "display": "–",
-                "value": null,
-                "unit": "score"
-              }
-            },
-            {
-              "label": "Avg. score (E2)",
-              "value": {
-                "display": "3407",
-                "value": 3407.0,
+                "display": "3247",
+                "value": 3247.0,
                 "unit": "score"
               }
             }
@@ -3233,7 +3177,7 @@
       ],
       "source_file": null,
       "source_path": "embedded.teams.as",
-      "phase": "4.7.1 — Navigator's Netherveil"
+      "phase": "4.8.1 — Militant Celestial"
     },
     {
       "mode": "anomaly",
